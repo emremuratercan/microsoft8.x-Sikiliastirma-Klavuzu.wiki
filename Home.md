@@ -10,3 +10,7 @@ IIS de, tüm web kaynakları diskteki fiziksel alanlara sanal dizinler yoluyla e
 * Web siteleri/uygulamaları sistem disk alanını işgal etmez
 
 * Web sitelerindeki/uygulamalarındaki girdi-çıktılardan dolayı oluşabilen açıklıklardan, sistem dosyalarının bütünlük ve gizliliklerinin etkilenmesinin önüne geçilebilir.
+
+...Sistem bölümüne herhangi bir sanal dizinin map etmediğinden emin olmak için aşağıdaki komutu çalıştırabilirsiniz
+
+%systemroot%\system32\inetsrv\appcmd list vdir
