@@ -7,6 +7,6 @@ IIS de, tüm web kaynakları diskteki fiziksel alanlara sanal dizinler yoluyla e
 
 #####Web içeriği ile Sistem dosyalarının izole edilmesi aşağıdaki durumların oluşma ihtimalini azaltabilir.
 
-web siteleri/uygulamaları sistem disk alanını işgal etmez
+* Web siteleri/uygulamaları sistem disk alanını işgal etmez
 
-web sitelerindeki/uygulamalarındaki girdi-çıktılardan dolayı oluşabilen açıklıklardan, sistem dosyalarının bütünlük ve gizliliklerinin etkilenmesinin önüne geçilebilir.
+* Web sitelerindeki/uygulamalarındaki girdi-çıktılardan dolayı oluşabilen açıklıklardan, sistem dosyalarının bütünlük ve gizliliklerinin etkilenmesinin önüne geçilebilir.
