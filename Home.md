@@ -6,3 +6,7 @@ Bu bölümde temel Web Sunucu düzeyinde öneriler vardır
 IIS de, tüm web kaynakları diskteki fiziksel alanlara sanal dizinler yoluyla eşleştirilir. Tavsiye edilen sanal dizinlerin Sistem Disk Volume üzerine bir yerlere gelmeyecek şekilde map etmesidir.
 
 #####Web içeriği ile Sistem dosyalarının izole edilmesi aşağıdaki durumların oluşma ihtimalini azaltabilir.
+
+web siteleri/uygulamaları sistem disk alanını işgal etmez
+
+web sitelerindeki/uygulamalarındaki girdi-çıktılardan dolayı oluşabilen açıklıklardan, sistem dosyalarının bütünlük ve gizliliklerinin etkilenmesinin önüne geçilebilir.
