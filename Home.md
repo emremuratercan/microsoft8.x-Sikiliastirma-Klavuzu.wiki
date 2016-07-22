@@ -26,4 +26,5 @@ Varsayılan web sitesinin içinde bulunan app1 isimli uygulamanın "mapping" aya
 2. Expand Sites
 3. Expand Default Web Site
 4. app1 uygulamasına tıklayın
-
+5. Aksiyonlar sekmesinde temel ayarlar bölümüne tıklayın
+6. Fiziksel yol kısmında, yeni yol olarak örnekteki gibi _D:\wwwroot\app1_ olarak tanımlayın
