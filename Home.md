@@ -43,6 +43,8 @@ Web içeriği ile Sistem dosyalarının izole edilmesi aşağıdaki durumların 
 
 * Web sitelerindeki/uygulamalarındaki girdi-çıktılardan dolayı oluşabilen açıklıklardan, sistem dosyalarının bütünlük ve gizliliklerinin etkilenmesinin önüne geçilebilir.
 
+####Denetim 
+
 Sistem bölümüne herhangi bir sanal dizinin map etmediğinden emin olmak için aşağıdaki komutu çalıştırabilirsiniz
 
 %systemroot%\system32\inetsrv\appcmd list vdir``
@@ -79,6 +81,26 @@ Varsayılan web sitesinin içinde bulunan app1 isimli uygulamanın "mapping" aya
 Sunucu başlıkları aynı IP adresi ve port üzerinde birden fazla web sitelerini barındırma yeteneği sağlar.Sunucu başlıklarının tüm siteler için yapılandırılmış olması tavsiye edilir.
 
 #####Nedeni
+
+Tüm siteler için bir sunucu başlığını zorunlu kılmak aşağıdaki durumların oluşabilme olasılığını azaltabilir
+
+*DNS rebinding saldırılarının başarıyla site verilerini yada işlevlerini tehlikeye atması
+
+*IP tabanlı taramaların başarılı bir şekilde IIS in üstündeki hedef uygulamanın bulunması ya da etkileşime geçilmesi
+
+####Denetim
+
+Aşşağıdaki komutun çalıştırılması ile host başlıklarının zorunlu kılınmadığı siteler belirlenebilir
+
+%systemroot%\system32\inetsrv\appcmd list sites``
+
+Tüm siteler aşağıdakiler gibi sıralanacaktır.
+_SITE "Default Web Site" (id:1,bindings:http/*:80:test.com,state:Started) SITE "badsite" (id:3,bindings:http/*:80:,state:Started)_
+
+SSL olmayan tüm siteler için IP:port:host üçlüsünün olduğundan emin olun.
+
+####Geliştirme
+
 
 
 
