@@ -28,3 +28,7 @@ Varsayılan web sitesinin içinde bulunan app1 isimli uygulamanın "mapping" aya
 4. app1 uygulamasına tıklayın
 5. Aksiyonlar sekmesinde temel ayarlar bölümüne tıklayın
 6. Fiziksel yol kısmında, yeni yol olarak örnekteki gibi _D:\wwwroot\app1_ olarak tanımlayın
+
+#####Referanslar
+1. [http://technet.microsoft.com/en-us/library/cc179961.aspx](http://technet.microsoft.com/en-us/library/cc179961.aspx)
+2. [http://blogs.iis.net/thomad/archive/2008/02/10/moving-the-iis7-inetpub-directory-to-a-different-drive.aspx](http://blogs.iis.net/thomad/archive/2008/02/10/moving-the-iis7-inetpub-directory-to-a-different-drive.aspx)
