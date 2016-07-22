@@ -1,8 +1,36 @@
 # Microsoft 8.x-Sıkılaştırma-Kılavuzu
+
+##Etki Tanımı
+
+###Seviye1
+
+*Pratik ve Akılcı
+
+*Güvenlik konusunda net bir fayda sağlayacaktır
+
+*Uygulamaya geçirilmesi zor mevcut teknolojiler dahilinde zor değil
+
+###Seviye2
+
+*Güvenliğin herşeyden önemli olduğu ortamlarda veya kullanım durumları için tasarlanmıştır
+
+*Derinlemesine Güvenlik prensibine göre çalışır 
+
+*Kurulu teknolojilerin performansında düşüklüğe yol açabilir
+
 ##1.ÖNERİLER
+
 ###1.1 Temel Ayarlar
+
 Bu bölümde temel Web Sunucu düzeyinde öneriler vardır
 ####1.1.1 Web İçeriğinin Sistem Bölümü Üzerinde Olmadığından Emin Olun
+######Etkileri
+
+#######IIS 8.0
+
+*Level 1 - IIS 8.0
+*Level 1 - IIS 8.5
+
 IIS de, tüm web kaynakları diskteki fiziksel alanlara sanal dizinler yoluyla eşleştirilir. Tavsiye edilen sanal dizinlerin Sistem Disk Volume üzerine bir yerlere gelmeyecek şekilde map etmesidir.
 
 #####Web içeriği ile Sistem dosyalarının izole edilmesi aşağıdaki durumların oluşma ihtimalini azaltabilir.
@@ -32,3 +60,7 @@ Varsayılan web sitesinin içinde bulunan app1 isimli uygulamanın "mapping" aya
 #####Referanslar
 1. [http://technet.microsoft.com/en-us/library/cc179961.aspx](http://technet.microsoft.com/en-us/library/cc179961.aspx)
 2. [http://blogs.iis.net/thomad/archive/2008/02/10/moving-the-iis7-inetpub-directory-to-a-different-drive.aspx](http://blogs.iis.net/thomad/archive/2008/02/10/moving-the-iis7-inetpub-directory-to-a-different-drive.aspx)
+
+####1.1.2 Tüm Siteler İçin Host Başlıklarını Zorunlu Kıl
+
+
