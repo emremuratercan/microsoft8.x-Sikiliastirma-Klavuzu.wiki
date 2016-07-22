@@ -24,12 +24,14 @@
 
 Bu bölümde temel Web Sunucu düzeyinde öneriler vardır
 ####1.1.1 Web İçeriğinin Sistem Bölümü Üzerinde Olmadığından Emin Olun
-######Etkileri
 
-#######IIS 8.0
+####Etkileri
 
 *Level 1 - IIS 8.0
+
 *Level 1 - IIS 8.5
+
+####Tanımı
 
 IIS de, tüm web kaynakları diskteki fiziksel alanlara sanal dizinler yoluyla eşleştirilir. Tavsiye edilen sanal dizinlerin Sistem Disk Volume üzerine bir yerlere gelmeyecek şekilde map etmesidir.
 
@@ -64,3 +66,12 @@ Varsayılan web sitesinin içinde bulunan app1 isimli uygulamanın "mapping" aya
 ####1.1.2 Tüm Siteler İçin Host Başlıklarını Zorunlu Kıl
 
 
+####Etkileri
+
+*Level 1 - IIS 8.0
+
+*Level 1 - IIS 8.5
+
+####Tanımı
+
+Sunucu başlıkları aynı IP adresi ve port üzerinde birden fazla web sitelerini barındırma yeteneği sağlar.Sunucu başlıklarının tüm siteler için yapılandırılmış olması tavsiye edilir.
