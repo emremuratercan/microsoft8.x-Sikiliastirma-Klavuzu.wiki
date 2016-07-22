@@ -35,7 +35,9 @@ Bu bölümde temel Web Sunucu düzeyinde öneriler vardır
 
 IIS de, tüm web kaynakları diskteki fiziksel alanlara sanal dizinler yoluyla eşleştirilir. Tavsiye edilen sanal dizinlerin Sistem Disk Volume üzerine bir yerlere gelmeyecek şekilde map etmesidir.
 
-#####Web içeriği ile Sistem dosyalarının izole edilmesi aşağıdaki durumların oluşma ihtimalini azaltabilir.
+#####Nedeni
+
+Web içeriği ile Sistem dosyalarının izole edilmesi aşağıdaki durumların oluşma ihtimalini azaltabilir.
 
 * Web siteleri/uygulamaları sistem disk alanını işgal etmez
 
@@ -45,7 +47,7 @@ Sistem bölümüne herhangi bir sanal dizinin map etmediğinden emin olmak için
 
 %systemroot%\system32\inetsrv\appcmd list vdir``
 
-######Geliştirme
+#####Geliştirme
 * _C:\inetpub\wwwroot\_ ın içine göz atın
 * Web içeriğini `D:\webroot`\ gibi kısıtlanmış ve sistem sürücüsü içermeyen bir alana kesin ya da kopyalayın.
 * Tüm uygulamalar ve sanal dizinlerin yeni alana map etmesini sağlayaın.
@@ -75,3 +77,8 @@ Varsayılan web sitesinin içinde bulunan app1 isimli uygulamanın "mapping" aya
 ####Tanımı
 
 Sunucu başlıkları aynı IP adresi ve port üzerinde birden fazla web sitelerini barındırma yeteneği sağlar.Sunucu başlıklarının tüm siteler için yapılandırılmış olması tavsiye edilir.
+
+#####Nedeni
+
+
+
