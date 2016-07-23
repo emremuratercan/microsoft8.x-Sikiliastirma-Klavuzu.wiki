@@ -128,3 +128,10 @@ Host Headerların ayarlarını yapmak için aşağıdaki işlemler yapılmalıd�
 3. [http://www.sslshopper.com/article-ssl-host-headers-in-iis-7.html](http://www.sslshopper.com/article-ssl-host-headers-in-iis-7.html)
 
 4. [http://blogs.iis.net/thomad/archive/2008/01/25/ssl-certificates-on-sites-with-host-headers.aspx](http://blogs.iis.net/thomad/archive/2008/01/25/ssl-certificates-on-sites-with-host-headers.aspx)
+
+####Dizin Taramayı Devre Dışı Bırak
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+* Level 1 - IIS 8.5
