@@ -105,19 +105,19 @@ SSL olmayan tüm siteler için IP:port:host üçlüsünün olduğundan emin olun
 
 Host Headerların ayarlarını yapmak için aşağıdaki işlemler yapılmalıdır.
 
-1.IIS Menegerı açın
+1. IIS Menegerı açın
 
-2.Bağlantılar sekmesinde Expand Sites Node u ve Varsayılan Web Sitesini seçin.
+2. Bağlantılar sekmesinde Expand Sites Node u ve Varsayılan Web Sitesini seçin.
 
-3.Aksiyonlar sekmesinde Bağlayıcılar ı tıklayın
+3. Aksiyonlar sekmesinde Bağlayıcılar ı tıklayın
 
 4.Site bağlayıcıları diyalog kutusunda hangi host header larının ayarlanacağını seçin
 
-5.Düzenle yi tıklayın
+5. Düzenle yi tıklayın
 
-6.Host name altında, sitelerin FQDN lerini girin. örn:<www.examplesite.com>
+6. Host name altında, sitelerin FQDN lerini girin. örn:<www.examplesite.com>
 
-7.Tamam'ı tıklayın ve kapatın
+7. Tamam'ı tıklayın ve kapatın
 
 
 ####Referanslar
@@ -200,13 +200,13 @@ _ApplicationPoolIdentity_' nin altında bu tanımların yapılması olası zarar
 
 Uygulama havuzlarının ApplicationPoolIdentity altında çalıştığından emin olmak için
 
-1.IIS Managerı aç
+1. IIS Managerı aç
 
-2.Machine nodeunun altındaki Application Pools nodunu açın, uygulama havuzu seçimi doğrulanacak
+2. Machine nodeunun altındaki Application Pools nodunu açın, uygulama havuzu seçimi doğrulanacak
 
-3.Application Pool'a sağ tıklayın ve gelişmiş seçeneklere gelin
+3. Application Pool'a sağ tıklayın ve gelişmiş seçeneklere gelin
 
-4.Process Model'in altında ApplicationPoolIdentity nin ayarlanmış olduğundan emin olun
+4. Process Model'in altında ApplicationPoolIdentity nin ayarlanmış olduğundan emin olun
 
 Bu ayarlar _applicationHost.config _dosyasının içinde kaydedilir. ApplicationPoolIdentity nin içinde değişik (yeni) bir kullanım durumunun varlığını kontrol etmek için aşağıdaki komutu çalıştırın.
 
@@ -217,17 +217,17 @@ Bu ayarlar _applicationHost.config _dosyasının içinde kaydedilir. Application
 
 Varsayılan uygulama havuzu tanımlayıcıları varsayılan olarak AppCmd.exe tanımıyla çalışıyor olabilir. Bunu ApplicationPoolIdentity değiştirmek için aşağıdakiler yapılmalıdır.
 
-1.IIS Manger GUI yi açın
+1. IIS Manger GUI yi açın
 
-2.Bağlantılar sekmesinde server nodu expand edin ve Application pools'u tıklayın
+2. Bağlantılar sekmesinde server nodu expand edin ve Application pools'u tıklayın
 
-3.Application Pools sayfasında DefaultAppPool u seçin ve aksiyonlar bölümünden gelişmiş ayarları seçin.
+3. Application Pools sayfasında DefaultAppPool u seçin ve aksiyonlar bölümünden gelişmiş ayarları seçin.
 
-4.Düzgün bir şekilde tanımlayabilmek için '...' bölümüne tıklayın ve ve Application Pool Identity dialog boxı açın
+4. Düzgün bir şekilde tanımlayabilmek için '...' bölümüne tıklayın ve ve Application Pool Identity dialog boxı açın
 
-5.Built-in account kısmına gelin ve ApplicationPoolIdentity seçeneğini seçin, ya da bu amaçla yapılmış özel bir kullanıcı uygulamasıda seçebilirsiniz.
+5. Built-in account kısmına gelin ve ApplicationPoolIdentity seçeneğini seçin, ya da bu amaçla yapılmış özel bir kullanıcı uygulamasıda seçebilirsiniz.
 
-6.IIS i yeniden başlatın
+6. IIS i yeniden başlatın
 
 AppCmd.exe kullanarak _ApplicationPool _ dan _ApplicationPoolIdentity _e geçirmek için aşağıdaki komutu kullanın.
 
@@ -235,15 +235,15 @@ AppCmd.exe kullanarak _ApplicationPool _ dan _ApplicationPoolIdentity _e geçirm
 
 #####Referanslar
 
-1.[http://technet.microsoft.com/en-us/library/cc771170%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc771170%28WS.10%29.aspx)
+1. [http://technet.microsoft.com/en-us/library/cc771170%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc771170%28WS.10%29.aspx)
 
-2.[http://learn.iis.net/page.aspx/140/understanding-built-in-user-and-group-accounts-in-iis-7/](http://learn.iis.net/page.aspx/140/understanding-built-in-user-and-group-accounts-in-iis-7/)
+2. [http://learn.iis.net/page.aspx/140/understanding-built-in-user-and-group-accounts-in-iis-7/](http://learn.iis.net/page.aspx/140/understanding-built-in-user-and-group-accounts-in-iis-7/)
 
-3.[http://learn.iis.net/page.aspx/624/application-pool-identities/](http://learn.iis.net/page.aspx/624/application-pool-identities/)
+3. [http://learn.iis.net/page.aspx/624/application-pool-identities/](http://learn.iis.net/page.aspx/624/application-pool-identities/)
 
-4.[http://learn.iis.net/page.aspx/202/application-pool-identity-as-anonymous-user/](http://learn.iis.net/page.aspx/202/application-pool-identity-as-anonymous-user/)
+4. [http://learn.iis.net/page.aspx/202/application-pool-identity-as-anonymous-user/](http://learn.iis.net/page.aspx/202/application-pool-identity-as-anonymous-user/)
 
-5.[http://blogs.iis.net/tomwoolums/archive/2008/12/17/iis-7-0-application-pools.aspx](http://blogs.iis.net/tomwoolums/archive/2008/12/17/iis-7-0-application-pools.aspx)
+5. [http://blogs.iis.net/tomwoolums/archive/2008/12/17/iis-7-0-application-pools.aspx](http://blogs.iis.net/tomwoolums/archive/2008/12/17/iis-7-0-application-pools.aspx)
 
 ####1.1.5 Siteler İçin Özel Uygulama Havuzları Olmasını Sağlayın
 
@@ -257,4 +257,25 @@ AppCmd.exe kullanarak _ApplicationPool _ dan _ApplicationPoolIdentity _e geçirm
 
 IIS 8.0 ile Application Pool Identities denilen yeni bir güvenlik kavramı geldi. Bunun sayesinde uygulama havuzları yeni bir lokal ya da domain kullanıcısına gerek olmaksızın özel hesaplar altından yürütülebiliyor. Tüm sitelerin özel olarak tanımlanmış Application Poolların altında koşması öneriliyor.
 
+#####Nedeni
+
+Bu tanımlamaların yapılması sayesinde yoğun kaynaklı uygulamalar kendi application poolarına atanacaklardır ve bu da server ve uygulama üzerinde performans artmasını sağlayabilir. Bunun yanı sıra uygulama erişilebilirliğine de olumlu katkısı olabilir. Eğer bir pooldaki uygulama çökerse başka pooldaki uygulamalar bu çökmeden etkilenmeyeceklerdir. Son olarak da izole edilme işlemini sağlayacaktır ve bir uygulamadan diğer uygulmanın verilerinin ele geçirilmesinin önüne geçecektir.
+
+####Denetim
+
+Aşşağıdaki appcmd.exe komutu ile konfigüre edilmiş tüm uygulamaların listeleri çıkar. Bunun içinde hangi sitelerin içlerinde olduğu hangi poolun onlara servis verdiğini ve hengi uygulama havuz tanımının altında çalıştıpı vardır.
+
+`%systemroot%\system32\inetsrv\appcmd list app`
+
+Bu komutun çıktısı aşağıdaki gibidir.
+
+_APP "Default Web Site/" (applicationPool:DefaultAppPool)_
+
+Yukarıdaki komutun çalıştırılıp tüm siteler için özel application poolun atandığından emin olun.
+
+#####Geliştirme
+
+1. IIS Managerı açın
+
+2. Machine node un altındaki siteleri açın
 
