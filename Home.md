@@ -106,12 +106,25 @@ SSL olmayan tüm siteler için IP:port:host üçlüsünün olduğundan emin olun
 Host Headerların ayarlarını yapmak için aşağıdaki işlemler yapılmalıdır.
 
 1.IIS Menegerı açın
+
 2.Bağlantılar sekmesinde Expand Sites Node u ve Varsayılan Web Sitesini seçin.
+
 3.Aksiyonlar sekmesinde Bağlayıcılar ı tıklayın
+
 4.Site bağlayıcıları diyalog kutusunda hangi host header larının ayarlanacağını seçin
+
 5.Düzenle yi tıklayın
+
 6.Host name altında, sitelerin FQDN lerini girin. örn:<www.examplesite.com>
+
 7.Tamam'ı tıklayın ve kapatın
 
 
+####Referanslar
+1. [http://technet.microsoft.com/en-us/library/cc753195%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc753195%28WS.10%29.aspx)
 
+2. [http://crypto.stanford.edu/dns/dns-rebinding.pdf](http://crypto.stanford.edu/dns/dns-rebinding.pdf)
+
+3. [http://www.sslshopper.com/article-ssl-host-headers-in-iis-7.html](http://www.sslshopper.com/article-ssl-host-headers-in-iis-7.html)
+
+4. [http://blogs.iis.net/thomad/archive/2008/01/25/ssl-certificates-on-sites-with-host-headers.aspx](http://blogs.iis.net/thomad/archive/2008/01/25/ssl-certificates-on-sites-with-host-headers.aspx)
