@@ -101,6 +101,17 @@ SSL olmayan tüm siteler için IP:port:host üçlüsünün olduğundan emin olun
 
 ####Geliştirme
 
+%systemroot%\system32\inetsrv\appcmd list sites`` ile tüm sitelerin bir listesini elde edin.
+
+Host Headerların ayarlarını yapmak için aşağıdaki işlemler yapılmalıdır.
+
+1.IIS Menegerı açın
+2.Bağlantılar sekmesinde Expand Sites Node u ve Varsayılan Web Sitesini seçin.
+3.Aksiyonlar sekmesinde Bağlayıcılar ı tıklayın
+4.Site bağlayıcıları diyalog kutusunda hangi host header larının ayarlanacağını seçin
+5.Düzenle yi tıklayın
+6.Host name altında, sitelerin FQDN lerini girin. örn:<www.examplesite.com>
+7.Tamam'ı tıklayın ve kapatın
 
 
 
