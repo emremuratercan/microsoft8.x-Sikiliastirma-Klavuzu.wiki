@@ -376,3 +376,57 @@ Global yetkilendirme kuralı sayfalardaki hiyerarşik kalıtım ile erişim kıs
 
 ####Denetim 
 
+1. IIS Manager'a bağlanın
+
+2. Yetkilendirmenin yapılmış olduğu siteyi ya da uygulamayı seçin
+
+3. Yetkilendirme kurallarını seçin ve doğrulayın.
+
+Bir uygulamayı/ içeriği/ siteyi _Administrators_ grubu hariç erişime kapatmak için web.config dosyasında aşağıdaki değişiklikler yapılmalıdır.
+
+<configuration>
+
+<system.webServer>
+
+<security>
+
+<authorization>
+
+<remove users="*" roles="" verbs="" />
+
+<add accessType="Allow" roles="administrators" />
+
+</authorization>
+
+</security> 
+
+</system.webServer>
+
+</configuration>``
+
+
+#####Geliştirme
+
+Server seviyesinde IIS Manger ile URL yetkilendirmesi yapılması için aşağıdakilerin yapılması gerekmektedir.
+
+1. IIS Manager a bağlanın
+
+2. Serverı seçin
+
+3. Yetkilendirme kuralını seçin
+
+4. "Tüm Kullanıcılara İzin Ver" kuralını kaldırın
+
+5. Yeni izin kuralı ekleyi tıklayın
+
+6. İstediğiniz kullanıcılara, gruplara, rollere göre istediğiniz tüm web sitelerine ve uygulamalara yetkilendirmeleri verin
+
+#####Referanslar
+
+1. [http://learn.iis.net/page.aspx/142/understanding-iis-70-url-authorization/](http://learn.iis.net/page.aspx/142/understanding-iis-70-url-authorization/)
+
+2. [http://learn.iis.net/page.aspx/110/changes-between-iis6-and-iis7-security/](http://learn.iis.net/page.aspx/110/changes-between-iis6-and-iis7-security/)
+
+
+####1.2.2 Hassas Site İçeriklerine Sadece Yetkilendirme Prensiplerine Göre Erişim Yapılabilsin
+
