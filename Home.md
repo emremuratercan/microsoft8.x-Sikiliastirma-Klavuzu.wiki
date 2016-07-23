@@ -1,28 +1,29 @@
 # Microsoft 8.x-Sıkılaştırma-Kılavuzu
 
-##Etki Tanımı
+###Etki Tanımı
 
-###Seviye1
+####Seviye1
 
-*Pratik ve Akılcı
+* Pratik ve Akılcı
 
-*Güvenlik konusunda net bir fayda sağlayacaktır
+* Güvenlik konusunda net bir fayda sağlayacaktır
 
-*Uygulamaya geçirilmesi zor mevcut teknolojiler dahilinde zor değil
+* Uygulamaya geçirilmesi zor mevcut teknolojiler dahilinde zor değil
 
-###Seviye2
+####Seviye2
 
-*Güvenliğin herşeyden önemli olduğu ortamlarda veya kullanım durumları için tasarlanmıştır
+* Güvenliğin herşeyden önemli olduğu ortamlarda veya kullanım durumları için tasarlanmıştır
 
-*Derinlemesine Güvenlik prensibine göre çalışır 
+* Derinlemesine Güvenlik prensibine göre çalışır 
 
-*Kurulu teknolojilerin performansında düşüklüğe yol açabilir
+* Kurulu teknolojilerin performansında düşüklüğe yol açabilir
 
 ##1.ÖNERİLER
 
 ###1.1 Temel Ayarlar
 
 Bu bölümde temel Web Sunucu düzeyinde öneriler vardır
+
 ####1.1.1 Web İçeriğinin Sistem Bölümü Üzerinde Olmadığından Emin Olun
 
 ####Etkileri
@@ -352,3 +353,26 @@ _anonymousAuthentication_ ı ayarlamak için _AppCmd.exe _ de kullanılacak komu
 1. [http://learn.iis.net/page.aspx/202/application-pool-identity-as-anonymous-user/](http://learn.iis.net/page.aspx/202/application-pool-identity-as-anonymous-user/)
 
 2. [http://learn.iis.net/page.aspx/624/application-pool-identities/](http://learn.iis.net/page.aspx/624/application-pool-identities/)
+
+###1.2YETKİLENDİRMELERİN AYARLANMASI
+
+Bu bölümde IIS ile farklı katmanlardaki yetkilendirme ayarları bulunmaktadır.
+
+####1.2.1 Global Yetkilendirme Kısıtı Koyun
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+IIS 7 ile URL yetkilendirme gelmişti ki bu ekstra güvenlik sağlamaktadır. Yetkilendirme kuralları server tarafında, web sitesi tarafında, klasöde (sanal dizinler dahil) ya da dosya seviyesinde tanımlanabilir. İçerideki ana URL yetkilendirmesi gelen tüm isteklere cevap dönmesi şeklindedir.
+
+#####Nedeni
+
+Global yetkilendirme kuralı sayfalardaki hiyerarşik kalıtım ile erişim kısıtı getirir. Eğer erişim kısıtında olan içerik başka bir yere kopyalanır ise yetkilendirme kuralı onunla birlikte devam eder. Bu özellik de mevcut ve gelecekte oluşabilecek kopya veriyi sadece yetkili kişilerin ulaşabilmesine yardımcı olur. Yanlışlıkla girilebilecek olan yetkisiz erişimlerin önüne geçilmesine katkıda bulunur.
+
+####Denetim 
+
