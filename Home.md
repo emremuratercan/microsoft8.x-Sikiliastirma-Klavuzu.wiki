@@ -27,9 +27,9 @@ Bu bölümde temel Web Sunucu düzeyinde öneriler vardır
 
 ####Etkileri
 
-*Level 1 - IIS 8.0
+* Level 1 - IIS 8.0
 
-*Level 1 - IIS 8.5
+* Level 1 - IIS 8.5
 
 ####Tanımı
 
@@ -72,9 +72,9 @@ Varsayılan web sitesinin içinde bulunan app1 isimli uygulamanın "mapping" aya
 
 ####Etkileri
 
-*Level 1 - IIS 8.0
+* Level 1 - IIS 8.0
 
-*Level 1 - IIS 8.5
+* Level 1 - IIS 8.5
 
 ####Tanımı
 
@@ -249,9 +249,9 @@ AppCmd.exe kullanarak _ApplicationPool _ dan _ApplicationPoolIdentity _e geçirm
 
 ####Etkileri
 
-*Level 1 - IIS 8.0
+* Level 1 - IIS 8.0
 
-*Level 1 - IIS 8.5
+* Level 1 - IIS 8.5
 
 ####Tanımı
 
