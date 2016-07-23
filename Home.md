@@ -185,6 +185,76 @@ appcmd.exe yi çalıştırarak kolay bir şekilde kullanıcı arayüzünden ya d
 
 ####Tanımı
 
-Uygulama havuzu çalışan processlerde gerçek kullanıcıları/yetkilileri tanımlar. Doğru kullanıcıyı yetkilendirmek uygulamanın düzgün şekilde çalışmasına katkıda bulunabilir. Ayrıca bu yetkilendirmeler sistemde güvenliği daha ileri boyuta taşır.Tüm uygulama havuzlarının kendine has bir kimlik altında çalıştırılması önerilir.
+Uygulama havuzu çalışan işlemlerde gerçek kullanıcıları/yetkilileri tanımlar. Doğru kullanıcıyı yetkilendirmek uygulamanın düzgün şekilde çalışmasına katkıda bulunabilir. Ayrıca bu yetkilendirmeler sistemde güvenliği daha ileri boyuta taşır. Tüm uygulama havuzlarının kendine has bir kimlik altında çalıştırılması önerilir.
 IIS 8.0 uygulama havuzları kullanımında da ek olarak _mümkün olan en az yetki hakkı_ prensibine uygun yapı vardır. Ağ servisi dışındakilerde varsayılan uygulama havuzu kimliklerinin en az yetki prensibine göre değiştirilmesi tavsiye edilir.
-...IIS 8.0 da izolasyonu sağlamak için uygulama havuzları ayrı ayrı tanımlanabilir. Eğer web sitesi için herhangi bir anonim kullanıcı konfigürasyonu yapılmamış ise hiçbir IIS otomatik olarak uygulama havuzu kimliği kullanmak üzere yapılandırılabilir. Bu web sitesi için kullanıcı hesaplarının sayısının şişmesinin büyük ölçüde önüne geçer ve hesapların yönetimini kolaylaştırır.
+
+IIS 8.0 da izolasyonu sağlamak için uygulama havuzları ayrı ayrı tanımlanabilir. Eğer web sitesi için herhangi bir anonim kullanıcı konfigürasyonu yapılmamış ise hiçbir IIS otomatik olarak uygulama havuzu kimliği kullanmak üzere yapılandırılabilir. Bu web sitesi için kullanıcı hesaplarının sayısının şişmesinin büyük ölçüde önüne geçer ve hesapların yönetimini kolaylaştırır. Uygulama havuzun kimliklerinde anonim kullanıcı tanımlaması yapılması tavsiye edilir.
+
+Uygulama Havuzu kimlikleri Windows Server 2008 ile kullanıma geçti. Kullanıcı havuzlarını tamamen özel son kullanıcı tanımları gerektirmediği sürece uygulama havuzlarının ApplicationPoolIdentity şeklinde çalıştırılması tavsiye edilir. Buna örnek olarak "Kerberos" kimlik doğrulaması kullanan web uygulamalarını örnek verebiliriz.
+
+####Denetim 
+
+_ApplicationPoolIdentity_' nin altında bu tanımların yapılması olası zararları minimuma indirir. Buna ek olarak hesap yöneticisi ve uygulma havuzları ayarlarını basitleşirir bu tanımlar.
+
+#####Geliştirme
+
+Uygulama havuzlarının ApplicationPoolIdentity altında çalıştığından emin olmak için
+
+1.IIS Managerı aç
+
+2.Machine nodeunun altındaki Application Pools nodunu açın, uygulama havuzu seçimi doğrulanacak
+
+3.Application Pool'a sağ tıklayın ve gelişmiş seçeneklere gelin
+
+4.Process Model'in altında ApplicationPoolIdentity nin ayarlanmış olduğundan emin olun
+
+Bu ayarlar _applicationHost.config _dosyasının içinde kaydedilir. ApplicationPoolIdentity nin içinde değişik (yeni) bir kullanım durumunun varlığını kontrol etmek için aşağıdaki komutu çalıştırın.
+
+%systemroot%\system32\inetsrv\appcmd list config /section:applicationPools``
+
+
+#####Geliştirme
+
+Varsayılan uygulama havuzu tanımlayıcıları varsayılan olarak AppCmd.exe tanımıyla çalışıyor olabilir. Bunu ApplicationPoolIdentity değiştirmek için aşağıdakiler yapılmalıdır.
+
+1.IIS Manger GUI yi açın
+
+2.Bağlantılar sekmesinde server nodu expand edin ve Application pools'u tıklayın
+
+3.Application Pools sayfasında DefaultAppPool u seçin ve aksiyonlar bölümünden gelişmiş ayarları seçin.
+
+4.Düzgün bir şekilde tanımlayabilmek için '...' bölümüne tıklayın ve ve Application Pool Identity dialog boxı açın
+
+5.Built-in account kısmına gelin ve ApplicationPoolIdentity seçeneğini seçin, ya da bu amaçla yapılmış özel bir kullanıcı uygulamasıda seçebilirsiniz.
+
+6.IIS i yeniden başlatın
+
+AppCmd.exe kullanarak _ApplicationPool _ dan _ApplicationPoolIdentity _e geçirmek için aşağıdaki komutu kullanın.
+
+%systemroot%\system32\inetsrv\appcmd set config /section:applicat``ionPools /[name='<your apppool>'].processModel.identityType:ApplicationPoolIdentity
+
+#####Referanslar
+
+1.[http://technet.microsoft.com/en-us/library/cc771170%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc771170%28WS.10%29.aspx)
+
+2.[http://learn.iis.net/page.aspx/140/understanding-built-in-user-and-group-accounts-in-iis-7/](http://learn.iis.net/page.aspx/140/understanding-built-in-user-and-group-accounts-in-iis-7/)
+
+3.[http://learn.iis.net/page.aspx/624/application-pool-identities/](http://learn.iis.net/page.aspx/624/application-pool-identities/)
+
+4.[http://learn.iis.net/page.aspx/202/application-pool-identity-as-anonymous-user/](http://learn.iis.net/page.aspx/202/application-pool-identity-as-anonymous-user/)
+
+5.[http://blogs.iis.net/tomwoolums/archive/2008/12/17/iis-7-0-application-pools.aspx](http://blogs.iis.net/tomwoolums/archive/2008/12/17/iis-7-0-application-pools.aspx)
+
+####1.1.5 Siteler İçin Özel Uygulama Havuzları Olmasını Sağlayın
+
+####Etkileri
+
+*Level 1 - IIS 8.0
+
+*Level 1 - IIS 8.5
+
+####Tanımı
+
+IIS 8.0 ile Application Pool Identities denilen yeni bir güvenlik kavramı geldi. Bunun sayesinde uygulama havuzları yeni bir lokal ya da domain kullanıcısına gerek olmaksızın özel hesaplar altından yürütülebiliyor. Tüm sitelerin özel olarak tanımlanmış Application Poolların altında koşması öneriliyor.
+
+
