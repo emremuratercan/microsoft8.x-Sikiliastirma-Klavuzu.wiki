@@ -329,4 +329,26 @@ _applicationHost.config_ dosyasını açın _userName_ attributeunda boş string
 
  </system.webServer>
 
-komutlar olmalıdır.
+komutları olmalıdır.
+
+#####Geliştirme
+
+Anonymous User Identity IIS Manager GUI ile komut satırında AppCmd.exe ile, direkt olarak konfigürasyon dosyalarının düzenlenmesi ile ya da WMI script yazarak yapılabilir. _anonymousAuthentication_ kullanıcı ismini IIS Manager GUI de ekleyelim.
+
+1. IIS Manger GUI yi açıp istediğimiz serverı ya da uygulamayı bulun
+
+2. Özellikler görünümünde yetkilendirme kısmını bulup çift tıklayın
+
+3. Anonim Yetkilendirme seçeneğini seçip eylemler kısmından Düzenleyi seçin
+
+4. Application Pool kimliğini seçin ve tamam a basın
+
+_anonymousAuthentication_ ı ayarlamak için _AppCmd.exe _ de kullanılacak komut aşağıdaki gibidir.
+
+%windir%\system32\inetsrv\appcmd set config -section:anonymousAuthentication /username:"" --password``
+
+#####Referanslar
+
+1. [http://learn.iis.net/page.aspx/202/application-pool-identity-as-anonymous-user/](http://learn.iis.net/page.aspx/202/application-pool-identity-as-anonymous-user/)
+
+2. [http://learn.iis.net/page.aspx/624/application-pool-identities/](http://learn.iis.net/page.aspx/624/application-pool-identities/)
