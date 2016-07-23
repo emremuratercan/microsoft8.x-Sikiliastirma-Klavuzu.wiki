@@ -135,3 +135,31 @@ Host Headerların ayarlarını yapmak için aşağıdaki işlemler yapılmalıd�
 
 * Level 1 - IIS 8.0
 * Level 1 - IIS 8.5
+
+####Tanımı
+
+Dizin tarama, bir dizinin içeriğini bir web kullanıcısının isteği üzerine görüntüleyebilmesine olanak sağlar.Dizin tarama IIS içinde etkinleştirilirse kullanıcılar aşağıdaki iki koşulu sağlayarak dizindeki içeriğe erişebilirler.
+
+* URL den hiçbir özel dosya isteği yapılamaz.
+
+* Standart belge özelliği IIS içinde kapalıdır. Eğer açık ise de IIS varsayılan belge listesindeki isimlerle dosya dizinindeki isimleri eşleştiremezler.
+ 
+Dizin taramanın devre dışı bırakılması tavsiye edilir.
+
+####Nedeni
+
+IIS üzerinden dizin taramanın devre dışı bırakılması ile IIS üzerinden hassas içeriklere yanlışlıkla erişilip ifşa edilme ihtimalini azaltır.
+
+####Denetim
+
+Server seviyesinde dizin taramaya izin verilmediğini aşağıdaki komut ile doğrulayın.
+
+%systemroot%\system32\inetsrv\appcmd list config /section:directoryBrowse``
+
+Eğer tavsiye edilen duruma uygun ise aşağıdaki mesaj oluşacaktır
+
+_<system.webServer>_
+ _<directoryBrowse enabled="false" />_
+ _<system.webServer>_
+
+
