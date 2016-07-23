@@ -163,3 +163,15 @@ _<system.webServer>_
  _<system.webServer>_
 
 
+####Geliştirme
+
+appcmd.exe yi çalıştırarak kolay bir şekilde kullanıcı arayüzünden ya da konfigrasyon dosyasını el ile düzenleyerek dizin taraması ayarlanabilir. appcmd.exe dosyası komutu olarak aşağıdaki kod ile dizin tarama engellenebilir.
+
+%systemroot%\system32\inetsrv\appcmd set config /section:directoryBrowse /enabled:false``
+
+####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/cc725840%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc725840%28WS.10%29.aspx)
+
+2. [http://technet.microsoft.com/en-us/library/cc731109%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc731109%28WS.10%29.aspx)
+
