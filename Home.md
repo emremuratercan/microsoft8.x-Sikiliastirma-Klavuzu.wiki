@@ -182,3 +182,9 @@ appcmd.exe yi çalıştırarak kolay bir şekilde kullanıcı arayüzünden ya d
 * Level 1 - IIS 8.0
 
 * Level 1 - IIS 8.5
+
+####Tanımı
+
+Uygulama havuzu çalışan processlerde gerçek kullanıcıları/yetkilileri tanımlar. Doğru kullanıcıyı yetkilendirmek uygulamanın düzgün şekilde çalışmasına katkıda bulunabilir.Ayrıca bu yetkilendirmeler sistemde güvenliği daha ileri boyuta taşır.Tüm uygulama havuzlarının kendine has bir kimlik altında çalıştırılması önerilir.
+IIS 8.0 uygulama havuzları kullanımında da ek olarak _mümkün olan en az yetki hakkı_ prensibine uygun yapı vardır. Ağ servisi dışındakilerde varsayılan uygulama havuzu kimliklerinin en az yetki prensibine göre değiştirilmesi tavsiye edilir.
+IIS 8.0 da izolasyonu sağlamak için uygulama havuzları ayrı ayrı tanımlanabilir. Eğer web sitesi için herhangi bir anonim kullanıcı konfigürasyonu yapılmamış ise hiçbir IIS otomatik olarak uygulama havuzu kimliği kullanmak üzere yapılandırılabilir
