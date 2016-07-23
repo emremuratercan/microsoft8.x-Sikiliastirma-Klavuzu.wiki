@@ -175,3 +175,10 @@ appcmd.exe yi çalıştırarak kolay bir şekilde kullanıcı arayüzünden ya d
 
 2. [http://technet.microsoft.com/en-us/library/cc731109%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc731109%28WS.10%29.aspx)
 
+#### Uygulama Havuzu Kimliğini Kullanmak İçin Tüm Uygulama Havuzlarının Yapılandırılması
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
