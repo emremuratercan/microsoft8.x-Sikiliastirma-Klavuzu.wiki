@@ -297,3 +297,36 @@ Yukarıdaki komutun çalıştırılıp tüm siteler için özel application pool
 
 3. [http://learn.iis.net/page.aspx/624/application-pool-identities/](http://learn.iis.net/page.aspx/624/application-pool-identities/)
 
+####Anonim Kullanıcı Tanımları İçin Uygulama Havuzu Tanımlarını Kullanın
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+IIS 8 de izolasyonu sağlamak için, application poolları ayrı şekillerde tanımlanabilir. Eğer web sitesi için hiçbir anonim kullanıcı hesabı konfigüre edilmemiş ise IIS application poolu kullanarak otomatik olarak konfigüre edilebilir. Buda web sitesi için gerekli kullanıcı hesaplarının sayısını azaltır ve bunların yönetimini kolaylaştırır. Application pool da anonim kullanıcı tanımının kimliklendirilmesinin yapılması tavsiye edilir.
+
+#####Nedeni
+
+Bu tanımlamayı yapmak sitenin izolasyonun yapılmasına yardımcı olur. Minimum yetki prensibinin uygulanabilmesine katkıda bulunur. Bunlara ek olarak site yönetimini basitleştir.
+
+####Denetim 
+
+_applicationHost.config_ dosyasını açın _userName_ attributeunda boş stringde _anonymousAuthentication _olduğundan emin olun. Uygulama/ web siteleri/ sanal dizinleri için yine aynı konfigürasyon dosyasının alt kısmında etrafında _<location path="path/to/resource">_ tagleri ile çevrilenmiş 
+
+<system.webServer> 
+
+<security> 
+
+<authentication>
+
+ <anonymousAuthentication userName="" /> 
+
+</authentication> </security>
+
+ </system.webServer>
+
+komutlar olmalıdır.
