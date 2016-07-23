@@ -279,3 +279,21 @@ Yukarıdaki komutun çalıştırılıp tüm siteler için özel application pool
 
 2. Machine node un altındaki siteleri açın
 
+3. Değiştirilecek siteyi seçin
+
+4. Actions bölmesinde Temel ayarları seçin
+
+5. Seç i tıklayın (Application pool metin kutusunun yanında)
+
+6. Uygulanmasını istediğiniz Application Poolu seçin
+
+7. Seçtikten sonra TAMAM a tıklayın
+
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/cc753449%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc753449%28WS.10%29.aspx)
+
+2. [http://blogs.iis.net/tomwoolums/archive/2008/12/17/iis-7-0-application-pools.aspx](http://blogs.iis.net/tomwoolums/archive/2008/12/17/iis-7-0-application-pools.aspx)
+
+3. [http://learn.iis.net/page.aspx/624/application-pool-identities/](http://learn.iis.net/page.aspx/624/application-pool-identities/)
+
