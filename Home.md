@@ -439,3 +439,20 @@ Server seviyesinde IIS Manger ile URL yetkilendirmesi yapılması için aşağı
 ####Tanımı
 
 IIS 8 hem challenge tabanlı hem de login redirection tabanlı yetkilendirmeleri destekler. Challenge tabanlı yetkilendirmelerde (örn: Entegre edilmiş Windows yetkilendirmesi) serverın başlattığı challenge'ı kullanıcının doğru şekilde yanıtlaması gerekmektedir. Login redirection tabanlı yetkilendirmeler (örn: Form yetkilendirmesi) kimlik yetkilendirmesi prensibi ile hareket eder. Bu iki metoddan herhangi biri diğeri ile bağlanamaz.
+
+Public serverlar/ siteler tipik olarak anonim yetkilendirmeye elverişli şekilde ayarlanmışlardır. Bu metod public kullanımlı içerikler için genel hatlarıyla işlevseldir. Ancak public olmayan siteler, uygulamalar ya da izerikler işin içine girdiği zaman daha düzgün bir yetkilendirme mekanizması gerekmektedir. Yetkilendirme kimin siteye, uygulamaya, içeriğe erişme yetkilerinin bulunduğunu doğrulamayı sağlar. IIS 7 varsayılan olarak aşağıdaki yetkilendirme modülleri ile gelir.
+
+* Anonim yetkilendirme- Anonim kullanıcıların sitelere/ uygulamalara/ içeriklere girmesine izin verir
+
+* Integrated Windows Yetkilendirmesi- Kullanıcıları NTLM ya da Kerberos kullanarak yetkilendirir.Aktif dizine bağlanmak için Kerberos v5 i zorunlu kılar.
+
+* ASP.NET Impersonation - ASP.NET uygulamalarının default güvenlik ayarlarından farklı güvenlik contextinde çalıştırılmasını sağlar.
+
+* Form Yetkilendirilmesi - Kullanıcnın kullanıcı adı şifre girerek daha büyük veritabanları için yetkilendirilmesini sağlar
+
+* Temel Yetkilendirme - Sadece kullanıcı adı şifre ikilisi ile yetikilendirmeyi sağlar
+
+* Kullanıcı Sertifikası İle Yetkilendirme - SSL kullanarak kullanıcı sertifikası ile yetkilendirme yapar
+
+* Digest Authantication - Erişim isteğinde bulunan kişi için Windows domain controllerı kullanır
+
