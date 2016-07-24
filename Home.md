@@ -858,4 +858,14 @@ Ayarlamak istediğiniz uygulamanın konfigürasyon dosyasını açın ve _creden
 
 </system.web>
 
- </configuration>``
+ </configuration>
+
+#####Geliştirme
+
+Yetkilendirme modu; _machine.config_, root seviyesinde _web.config_ ya da  uygulama seviyesinde _web.config_ dosyaları altından düzenlenebilir.
+
+1. Kimliklerin tutulduğu dosyayı açın
+
+2. <credentials> elementini bulun
+
+[http://msdn.microsoft.com/en-us/library/bb422401%28VS.90%29.aspx](http://msdn.microsoft.com/en-us/library/bb422401%28VS.90%29.aspx)
