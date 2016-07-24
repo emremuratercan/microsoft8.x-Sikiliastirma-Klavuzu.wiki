@@ -465,3 +465,35 @@ Yetkilendirme işlemleri sayesinde yetkisiz kişilerin verilere ya da servislere
 ####Denetim 
 
 Yetkilendirme işleminden emin olmak için _web.config_ dosyasını açın.Yetkilendirme yapılmasını garantilemek istedğiniz yerin çevresini _<authentication>_ tagları ile çevreleyin. Örnekte bir form form yetkilendirmesi vardır, çerezler herzaman kullanılacaktır ve SSL zorunludurur.
+
+<system.web>
+
+<authentication>
+
+<forms cookieless="UseCookies" requireSSL="true" />
+
+</authentication>
+
+</system.web>``
+
+#####Geliştirme
+
+Yetkilendirme işlemi kullanıcı arayüzü ile, AppCmd.exe dosyası ile, konfigürasyon dosyasını manuel olarak değiştirerek, ya da WMI scriptleri yazılarak yapılabilir. IIS Manger GUI ile hassas verileri için yetkilendirme yapmak için:
+
+1. IIS Mangerı açın ve hassas verilerin neler olduğunu belirleyin
+
+2. Features görünümünde yetkilendirmeyi çift tıklayın
+
+3. Yetkilendirme sayfasında authantication modüle ün açık olduğundan emin olun ayrıca anonim  yetkilendirme de açık olmalıdır.
+
+4. Eğer gerekiyorsa istediğiniz yetkilendirme modülünü seçin ve sonra Actions panelinden aktifleştir tuşuna basın
+
+#####Referanslar
+
+1. [http://learn.iis.net/page.aspx/377/using-aspnet-forms-authentication/rev/1](http://learn.iis.net/page.aspx/377/using-aspnet-forms-authentication/rev/1)
+
+2. [http://learn.iis.net/page.aspx/244/how-to-take-advantage-of-the-iis7-integrated-pipeline/](http://learn.iis.net/page.aspx/244/how-to-take-advantage-of-the-iis7-integrated-pipeline/)
+
+3. [http://technet.microsoft.com/en-us/library/cc733010%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc733010%28WS.10%29.aspx)
+
+4. [http://msdn.microsoft.com/en-us/library/aa480476.aspx](http://msdn.microsoft.com/en-us/library/aa480476.aspx)
