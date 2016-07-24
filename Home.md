@@ -430,3 +430,12 @@ Server seviyesinde IIS Manger ile URL yetkilendirmesi yapılması için aşağı
 
 ####1.2.2 Hassas Site İçeriklerine Sadece Yetkilendirme Prensiplerine Göre Erişim Yapılabilsin
 
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+IIS 8 hem challenge tabanlı hem de login redirection tabanlı yetkilendirmeleri destekler. Challenge tabanlı yetkilendirmelerde (örn: Entegre edilmiş Windows yetkilendirmesi) serverın başlattığı challenge'ı kullanıcının doğru şekilde yanıtlaması gerekmektedir. Login redirection tabanlı yetkilendirmeler (örn: Form yetkilendirmesi) kimlik yetkilendirmesi prensibi ile hareket eder. Bu iki metoddan herhangi biri diğeri ile bağlanamaz.
