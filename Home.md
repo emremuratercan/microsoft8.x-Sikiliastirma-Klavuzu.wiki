@@ -629,3 +629,7 @@ Hangi uygulamada yapacaksanız o uygulamanın _web.config_ dosyasını açın. _
 </authentication>
 
 </system.web>``
+
+#####Geliştirme
+
+Çerez koruma modu kullanıcı arayüzü ile, AppCmd.exe dosyası ile, konfigürasyon dosyasını manuel olarak değiştirerek, ya da WMI scriptleri yazılarak yapılabilir.
