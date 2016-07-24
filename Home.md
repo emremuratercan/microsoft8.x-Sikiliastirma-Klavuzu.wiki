@@ -48,7 +48,7 @@ Web içeriği ile Sistem dosyalarının izole edilmesi aşağıdaki durumların 
 
 Sistem bölümüne herhangi bir sanal dizinin map etmediğinden emin olmak için aşağıdaki komutu çalıştırabilirsiniz
 
-%systemroot%\system32\inetsrv\appcmd list vdir``
+%systemroot%\system32\inetsrv\appcmd list vdir
 
 #####Geliştirme
 * _C:\inetpub\wwwroot\_ ın içine göz atın
@@ -168,7 +168,7 @@ _<system.webServer>_
 
 appcmd.exe yi çalıştırarak kolay bir şekilde kullanıcı arayüzünden ya da konfigrasyon dosyasını el ile düzenleyerek dizin taraması ayarlanabilir. appcmd.exe dosyası komutu olarak aşağıdaki kod ile dizin tarama engellenebilir.
 
-%systemroot%\system32\inetsrv\appcmd set config /section:directoryBrowse /enabled:false``
+%systemroot%\system32\inetsrv\appcmd set config /section:directoryBrowse /enabled:false
 
 ####Referanslar
 
@@ -633,4 +633,19 @@ Hangi uygulamada yapacaksanız o uygulamanın _web.config_ dosyasını açın. _
 
 #####Geliştirme
 
-Çerez koruma modu kullanıcı arayüzü ile, AppCmd.exe dosyası ile, konfigürasyon dosyasını manuel olarak değiştirerek, ya da WMI scriptleri yazılarak yapılabilir.
+Çerez koruma modu kullanıcı arayüzü ile, AppCmd.exe dosyası ile, konfigürasyon dosyasını manuel olarak değiştirerek, ya da WMI scriptleri yazılarak yapılabilir. IIS Managerı kullanarak:
+
+1. IIS Managerı açın ve Form yetkilendirmesinin olduğu yere gelin
+
+2.  Features görünümünde yetkilendirmeyi çift tıklayın
+
+3. Yetkilendirme sayfasında Forms Authantication'ı seçin
+
+4. Actions panelinde düzenleyi tıklayın
+
+5. Çerez ayarları bölümünden aşağı doğru bakarak güvenlik modunun şifreleme ve doğrulama olarak ayarlandığından emin olun
+
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/cc731804%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc731804%28WS.10%29.aspx)
+
