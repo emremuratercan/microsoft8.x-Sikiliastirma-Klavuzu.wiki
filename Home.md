@@ -508,7 +508,7 @@ Yetkilendirme işlemi kullanıcı arayüzü ile, AppCmd.exe dosyası ile, konfig
 
 ####Tanımı
 
-Form tabanlı yetkilendirme yapıldığı sitede server ile kullanıcı arasındaki kimlik iletişimi açık metin olarak gidebilir. Bundan dolayı özellikle public şekilde erişebilir bir site ise SSl ile encrypt olarak iletişim kurulması önemlidir.Form tabanlı yetkilendirme yapan ve public olarak erişilebilen sitelerin her yerinde SSL kullanılması tavsiye edilir.
+Form tabanlı yetkilendirme yapıldığı sitede server ile kullanıcı arasındaki kimlik iletişimi açık metin olarak gidebilir. Bundan dolayı özellikle public şekilde erişebilir bir site ise SSl ile encrypt olarak iletişim kurulması önemlidir. Form tabanlı yetkilendirme yapan ve public olarak erişilebilen sitelerin her yerinde SSL kullanılması tavsiye edilir.
 
 #####Nedeni
 
@@ -549,6 +549,7 @@ Sitede, hassas içerik olan yerde uygulamada SSl'i zorunlu kılmak için _web.co
 ####Etkileri
 
 * Level 2 - IIS 8.0
+
 * Level 2 - IIS 8.5
 
 ####Tanımı
@@ -680,3 +681,81 @@ _%ALLUSERSPROFILE%\Microsoft\Crypto\RSA\MachineKeys\76944fb33636aeddb9590521c2e8
 _iisWasKey_e erişim _aspnet_regiis.exe_ komutu ile yapılabilir. Komut aşağıdadır ancak kullanılan .NET versiyonuna göre değişiklik gösterebilir.
 
 `%systemroot%\Microsoft.NET\Framework\\aspnet_regiis.exe -pr iisWasKey IIS_IUSRS`
+
+Eğer 64 bitlik işlemci ise aşağıdakini de çalıştırın
+
+`%systemroot%\Microsoft.NET\Framework64\v2.0.50727\aspnet_regiis.exe -pr iisWasKey IIS_IUSRS`
+
+#####Referanslar
+
+1. [http://learn.iis.net/page.aspx/141/using-encryption-to-protect-passwords/](http://learn.iis.net/page.aspx/141/using-encryption-to-protect-passwords/)
+
+2. [http://support.microsoft.com/kb/977754](http://support.microsoft.com/kb/977754)
+
+####1.2.7 Temel Yetkilendirme İçin S in Ayarlanması
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+Temel yetkilendirme sırasında kimlik bilgileri açık metin olarak gider. Bundan dolayı özellikle public şekilde erişebilir bir site ise SSl ile encrypt olarak iletişim kurulması önemlidir. Temel yetkilendirme yapan ve public olarak erişilebilen sitelerin her yerinde SSL kullanılması tavsiye edilir.
+
+#####Nedeni
+
+Bilgiler açık metin olarak gittiği için art niyetli kişilerle/kodlarla etkileşmeleri kolaydır. SSL kullanılması ile bilgi çalınmas ihtimali zayıflatılır.
+
+####Denetim
+
+SSL zorunlu kılındığında bağlantılar sadece "https://" şeklinde olabilir, siteye "http://" şeklinde girmeyi deneyin.Eğer düzgün çalışıyorsa 403.4-Forbidden error dönmesi gerekir.
+
+#####Geliştirme
+
+Temel yetkilendirmeyi SSL ile yapmak için
+
+1. IIS Managerı açın
+
+2. Bağlantılar kısmının sol tarafından işlem yapmak istedğiniz serverı seçin
+
+3. Önce expand server yapın, sonra expand sites yapın ve işlem yapmak istedğiniz siteyi seçin
+
+4. Actions panalinde bindingsi tıklayın, site bindings diyalog kutusu gelecek
+
+5. Eğer HTTPS bağlantıları açık ise, "kapat"ı tıklayın ve "SSL gereklidir" yazısını görün
+
+6. Eğer HTTPS bağlantıları açık değil ise aşağıdaki adımları uygulayın
+
+HTTPS bağlantısı eklemek için 
+
+1. Site bağlantıları diyalog kısmında ekle yi tıklayın.
+
+2. Type ın altında httpsi seçin
+
+3. SSL sertifikasının altından SSL sertifikasını seçin
+
+4. Tamamı tıklayın ve kapatın
+
+
+SSLi zorunlu kılmak için
+
+1. Features görünümünden SSL ayarlarına çift tıklayın
+
+2. Require SSL ve require 128-bit SSLi seçin
+
+3. Actions panelinden Onaylayı tıklayın
+
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/dd378853%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/dd378853%28WS.10%29.aspx)
+
+####1.2.8 passwordFormat Bilgilerinin Açık Olmadığından Emin Olun
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
