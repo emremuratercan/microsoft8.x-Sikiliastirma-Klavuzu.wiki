@@ -806,4 +806,20 @@ Ayarlanacak uygulamanın config dosyasını açın, _credentials element_ in gö
 
 #####Geliştirme
 
-Yetkilendirme modu; _machine.config_, root seviyesinde web.config ya da  uygulama seviyesinde web.config dosyaları altından dü
+Yetkilendirme modu; _machine.config_, root seviyesinde _web.config_ ya da  uygulama seviyesinde _web.config_ dosyaları altından düzenlenebilir.
+
+1. Bilgilerin tutulduğu dosyayı açın
+
+2. <credentials> elementini bulun
+
+3. Eğer görünüyorsa passwordFormat ın "Clear" olarak tanımlanmadığından emin olun
+
+4. Şifre formatını SHA1 ya da MD5 olarak değiştirin
+
+#####Referanslar
+
+1. [http://msdn.microsoft.com/en-us/library/e01fc50a.aspx](http://msdn.microsoft.com/en-us/library/e01fc50a.aspx)
+
+2. [http://www.iis.net/ConfigReference/system.webServer/management/authentication/credentials](http://www.iis.net/ConfigReference/system.webServer/management/authentication/credentials)
+
+3. [http://msdn.microsoft.com/en-us/library/bb422401%28VS.90%29.aspx](http://msdn.microsoft.com/en-us/library/bb422401%28VS.90%29.aspx)
