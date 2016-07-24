@@ -497,3 +497,34 @@ Yetkilendirme işlemi kullanıcı arayüzü ile, AppCmd.exe dosyası ile, konfig
 3. [http://technet.microsoft.com/en-us/library/cc733010%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc733010%28WS.10%29.aspx)
 
 4. [http://msdn.microsoft.com/en-us/library/aa480476.aspx](http://msdn.microsoft.com/en-us/library/aa480476.aspx)
+
+####1.2.3 Form Yetkilendirmesinde SSL Zourunlu Kılın
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+Form tabanlı yetkilendirme yapıldığı sitede server ile kullanıcı arasındaki kimlik iletişimi açık metin olarak gidebilir. Bundan dolayı özellikle public şekilde erişebilir bir site ise SSl ile encrypt olarak iletişim kurulması önemlidir.Form tabanlı yetkilendirme yapan ve public olarak erişilebilen sitelerin her yerinde SSL kullanılması tavsiye edilir.
+
+#####Nedeni
+
+Form tabanlı yetkilendirmede SSL kullanılması login işlemi sırasında kimliklerin gizliliğinin korunması için önemlidir. Kimlik çalınması riskini azaltır.
+
+####Denetim 
+
+Sitede, hassas içerik olan yerde uygulamada SSl'i zorunlu kılmak için _web.config_ dosyasını açın ve _<forms requireSSL="true" />:_ taginin olduğundan emin olun.
+
+`<system.web> `
+
+`<authentication>`
+
+`<forms requireSSL="true" />`
+
+`</authentication>`
+
+`</system.web>`
+
