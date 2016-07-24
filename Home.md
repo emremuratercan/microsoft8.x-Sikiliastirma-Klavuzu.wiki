@@ -563,12 +563,69 @@ Form yetkilendirmesi çerezlerle ya da URL kullanarak ziyaretçinin oturumunu ta
 
 Ayarlanacak uygulama için olan _web.config _dosyasını açın. _<forms cookieless="UseCookies" />._ tagının varlığından emin olun.
 
-<system.web>
+`<system.web>`
 
- <authentication>
+ `<authentication>`
 
-<forms cookieless="UseCookies" requireSSL="true" timeout="30" />
+`<forms cookieless="UseCookies" requireSSL="true" timeout="30" />`
 
- </authentication> 
+ `</authentication> `
 
-</system.web>
+`</system.web>`
+
+
+#####Geliştirme
+
+1. IIS Managerı açın ve Form yetkilendirmesinin olduğu yere gelin
+
+2.  Features görünümünde yetkilendirmeyi çift tıklayın
+
+3. Yetkilendirme sayfasında Forms Authantication'ı seçin
+
+4. Actions panelinde düzenleyi tıklayın
+
+5. Çerez ayarları bölümünde dropdown modu için çerezleri kullanı seçin.
+
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/cc732830%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc732830%28WS.10%29.aspx)
+
+####1.2.5 Form Yetkilendirmesi İçin Çerez Koruma Modunu Açın
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+Çerez koruma modu Form kimlik doğrulamasında çerezlerin verilmesi anlamına gelir. 4 şekilde tanımlanabilir çerez koruma modu vardır. Bunlar:
+
+1. Encryption and validation - Uygulamanın çerezi korumak için veriyi hem şifrelemesi hem de doğrulaması anlamına gelir. Bu seçenek veri doğrulama algoritması (machine keye göre) ve şifreleme için 3-DES kullanır. Bu işlem eğer anahtar yeterli boyuttaysa yapılır
+
+2. None- Hem şifreleme hem de doğrulama kullanılmaz. Bu durumda çerezler sadece oturumla ilgili küçük bilgileri tutar daha düşük güvenlik gereksinimleri ister.
+
+3. Şifreleme - Bu modda çerez sadece şifrelenir. Şifreleme işlemi için 3-DES ya da DES kullanılabilir. Çerez üzerinde veri doğrulaması yapılmaz. Bu durumda çerezler açık metin saldırıları için kullanılabilir.
+
+4. Doğrulama - Şifrelenmiş çerezin yolda değiştirilmediğini göstermeyi sağlar.
+
+Çerez koruma modunun açık olması ve mümkün olduğu kadar şifreleme ve doğrulama modunda olması tavsiye edilir.
+
+#####Nedeni
+
+Çerezi şifreleyip doğrulayarak gizlilik ve bütünlüğü sağlama konusunda önemli bir adım atılır. Oturum çalma saldırısı ve başka biri gibi davranma durumlarının olma riskini azaltır.
+
+####Denetim 
+
+Hangi uygulamada yapacaksanız o uygulamanın _web.config_ dosyasını açın. _<forms protection="All" />._ taginin olduğundan emin olun.
+
+<system.web> 
+
+<authentication>
+
+<forms cookieless="UseCookies" protection="All" />
+
+ </authentication>
+
+ </system.web>``
