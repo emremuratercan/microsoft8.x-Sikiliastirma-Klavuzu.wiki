@@ -557,4 +557,18 @@ Form yetkilendirmesi çerezlerle ya da URL kullanarak ziyaretçinin oturumunu ta
 
 #####Nedeni
 
-Çerez kullanımı oturum çalma girişimlerini önlemeye yardımcı olabilir. Oturum bilgisini URL de taşımak Proxy loğlarında, tarama gerçmişinde görülmesine neden olabilir ayrıca _document.location._a yazılacak script ile kullanıcı ulaşabilir
+Çerez kullanımı oturum çalma girişimlerini önlemeye yardımcı olabilir. Oturum bilgisini URL de taşımak Proxy loğlarında, tarama gerçmişinde görülmesine neden olabilir ayrıca _document.location._la yazılacak script ile kullanıcı ulaşabilir.
+
+####Denetim 
+
+Ayarlanacak uygulama için olan _web.config _dosyasını açın. _<forms cookieless="UseCookies" />._ tagının varlığından emin olun.
+
+<system.web>
+
+ <authentication>
+
+<forms cookieless="UseCookies" requireSSL="true" timeout="30" />
+
+ </authentication> 
+
+</system.web>
