@@ -759,3 +759,51 @@ SSLi zorunlu kılmak için
 
 * Level 1 - IIS 8.5
 
+####Tanımı
+
+ <authentication> elementine ait <creedentials> elementi IIS Manager kullanıcı hesaplarında opsiyonel isim ve şifre tanımlanabilmesini sağlıyor. Form tabanlı yetkilendirmede bunlar aynı zamanda kişilerin tanımlanmalırında da kullanılıyor. IIS Manager kullanıcıları eğer yönetici haklarına erişebilirlerse sitelerin ve uygulamaların yönetim arayüzlerine de erişebiliyorlar._passwordFormat_ ın _Clear_ dışında birşey yapılması önerilir (örn SHA1 MD5).
+
+#####Nedeni
+
+Yetkilendirme kimlikleri çalınmalara karşı herzaman korunmalıdır.
+
+####Denetim 
+
+Ayarlanacak uygulamanın config dosyasını açın, _credentials element_ in görünmediğinden emin olun.
+
+
+`<configuration>`
+
+ `<system.web>`
+
+ `<authentication mode="Forms"> `
+
+    `<forms name="SampleApp" loginUrl="/login.aspx">`
+
+`<credentials passwordFormat="SHA1">`
+
+ `<user`
+
+   `name="UserName1" `
+
+   `password="SHA1EncryptedPassword1"/>`
+
+`<user `
+
+`name="UserName2" `
+
+`password="SHA1EncryptedPassword2"/>`
+
+ `</credentials> `
+
+`</forms> `
+
+`</authentication>`
+
+ `</system.web>`
+
+ `</configuration>`
+
+#####Geliştirme
+
+Yetkilendirme modu; _machine.config_, root seviyesinde web.config ya da  uygulama seviyesinde web.config dosyaları altından dü
