@@ -620,15 +620,16 @@ Ayarlanacak uygulama için olan _web.config _dosyasını açın. _<forms cookiel
 
 Hangi uygulamada yapacaksanız o uygulamanın _web.config_ dosyasını açın. _<forms protection="All" />._ taginin olduğundan emin olun.
 
-<system.web> 
+`<system.web> `
 
-<authentication>
+`<authentication>`
 
-<forms cookieless="UseCookies" protection="All" />
+`<forms cookieless="UseCookies" protection="All" />`
 
-</authentication>
+`</authentication>`
 
-</system.web>``
+`</system.web>`
+
 
 #####Geliştirme
 
