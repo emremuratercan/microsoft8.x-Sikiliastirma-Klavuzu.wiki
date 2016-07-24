@@ -1,4 +1,4 @@
-# Microsoft 8.x-Sıkılaştırma-Kılavuzu
+``# Microsoft 8.x-Sıkılaştırma-Kılavuzu
 
 ###Etki Tanımı
 
@@ -659,3 +659,24 @@ Hangi uygulamada yapacaksanız o uygulamanın _web.config_ dosyasını açın. _
 ####Tanımı
 
 Şifrelenen şey her ne olursa olsun IIS 8.0 şifreleme işlemleri için _machine.config._ in içinde tanımlı olan _defaultProvider_ı kullanır. IIS WAS _LOCALSYSTEM _in altında çalışır ve uygulama havuzundaki şifrelere erişmesi gerekir. Default olarak _IIS_IUSRS_ grubunun okuma yetkisi vardır. Tavsiye edilen _IIS_IUSRS_ grubunun _iisWasKey_i okuma yetkisinin kaldırılmasıdır.
+
+#####Nedeni
+
+_iisWasKey_in sadece yöneticiler ve _SYSTEM_ taradından erişilebilir olması istenmektedir. Saldırganın buraya girmesi şifreleme anahtarlarına sahip olması anlamına gelir. Okuma haklarının IIS_IUSRS grubundan alınması ile saldırı yüzeyini küçültmüş oluruz ve gizlilik ile sistemin bütünlüğünü koruma altına almış oluruz.
+
+####Denetim 
+
+İzinlerin kaldırılması için
+
+1. HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography i bulun
+
+2. Kaldırıldığından emin olmak için komut kısmına gelin ve _icacls_ komutunu girin
+
+_icacls_
+_%ALLUSERSPROFILE%\Microsoft\Crypto\RSA\MachineKeys\76944fb33636aeddb9590521c2e8815a_<MachineGUID>_
+
+#####Geliştirme
+
+_iisWasKey_e erişim _aspnet_regiis.exe_ komutu ile yapılabilir. Komut aşağıdadır ancak kullanılan .NET versiyonuna göre değişiklik gösterebilir.
+
+`%systemroot%\Microsoft.NET\Framework\\aspnet_regiis.exe -pr iisWasKey IIS_IUSRS`
