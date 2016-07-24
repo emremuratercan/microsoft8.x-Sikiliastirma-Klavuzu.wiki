@@ -528,3 +528,33 @@ Sitede, hassas içerik olan yerde uygulamada SSl'i zorunlu kılmak için _web.co
 
 `</system.web>`
 
+#####Geliştirme
+
+1. IIS Mangerı açın ve uygun katmanı belirleyin
+
+2. Features görünümünde yetkilendirmeyi çift tıklayın
+
+3. Yetkilendirme sayfasında Forms Authantication'ı seçin
+
+4. Actions panelinde düzenleyi tıklayın
+
+5. Çerez ayarları bölümünde Requires SSL checkbox a tıklayın, tamama basın
+
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/cc771077(WS.10).aspx](http://technet.microsoft.com/en-us/library/cc771077(WS.10).aspx)
+
+####1.2.4 Form Yetkilendirmesi İçin Çerez Kullanımını Ayarlayın
+
+####Etkileri
+
+* Level 2 - IIS 8.0
+* Level 2 - IIS 8.5
+
+####Tanımı
+
+Form yetkilendirmesi çerezlerle ya da URL kullanarak ziyaretçinin oturumunu tanımlamayı sağlayabilir. Çerezlerin kullanılması tavsiye edilir.
+
+#####Nedeni
+
+Çerez kullanımı oturum çalma girişimlerini önlemeye yardımcı olabilir. Oturum bilgisini URL de taşımak Proxy loğlarında, tarama gerçmişinde görülmesine neden olabilir ayrıca _document.location._a yazılacak script ile kullanıcı ulaşabilir
