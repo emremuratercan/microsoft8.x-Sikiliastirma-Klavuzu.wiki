@@ -456,3 +456,12 @@ Public serverlar/ siteler tipik olarak anonim yetkilendirmeye elverişli şekild
 
 * Digest Authantication - Erişim isteğinde bulunan kişi için Windows domain controllerı kullanır
 
+Hassas bilgi, gizli veri içerein siteler ya da açık olmayan(non public) web servisleri için kimlik doğrulama tabanlı yetkilendirme sistemlerinin kullanılması tavsiye edilir.
+
+#####Nedeni
+
+Yetkilendirme işlemleri sayesinde yetkisiz kişilerin verilere ya da servislere erişimlerini engeller. Ayrıca bazı durumlarda sisteme verilebilecek olan potansiyel zararların da önüne geçebilir.
+
+####Denetim 
+
+Yetkilendirme işleminden emin olmak için _web.config_ dosyasını açın.Yetkilendirme yapılmasını garantilemek istedğiniz yerin çevresini _<authentication>_ tagları ile çevreleyin. Örnekte bir form form yetkilendirmesi vardır, çerezler herzaman kullanılacaktır ve SSL zorunludurur.
