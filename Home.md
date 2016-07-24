@@ -626,6 +626,6 @@ Hangi uygulamada yapacaksanız o uygulamanın _web.config_ dosyasını açın. _
 
 <forms cookieless="UseCookies" protection="All" />
 
- </authentication>
+</authentication>
 
- </system.web>``
+</system.web>``
