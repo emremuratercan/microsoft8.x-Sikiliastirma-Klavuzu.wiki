@@ -649,3 +649,13 @@ Hangi uygulamada yapacaksanız o uygulamanın _web.config_ dosyasını açın. _
 
 1. [http://technet.microsoft.com/en-us/library/cc731804%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc731804%28WS.10%29.aspx)
 
+####1.2.6 Şifreleme Sağlayıcılarının Kilitlenmesi
+
+####Etkileri
+
+* Level 2 - IIS 8.0
+* Level 2 - IIS 8.5
+
+####Tanımı
+
+Şifrelenen şey her ne olursa olsun IIS 8.0 şifreleme işlemleri için _machine.config._ in içinde tanımlı olan _defaultProvider_ı kullanır. IIS WAS _LOCALSYSTEM _in altında çalışır ve uygulama havuzundaki şifrelere erişmesi gerekir. Default olarak _IIS_IUSRS_ grubunun okuma yetkisi vardır. Tavsiye edilen _IIS_IUSRS_ grubunun _iisWasKey_i okuma yetkisinin kaldırılmasıdır.
