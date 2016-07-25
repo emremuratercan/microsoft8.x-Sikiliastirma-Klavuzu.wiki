@@ -1184,4 +1184,4 @@ NOT: İnternet Explorerın sadece güncel sürümleri bu bayrağı tanımlayabil
 
 2. [http://www.asp101.com/tips/index.asp?id=160](http://www.asp101.com/tips/index.asp?id=160)
 
-3. 
+3. [https://tools.ietf.org/wg/httpstate/charters](https://tools.ietf.org/wg/httpstate/charters)
