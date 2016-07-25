@@ -1053,7 +1053,42 @@ Birkaç farklı yerde yapılabilir.
 
 #####Geliştirme
 
+machine.config. altında <deployment retail="true" /> olduğundan emin olun 
 
+Tüm sayfalarda teker teker kaldırmak için
 
+* Trace="true"
 
+Tüm uygulamalarda
 
+<configuration>
+
+ <system.web>
+
+ ...
+
+ <trace enabled="true">
+
+ ...
+
+ </system.web>
+
+ </configuration>
+
+Varsayılan olarak traceing kapalıdır
+
+#####Referanslar
+
+1. [http://msdn.microsoft.com/en-us/library/94c55d08%28v=vs.100%29.aspx](http://msdn.microsoft.com/en-us/library/94c55d08%28v=vs.100%29.aspx)
+
+2. [http://msdn.microsoft.com/en-us/library/0x5wc973%28v=vs.100%29.aspx](http://msdn.microsoft.com/en-us/library/0x5wc973%28v=vs.100%29.aspx)
+
+####1.3.5 Oturum Durumları İçin Çerez Modunu Kullanın
+
+####Etkileri
+
+* Level 2 - IIS 8.0
+
+* Level 2 - IIS 8.5
+
+####Tanımı
