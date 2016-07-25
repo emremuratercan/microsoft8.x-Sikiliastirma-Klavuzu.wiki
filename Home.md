@@ -918,7 +918,7 @@ machine.config dosyasını açın ve _<deployment retail="true" />_ olduğundan 
 
 ####Tanımı
 
-Geliştiriciler genellikle ASP.NET geliştirmeleri sırasında debug modeu açık bırakırlar. Bu onların işini kolaylaştırır ancak compile debug lar son kullanıcılara gidebilir böyle bir açık bırakma durumunda ki bu da art niyetli kişilerin uygulama hakkında bilgi edinebilmesinin önünü açar. Bu derinlemesine defans anlayışından yola çıkılan bir tavsiyedir. Aslında machine.config in altındaki <deployment retail="true" /> işlemi yapıldığı zaman bu sorunun önüne geçilmiş olması gerekir ancak bunun yanı sıra yine de debugging in kapalı olması tavsiye edilir.
+Geliştiriciler genellikle ASP.NET geliştirmeleri sırasında debug modeu açık bırakırlar. Bu onların işini kolaylaştırır ancak compile debug lar son kullanıcılara gidebilir böyle bir açık bırakma durumunda ki bu da art niyetli kişilerin uygulama hakkında bilgi edinebilmesinin önünü açar. Bu derinlemesine defans anlayışından yola çıkılan bir tavsiyedir. Aslında machine.config in altındaki <deployment retail="true" /> işlemi yapıldığı zaman tüm debug ayarlarını ezmesi beklenir ancak bunun yanı sıra yine de debugging in kapalı olması tavsiye edilir.
 
 #####Nedeni
 
@@ -957,4 +957,51 @@ Kullanıcı arayüzü ile şu şekilde yapılabilir.
 1.[http://technet.microsoft.com/en-us/library/cc725812%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc725812%28WS.10%29.aspx)
 
 ####1.3.3 Custom Hata Mesajlarının Kapalı Olmadığından Emin Olun
+
+####Etkileri
+
+* Level 2 - IIS 8.0
+
+* Level 2 - IIS 8.5
+
+####Tanımı
+
+ASP.NET uygulamasında bir hata olduğunda ve HTTP/1.x 500 Internal Server hatası verdiğinde ya da ayarlamalar yüzünden sayfa kullanıcıya gösterilmediğinde hata mesajı oluşturulur. Yöneticiler hata mesajlarının gösterilip gösterilmeyeceğini, sadece localhosttakiler görebilir ya da daha detaylı mesaj görebilir gibi olasılıkları seçebilirler. web.config dosyasının içindeki _<customErrors>_ üç farklı modda olabilir.
+
+1. On: Custom hataların açık olduğunu gösterir. defaultRedirect özelleştirilmemiş ise kullanıcı genel hatayı görür. Custom hatalar hem uzaktaki kullanıcıya hem de localhost a gösterilir.
+
+2. Off: Custom hataların kapalı olduğunu gösterir. Detaylı ASP.NET hataları hem uzaktaki kullanıcıya hem de localhost a gösterilir.
+
+3. RemoteOnly: Custom hataların sadece uzaktaki kullanıcıya gösterildiğini belirtir. Detaylı ASP.NET hataları localhost a gösterilir varsayılan olarak bu durum vardır. 
+
+Bu derinlemesine defans anlayışından yola çıkılan bir tavsiyedir. Aslında machine.config in altındaki <deployment retail="true" /> işlemi yapıldığı zaman customErrors un Off olmasını ezer. Tavsiye edilen customErrors un On ya da RemoteOnly olmasıdır.
+
+#####Nedeni
+
+_customErrors_ On ya da RemoteOnly olduğunda dışarıya detaylı bilgi çıkartmaz. customErrors un off olmadığından emin olunması art niyetli kişilerin uygulama hataları ve server ayarları konusunda detaylı bilgi elde etmelerinin ihtimalini azaltır.
+
+####Denetim
+
+Hangi site/uygulama/server için yapılacaksa onun web.config dosyasını açın ve <customErrors mode="RemoteOnly" /> ya da <customErrors mode="On" /> tagını tanımlayın.
+
+#####Geliştirme
+
+customErrors server, site ya da uygulamaya ayarlanabilir. Bu ayarlamalar IIS Manager GUI, AppCmd.exe komutları,   konfigürasyon dosyasını manuel olarak değiştirerek, ya da WMI scriptleri yazılarak yapılabilir.IIS Manager GUI de şu şekilde yapılır.
+
+1. IIS Manager GUI yi açın ve işlem yapacağınız siteyi bulun
+
+2. Özellikler görünümünde .NET hata sayfaları ikonunu bulun ve çift tıklayın
+
+3. Actions panalinde özellikler ayarına gelin düzenleye tıklayın
+
+4. Mod ayarları kısmında On ya da Remote Only seçeneğini seçin
+
+5. Tamamı tıklayın
+
+#####Referanslar
+
+1. [http://msdn.microsoft.com/en-us/library/h0hfz6fc.aspx](http://msdn.microsoft.com/en-us/library/h0hfz6fc.aspx)
+
+2. [http://technet.microsoft.com/en-us/library/dd569096%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/dd569096%28WS.10%29.aspx)
+
 
