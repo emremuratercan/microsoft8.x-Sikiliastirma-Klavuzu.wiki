@@ -1098,3 +1098,17 @@ Varsayılan olarak traceing kapalıdır
 Oturum çerezi kullanıcının o anki oturumu bilgisi ile alakalıdır ve oturum devam ettiği sürece durur. Kullanıcı ve server arasında olan tüm isteklerde HTTP başlığı içinde gider.
 
 Oturum bilgisi aynı zamanda URL içinde de tutulabilir ancak bu durum oturum çalma gibi güvenlik zafiyetlerini destekler. Web uygulamalarında oturum çalmaya karşı tavsiye edilen session tokenlar için çerezlerin kullanılmasıdır. Bunun ayarlanabilmesi _cookieless_ attributenun sessionState nodundan _UseCookies _ ya da _False_ yapılmasıdır. Bu işlem ile URl de tutulmasının önüne geçilmiş olunur. Tavsiye edilenoturum bilgisinin _UseCookies _ olmasıdır.
+
+#####Nedeni
+
+Çerezlerin kullanılması oturum çalınmasının ihtimalini azaltır. Oturum bilgisinin URL e taşınması oturum IDlerinin Proxy kayıtlarında görünmesine yol açar ve kullanıcıların _document.location_ ile script yazmasıyla kullanıcılar bunlara erişebilir.
+
+####Denetim 
+
+Hangi uygulama/ site için yapacaksanız onun web.config dosyasını bulun _sessionState_ taginin cookies olarak ayarlandığından emin olun.
+
+<system.web>
+
+ <sessionState cookieless="UseCookies" />
+
+ </system.web>``
