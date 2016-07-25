@@ -910,4 +910,51 @@ machine.config dosyasını açın ve _<deployment retail="true" />_ olduğundan 
 
 ####1.3.2 Hata Ayıklamayı Kapatın
 
- 
+####Etkileri
+
+* Level 2 - IIS 8.0
+
+* Level 2 - IIS 8.5
+
+####Tanımı
+
+Geliştiriciler genellikle ASP.NET geliştirmeleri sırasında debug modeu açık bırakırlar. Bu onların işini kolaylaştırır ancak compile debug lar son kullanıcılara gidebilir böyle bir açık bırakma durumunda ki bu da art niyetli kişilerin uygulama hakkında bilgi edinebilmesinin önünü açar. Bu derinlemesine defans anlayışından yola çıkılan bir tavsiyedir. Aslında machine.config in altındaki <deployment retail="true" /> işlemi yapıldığı zaman bu sorunun önüne geçilmiş olması gerekir ancak bunun yanı sıra yine de debugging in kapalı olması tavsiye edilir.
+
+#####Nedeni
+
+<compilation debug> u false yapmak uygulama hakkında önemli olabilecek bilgilerin yanlış ellere geçmesinin önüne geçer.
+
+####Denetim 
+
+İşlemi uygulayacağınız uygulamanın web.config dosyasını açın <compilation debug> kısmına bakın ve false olduğundan emin olun
+
+<configuration>
+
+ <system.web>
+
+ <compilation debug="false" />
+
+</system.web>
+
+ </configuration>
+
+#####Geliştirme
+
+Kullanıcı arayüzü ile şu şekilde yapılabilir.
+
+1. IIS managerı açın ve ayarlayacağınız uygulama,server, siteyi bulun
+
+2. Özellikler görünümünde .NET compile kısmına çift tıklayın
+
+3. Davranış bölümünde Debug kısmının false olarak ayarlandığından emin olun.
+
+4. Actions panelinden onayala yı tıklayın
+
+<compilation debug> anahtarı IIS Manager GUI ile ayarlanmadıysa ya da web.config dosyasına daha önce el ile eklenmediyse  web.config dosyasının içinde görülemez.
+
+#####Referanslar
+
+1.[http://technet.microsoft.com/en-us/library/cc725812%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc725812%28WS.10%29.aspx)
+
+####1.3.3 Custom Hata Mesajlarının Kapalı Olmadığından Emin Olun
+
