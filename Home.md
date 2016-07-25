@@ -1206,4 +1206,11 @@ Aşşağıdaki modlar kullanılabilir:
 
 * **Secure Hash Algorithm (SHA1)** : MD5e göre daha güvenli olarak kabul deilir bunun nedeni mesaj boyutlarını 160 bite düşürürler.
 
-* Triple Data Encryption Standard (TripleDES)
+* **Triple Data Encryption Standard (TripleDES)** : Data Encryption Standard (DES) in bir türüdür. Normal DES den 3 kat daha yavaştır ancak anahtar uzunluğu 192 bit olduğu için daha güvenli kabul edilir. Eğer ilk önceliğiniz performans değil ise 3DES i düşünebilirsiniz.
+
+AES ya da SHA1 kullanılması tavsiye edilir
+
+#####Nedeni
+
+Bu ayarı AES ile yapmak gizlilik ve bütünlüğü sağlatır. Doğrulama özelliğini destekleyen en güçlü encryption algoritması AES dir. SHA1 i kullanmak bütünlüğü garantilemenizi sağlayacaktır. Doğrulama özelliğini destekleyen en güçlü özetleme algoritması AES dir.
+
