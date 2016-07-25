@@ -1200,5 +1200,10 @@ machineKey elementi ASP.NET in kullandığı algoritmaları ve şifreleri belirt
 
 Aşşağıdaki modlar kullanılabilir:
 
-* **Advanced Encryption Standard (AES)** : 
+* **Advanced Encryption Standard (AES)** : Implement etmesi kolaydır, düşük hafıza alanı isterler.128, 192 ve 256 bitlik anahtar uzunlukları vardır.
 
+* **Message Digest 5 (MD5)** : Dijital imzalar için kullanılırlar.Orjinal verideki mesajları 128 bite düşürürler.
+
+* **Secure Hash Algorithm (SHA1)** : MD5e göre daha güvenli olarak kabul deilir bunun nedeni mesaj boyutlarını 160 bite düşürürler.
+
+* Triple Data Encryption Standard (TripleDES)
