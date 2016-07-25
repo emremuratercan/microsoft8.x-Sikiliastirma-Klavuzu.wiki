@@ -1236,7 +1236,7 @@ IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigüras
 
 2. [http://technet.microsoft.com/en-us/library/cc772287%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc772287%28WS.10%29.aspx)
 
-####MachineKey Onaylama Metodunu Aktifleştirin - Net 4.5
+####1.3.8MachineKey Onaylama Metodunu Aktifleştirin - Net 4.5
 
 ####Etkileri
 
