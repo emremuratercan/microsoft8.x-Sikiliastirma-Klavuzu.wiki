@@ -1130,3 +1130,24 @@ AppCmd.exe kullanarak;
 `%windir%\system32\inetsrv\appcmd set config /commit:WEBROOT /section:sessionState /cookieless:UseCookies /cookieName:ASP.NET_SessionID /timeout:20`
 
 Bu işlemi roottaki web.config dosyasında da yapmanız gerekmektedir.
+
+#####Referanslar
+
+1. http://technet.microsoft.com/en-us/library/cc770672%28WS.10%29.aspx[http://technet.microsoft.com/en-us/library/cc770672%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc770672%28WS.10%29.aspx)
+
+2. [http://msdn.microsoft.com/en-us/library/h6bb9cz9%28VS.71%29.aspx](http://msdn.microsoft.com/en-us/library/h6bb9cz9%28VS.71%29.aspx)
+
+####1.3.6 Çerezlerin HttpOnly Attribute İle Ayarlandığından Emin Olun
+
+####Etkileri
+
+* Level 2 - IIS 8.0
+
+* Level 2 - IIS 8.5
+
+####Tanımı
+
+Eğer bu yapılırsa HttpOnly bayrağı işaretlenmiş durumdadır ve bu bayrak işaretli ise çerez kullanıcı tarafından script ile ulaşılamaz. httpOnlyCookies attributeunun "true" olarak ayarlanması tavsiye edilmektedir.
+
+#####Nedeni
+
