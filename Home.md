@@ -869,3 +869,45 @@ Yetkilendirme modu; _machine.config_, root seviyesinde _web.config_ ya da  uygul
 2. <credentials> elementini bulun
 
 [http://msdn.microsoft.com/en-us/library/bb422401%28VS.90%29.aspx](http://msdn.microsoft.com/en-us/library/bb422401%28VS.90%29.aspx)
+
+###1.3 ASP.NET AYARLARI
+
+####1.3.1 Dağıtım Yöntemini Retail Olarak Ayarlayın 
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+<deployment retail> anahtarları IIS sunucuları tarafından kullanılmak üzere tasarlanmışlardır. Bu anahtarla uygulamalar olabilecek en iyi performans ile çalışır, güvenlik konusunda soru işaretleri oluşturabilecek bilgi kaçaklarını en aza indirir, son kullanıcılara ayrıntılı hata mesajlarını görüntülemeyi devre dışı bırakır. Genellikle anahtarlar ve seçenekler geliştirici odaklıdır; başarısız istek izleme ve hata ayıklama işlemleri aktif olarak geliştirildiği sırada yapılır. Tüm ürün serverlarının retail olarak ayarlanması tavsiye edilir.
+
+#####Nedeni
+
+IIS sunucularından ortaya çıkabilecek hayati sistem kaçaklarının önüne geçilmesini sağlar. 
+
+####Denetim 
+
+machine.config dosyasını açın ve _<deployment retail="true" />_ olduğundan emin olun ve buna IIS yeniden başlatıldıktan sonra birdaha bakın.
+
+<system.web>
+
+ <deployment retail="true" />
+
+ </system.web>
+
+#####Geliştirme
+
+1. machine.config dosyasını açın (dosyanın yeri 32 bit %windir%\Microsoft.NET\Framework\<framework_version>\CONFIG   64 bit  %windir%\Microsoft.NET\Framework64\<framework_version>\CONFIG)
+
+2.<system.web> alanına <deployment retail="true" /> satırını ekleyin
+
+#####Referanslar
+
+1. [http://msdn.microsoft.com/en-US/library/ms228298%28VS.80%29.aspx](http://msdn.microsoft.com/en-US/library/ms228298%28VS.80%29.aspx)
+
+####1.3.2 Hata Ayıklamayı Kapatın
+
+ 
