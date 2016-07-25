@@ -1163,7 +1163,7 @@ _<httpCookies httpOnlyCookies="true" />._
 
 1. Uygulamanın web.config dosyasını açın
 
-2. _<system.web> _in altına _<httpCookies httpOnlyCookies="true" />_ tagini ekleyin
+2. system.web in altına  <httpCookies httpOnlyCookies="true" />`` tagini ekleyin
 
 `<configuration>`
 
