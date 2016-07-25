@@ -1107,8 +1107,8 @@ Oturum bilgisi aynı zamanda URL içinde de tutulabilir ancak bu durum oturum ç
 
 Hangi uygulama/ site için yapacaksanız onun web.config dosyasını bulun _sessionState_ taginin cookies olarak ayarlandığından emin olun.
 
-<system.web>
+`<system.web>`
 
- <sessionState cookieless="UseCookies" />
+ `<sessionState cookieless="UseCookies" />`
 
- </system.web>``
+ `</system.web>`
