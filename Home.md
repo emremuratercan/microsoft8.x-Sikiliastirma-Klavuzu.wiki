@@ -1,4 +1,4 @@
-``# Microsoft 8.x-Sıkılaştırma-Kılavuzu
+# Microsoft 8.x-Sıkılaştırma-Kılavuzu
 
 ###Etki Tanımı
 
@@ -1163,7 +1163,7 @@ _<httpCookies httpOnlyCookies="true" />._
 
 1. Uygulamanın web.config dosyasını açın
 
-2. system.web in altına  <httpCookies httpOnlyCookies="true" />`` tagini ekleyin
+2. system.web in altına httpCookies httpOnlyCookies=true tagini ekleyin
 
 `<configuration>`
 
