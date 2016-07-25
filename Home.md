@@ -1185,3 +1185,20 @@ NOT: İnternet Explorerın sadece güncel sürümleri bu bayrağı tanımlayabil
 2. [http://www.asp101.com/tips/index.asp?id=160](http://www.asp101.com/tips/index.asp?id=160)
 
 3. [https://tools.ietf.org/wg/httpstate/charters](https://tools.ietf.org/wg/httpstate/charters)
+
+####1.3.7 MachineKey Onaylama Metodunu Aktifleştirin
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+machineKey elementi ASP.NET in kullandığı algoritmaları ve şifreleri belirtir.Uygulamayı kullanabilenler için Üyelik, roller, gruplar Form yetkilendirme ve anonim kimliklendirmeler için değişik hash ve şifreleme algoritmaları kullanır.
+
+Aşşağıdaki modlar kullanılabilir:
+
+* **Advanced Encryption Standard (AES)** : 
+
