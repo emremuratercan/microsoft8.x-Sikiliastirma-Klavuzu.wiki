@@ -1005,3 +1005,4 @@ customErrors server, site ya da uygulamaya ayarlanabilir. Bu ayarlamalar IIS Man
 2. [http://technet.microsoft.com/en-us/library/dd569096%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/dd569096%28WS.10%29.aspx)
 
 
+####1.3.4 ASP.NET Yığın İzleme Kapatılmalı
