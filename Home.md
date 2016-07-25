@@ -1112,3 +1112,21 @@ Hangi uygulama/ site için yapacaksanız onun web.config dosyasını bulun _sess
  `<sessionState cookieless="UseCookies" />`
 
  `</system.web>`
+
+#####Geliştirme
+
+SessionState i UseCookies olarak; IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigürasyon dosyalarının düzenlenmesi ile ya da WMI script yazarak yapılabilir. IIS Manager GUI de şu şekilde yapılır.
+
+1. IIS Manager GUI yi açın düzenlemek istediğiniz server, site ya da uygulamayı bulun.
+
+2. Özellikler görünümünde oturum bilgisi ikonunu tıklayın
+
+3. Çerez ayarları kısmında, çerezleri kullanı tıklayın
+
+4. Actions panelinde onaylayı tıklayın
+
+AppCmd.exe kullanarak;
+
+`%windir%\system32\inetsrv\appcmd set config /commit:WEBROOT /section:sessionState /cookieless:UseCookies /cookieName:ASP.NET_SessionID /timeout:20`
+
+Bu işlemi roottaki web.config dosyasında da yapmanız gerekmektedir.
