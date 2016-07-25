@@ -918,7 +918,9 @@ machine.config dosyasını açın ve _<deployment retail="true" />_ olduğundan 
 
 ####Tanımı
 
-Geliştiriciler genellikle ASP.NET geliştirmeleri sırasında debug modeu açık bırakırlar. Bu onların işini kolaylaştırır ancak compile debug lar son kullanıcılara gidebilir böyle bir açık bırakma durumunda ki bu da art niyetli kişilerin uygulama hakkında bilgi edinebilmesinin önünü açar. Bu derinlemesine defans anlayışından yola çıkılan bir tavsiyedir. Aslında machine.config in altındaki <deployment retail="true" /> işlemi yapıldığı zaman tüm debug ayarlarını ezmesi beklenir ancak bunun yanı sıra yine de debugging in kapalı olması tavsiye edilir.
+Geliştiriciler genellikle ASP.NET geliştirmeleri sırasında debug modeu açık bırakırlar. Bu onların işini kolaylaştırır ancak compile debug lar son kullanıcılara gidebilir böyle bir açık bırakma durumunda ki bu da art niyetli kişilerin uygulama hakkında bilgi edinebilmesinin önünü açar.
+
+Bu derinlemesine defans anlayışından yola çıkılan bir tavsiyedir. Aslında machine.config in altındaki <deployment retail="true" /> işlemi yapıldığı zaman tüm debug ayarlarını ezmesi beklenir ancak bunun yanı sıra yine de debugging in kapalı olması tavsiye edilir.
 
 #####Nedeni
 
@@ -1006,3 +1008,52 @@ customErrors server, site ya da uygulamaya ayarlanabilir. Bu ayarlamalar IIS Man
 
 
 ####1.3.4 ASP.NET Yığın İzleme Kapatılmalı
+
+####Etkileri
+
+* Level 2 - IIS 8.0
+
+* Level 2 - IIS 8.5
+
+####Tanımı
+
+_trace_ elementi ASP.NET kodunda sonuçşarın nasıl bir araya getirildiğini, depolandığını ve gösterildiğini ayarlar. Tracing aktif hale getirildiğinde sayfaların hepsi uygulama loğlarına düşecek şekilde trace mesajları oluşturmaya çalışacaklardır.
+
+Bu derinlemesine defans anlayışından yola çıkılan bir tavsiyedir. Aslında machine.config in altındaki <deployment retail="true" /> işlemi yapıldığı zaman tüm trace ayarlarını ezmesi beklenir ancak bunun yanı sıra yine de ASP.NET stack tracingin kapalı olması tavsiye edilir.
+
+#####Nedeni
+
+Aktif web sitelerinde tracin kapalı olması gerekmektedir çünkü açık olması halinde hassas konfigürasyonları ve detaylı yığıt izlerini sayfayı görüntüleyene gösterir. Eğer lazımsa trace bilgilerini almak için _localOnly_ attribute'ü true olarak ayarlanabilir ve bununla sadece localhost görebilir.
+
+####Denetim 
+
+web.config dosyasından şu şekilde emin olabilirsiniz.
+
+<configuration>
+
+ <system.web>
+
+ ... 
+
+<trace enabled="true">
+
+ ... </system.web>
+
+ </configuration>
+
+Birkaç farklı yerde yapılabilir.
+
+1. Machine.config 
+
+2. Root seviyesinde web.config 
+
+3. Uygulama seviyesinde web.config
+
+4. Sanal ya da fiziklsel directoryde web.config
+
+#####Geliştirme
+
+
+
+
+
