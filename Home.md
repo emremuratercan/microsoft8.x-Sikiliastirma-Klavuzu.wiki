@@ -846,19 +846,19 @@ Ayarlamak istediğiniz uygulamanın konfigürasyon dosyasını açın ve _creden
 
 <configuration>
 
- <system.web>
+<system.web>
 
- <authentication mode="Forms">
+<authentication mode="Forms">
 
 <forms name="SampleApp" loginUrl="/login.aspx"> 
 
- </forms>
+</forms>
 
 </authentication>
 
 </system.web>
 
- </configuration>
+</configuration>
 
 #####Geliştirme
 
@@ -894,9 +894,9 @@ machine.config dosyasını açın ve _<deployment retail="true" />_ olduğundan 
 
 <system.web>
 
- <deployment retail="true" />
+<deployment retail="true" />
 
- </system.web>
+</system.web>
 
 #####Geliştirme
 
@@ -932,13 +932,13 @@ Bu derinlemesine defans anlayışından yola çıkılan bir tavsiyedir. Aslında
 
 <configuration>
 
- <system.web>
+<system.web>
 
- <compilation debug="false" />
+<compilation debug="false" />
 
 </system.web>
 
- </configuration>
+</configuration>
 
 #####Geliştirme
 
@@ -1031,15 +1031,17 @@ web.config dosyasından şu şekilde emin olabilirsiniz.
 
 <configuration>
 
- <system.web>
+<system.web>
 
  ... 
 
 <trace enabled="true">
 
- ... </system.web>
+ ... 
 
- </configuration>
+</system.web>
+
+</configuration>
 
 Birkaç farklı yerde yapılabilir.
 
@@ -1063,17 +1065,17 @@ Tüm uygulamalarda
 
 <configuration>
 
- <system.web>
+<system.web>
 
  ...
 
- <trace enabled="true">
+<trace enabled="true">
 
  ...
 
- </system.web>
+</system.web>
 
- </configuration>
+</configuration>
 
 Varsayılan olarak traceing kapalıdır
 
@@ -1092,3 +1094,7 @@ Varsayılan olarak traceing kapalıdır
 * Level 2 - IIS 8.5
 
 ####Tanımı
+
+Oturum çerezi kullanıcının o anki oturumu bilgisi ile alakalıdır ve oturum devam ettiği sürece durur. Kullanıcı ve server arasında olan tüm isteklerde HTTP başlığı içinde gider.
+
+Oturum bilgisi aynı zamanda URL içinde de tutulabilir ancak bu durum oturum çalma gibi güvenlik zafiyetlerini destekler. Web uygulamalarında oturum çalmaya karşı tavsiye edilen session tokenlar için çerezlerin kullanılmasıdır. Bunun ayarlanabilmesi _cookieless_ attributenun sessionState nodundan _UseCookies _ ya da _False_ yapılmasıdır. Bu işlem ile URl de tutulmasının önüne geçilmiş olunur. Tavsiye edilenoturum bilgisinin _UseCookies _ olmasıdır.
