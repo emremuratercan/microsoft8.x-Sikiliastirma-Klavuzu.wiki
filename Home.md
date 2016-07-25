@@ -1214,3 +1214,24 @@ AES ya da SHA1 kullanılması tavsiye edilir
 
 Bu ayarı AES ile yapmak gizlilik ve bütünlüğü sağlatır. Doğrulama özelliğini destekleyen en güçlü encryption algoritması AES dir. SHA1 i kullanmak bütünlüğü garantilemenizi sağlayacaktır. Doğrulama özelliğini destekleyen en güçlü özetleme algoritması AES dir.
 
+####Denetim 
+
+Machine Key encryption metodunu IIS Manager kullanarak doğrulamak için:
+
+1. IIS Managerı açın ve yapmak istedğiniz yere gelin (WEBROOT ya da bu örnekteki gibi server...)
+
+2. Özellikler görünümünden Machine Keyi çift tıklayın
+
+3. Machine Key sayfasında Şifreleme metodu kısmında SHA1 i seçin
+
+#####Geliştirme
+
+IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigürasyon dosyalarının düzenlenmesi ile ya da WMI script yazarak yapılabilir. appcmd.exe komutu ile aşağıdaki gibi yapılabilir.
+
+`%systemroot%\system32\inetsrv\appcmd set config /commit:WEBROOT /section:machineKey /validation:SHA1 `
+
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/cc772271%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc772271%28WS.10%29.aspx)
+
+2. [http://technet.microsoft.com/en-us/library/cc772287%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc772287%28WS.10%29.aspx)
