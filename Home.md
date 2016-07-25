@@ -1186,7 +1186,7 @@ NOT: İnternet Explorerın sadece güncel sürümleri bu bayrağı tanımlayabil
 
 3. [https://tools.ietf.org/wg/httpstate/charters](https://tools.ietf.org/wg/httpstate/charters)
 
-####1.3.7 MachineKey Onaylama Metodunu Aktifleştirin
+####1.3.7 MachineKey Onaylama Metodunu Aktifleştirin - Net 3.5
 
 ####Etkileri
 
@@ -1235,3 +1235,54 @@ IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigüras
 1. [http://technet.microsoft.com/en-us/library/cc772271%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc772271%28WS.10%29.aspx)
 
 2. [http://technet.microsoft.com/en-us/library/cc772287%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc772287%28WS.10%29.aspx)
+
+####MachineKey Onaylama Metodunu Aktifleştirin - Net 4.5
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+machineKey elementi ASP.NET in kullandığı algoritmaları ve şifreleri belirtir.Uygulamayı kullanabilenler için Üyelik, roller, gruplar Form yetkilendirme ve anonim kimliklendirmeler için değişik hash ve şifreleme algoritmaları kullanır.
+
+Aşşağıdaki modlar kullanılabilir:
+
+* **Advanced Encryption Standard (AES)** : Implement etmesi kolaydır, düşük hafıza alanı isterler.128, 192 ve 256 bitlik anahtar uzunlukları vardır.
+
+* **Message Digest 5 (MD5)** : Dijital imzalar için kullanılırlar.Orjinal verideki mesajları 128 bite düşürürler.
+
+* **Secure Hash Algorithm (SHA1)** : MD5e göre daha güvenli olarak kabul deilir bunun nedeni mesaj boyutlarını 160 bite düşürürler.
+
+* **Triple Data Encryption Standard (TripleDES)** : Data Encryption Standard (DES) in bir türüdür. Normal DES den 3 kat daha yavaştır ancak anahtar uzunluğu 192 bit olduğu için daha güvenli kabul edilir. Eğer ilk önceliğiniz performans değil ise 3DES i düşünebilirsiniz.
+
+* **Secure Hash Algorithm (SHA-2)** :Aynı aieden benzer 2 özet algoritmalarıdır ancak blok genişlikleri farklıdır. SHA256 32 bit Word kullanırken SHA512  64-bit words kullanır.
+
+SHA2 metodlarının kullanılması tavsiye edilir.
+
+#####Nedeni
+
+Doğrulama özelliğini destekleyen en güçlü özetleme algoritması SHA-2 dir onun için Net 4.5. de doğrulama metodu olarak kullanılmalıdır.
+
+####Denetim 
+
+Machine Key encryption metodunu IIS Manager kullanarak doğrulamak için:
+
+1. IIS Managerı açın ve yapmak istedğiniz yere gelin (WEBROOT ya da bu örnekteki gibi server...)
+
+2. Özellikler görünümünden Machine Keyi çift tıklayın
+
+3. Machine Key sayfasında Şifreleme metodu kısmında MACSHA256 yı seçin
+
+
+#####Geliştirme
+
+IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigürasyon dosyalarının düzenlenmesi ile ya da WMI script yazarak yapılabilir. appcmd.exe komutu ile aşağıdaki gibi yapılabilir.
+
+`%systemroot%\system32\inetsrv\appcmd set config /commit:WEBROOT /section:machineKey /validation:HMACSHA256`
+
+#####Referanslar
+
+1. [http://www.iis.net/learn/get-started/whats-new-in-iis-8/iis-80-aspnet-configuration-management](http://www.iis.net/learn/get-started/whats-new-in-iis-8/iis-80-aspnet-configuration-management)
