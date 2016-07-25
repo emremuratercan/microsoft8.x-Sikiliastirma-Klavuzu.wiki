@@ -1165,16 +1165,23 @@ _<httpCookies httpOnlyCookies="true" />._
 
 2. "<system.web>:" in altına <httpCookies httpOnlyCookies="true" /> tagini ekleyin
 
-<configuration>
+`<configuration>`
 
- <system.web>
+`<system.web>`
 
- <httpCookies httpOnlyCookies="true" />
+`<httpCookies httpOnlyCookies="true" />`
 
- </system.web>
+`</system.web>`
 
- </configuration>
-
-
+`</configuration>`
 
 
+NOT: İnternet Explorerın sadece güncel sürümleri bu bayrağı tanımlayabiliyor, onun dışında sıradan çerez olarak algılıyor.
+
+#####Referanslar
+
+1. [http://authors.aspalliance.com/aspxtreme/aspnet/syntax/httpCookies.aspx](http://authors.aspalliance.com/aspxtreme/aspnet/syntax/httpCookies.aspx)
+
+2. [http://www.asp101.com/tips/index.asp?id=160](http://www.asp101.com/tips/index.asp?id=160)
+
+3. 
