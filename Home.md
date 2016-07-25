@@ -1151,3 +1151,30 @@ Eğer bu yapılırsa HttpOnly bayrağı işaretlenmiş durumdadır ve bu bayrak 
 
 #####Nedeni
 
+Eper çerezler HttpOnly bayrağı işaretlenmiş olurlarsa ise çerez kullanıcının tarayıcısı tarafından script ile ulaşılamaz. Bu da (Çapraz Site Betiklemesi) XSS saldırılarına karşı koruma getirir ve olma ihtimalini azaltır.
+
+####Denetim 
+
+Hangi uygulama için yapılacaksa o uygulamanın web.config dosyasını açın._httpOnlyCookies_ attribute'u "true" olarak ayarlanmış olmalıdır.
+
+_<httpCookies httpOnlyCookies="true" />._
+
+#####Geliştirme
+
+1. Uygulamanın web.config dosyasını açın
+
+2. "<system.web>:" in altına <httpCookies httpOnlyCookies="true" /> tagini ekleyin
+
+<configuration>
+
+ <system.web>
+
+ <httpCookies httpOnlyCookies="true" />
+
+ </system.web>
+
+ </configuration>
+
+
+
+
