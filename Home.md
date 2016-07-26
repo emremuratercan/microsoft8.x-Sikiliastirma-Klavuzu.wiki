@@ -1384,14 +1384,41 @@ Hata mesajlarının içinde uygulamanın işlevini nasıl yaptığı bilgilerini
 web.config dosyasını açın ve _errorMode_ un _DetailedLocalOnly_ ya da _Custom_ olduğundan emin olun
 
 
-<system.web>
+`<system.web>`
 
-<system.webServer>
+`<system.webServer>`
 
-<httpErrors errorMode="DetailedLocalOnly">
+`<httpErrors errorMode="DetailedLocalOnly">`
 
-</httpErrors>
+`</httpErrors>`
 
-</system.webServer>
+`</system.webServer>`
 
-</system.web>
+`</system.web>`
+
+#####Geliştirme
+
+Bir web sitesi için IIS Manager kullanarak şu şekilde değiştirilir.
+
+1. IIS Managerı açın ve yönetimsel ayrıcalıklara gelin
+
+2. Bağlantılar panelinin sol kısmında, expand server yapın sonra expand sites folder yapın
+
+3. Ayarlamak istediğiniz web sitesi ya da uygulamayı seçin
+
+4. Özellikler görünümünde hata sayfalarını seçin
+
+5. Aksiyonlar panelinden özellikleri seçin
+
+6. Hata sayfalarını düzenle de hata cevapları kısmında Custom error pages ya da Detailed errors for local requests and custom error pages for remote requests i seçin
+
+7. Tamamı tıklayın
+
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/dd391900%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/dd391900%28WS.10%29.aspx)
+
+2. [http://www.iis.net/configreference/system.webserver/httperrors](http://www.iis.net/configreference/system.webserver/httperrors)
+
+###1.4 Sorgu Filtreleme Ve Diğer Kısıtlar
+
