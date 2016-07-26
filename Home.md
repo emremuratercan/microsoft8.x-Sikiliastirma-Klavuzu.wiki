@@ -1446,23 +1446,31 @@ Eğer belirtilen değer aşılırsa IIS 404.13 statü kodunu döndürür.
 
 Değeri değiştirmek için nerede uygulamak istiyorsanız o uygulamanın/serverın/ web sitesinin web.config dosyasını açın. _maxAllowedContentLength_ için değer atandığından emin olun. Bu örnekte maksimum olarak 28.6MB atanmıştır.
 
-<configuration>
+`<configuration>`
 
- <system.webServer>
+`<system.webServer>`
 
- <security>
+`<security>`
 
-<requestFiltering>
+`<requestFiltering>`
 
- <requestLimits
+`<requestLimits`
 
-  maxAllowedContentLength="30000000" />
+`maxAllowedContentLength="30000000" />`
 
- </requestFiltering>
+`</requestFiltering>`
 
-</security>
+`</security>`
 
-</system.webServer>
+`</system.webServer>`
 
-</configuration>``
+`</configuration>`
+
+#####Geliştirme
+
+MaxAllowedContentLength istek filtresi IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigürasyon dosyalarının düzenlenmesi ile ya da WMI script yazarak yapılabilir. IIS Manager GUI ile aşağıdaki gibi yapılır.
+
+1. IIS Managerı açın
+
+2. Bağlantılar panalinde ayarı yapmak istediğiniz server/uygulama/ web sitesini seçin.
 
