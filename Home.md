@@ -1474,3 +1474,25 @@ MaxAllowedContentLength istek filtresi IIS Manager GUI ile, komut satırında Ap
 
 2. Bağlantılar panalinde ayarı yapmak istediğiniz server/uygulama/ web sitesini seçin.
 
+3. Ana sayfa panalinde Request Filtering kısmına gelin
+
+4. Actions panalinden özellikleri düzenleyi seçin
+
+5. İstek limiti kısmında byte olarak yazın (örn 30000000 yazın yaklaşık olarak 28.6MB)
+
+#####Referanslar
+
+1. [http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/requestLimits](http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/requestLimits)
+
+2. [http://learn.iis.net/page.aspx/143/use-request-filtering/](http://learn.iis.net/page.aspx/143/use-request-filtering/)
+
+###1.4.2 maxURL İsteki Filtresini Ayarlayın
+
+####Etkileri
+
+* Level 2 - IIS 8.0
+
+* Level 2 - IIS 8.5
+
+
+
