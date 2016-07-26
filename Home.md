@@ -1373,4 +1373,14 @@ IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigüras
 
 ####Tanımı
 
-Web sitelerindeki hata sayfaları site geliştirilmesi ya da test edilmesi sırasında yakalayıp düzeltmek için ayarlanır. Yetkisiz kullanıcıların bu özel bilgileri görmemesi için bu sayfaların uzaktan erişim yapan kullanıcılardan gizlenmesi lazım. Bu ayarlar web siteleri için _errorMode_ attributeunun altında değiştirilebilir. _errorMode _attribute u varsayılan olarak _Web.config_ dosyasının içinde ayarlanmıştır. _<system.webServer>_
+Web sitelerindeki hata sayfaları site geliştirilmesi ya da test edilmesi sırasında yakalayıp düzeltmek için ayarlanır. Yetkisiz kullanıcıların bu özel bilgileri görmemesi için bu sayfaların uzaktan erişim yapan kullanıcılardan gizlenmesi lazım. Bu ayarlar web siteleri için _errorMode_ attributeunun altında değiştirilebilir. _errorMode _attribute u varsayılan olarak _Web.config_ dosyasının içinde ayarlanmıştır. Custom hataların gizlenmesi önerilmektedir.
+
+#####Nedeni
+
+Hata mesajlarının içinde uygulamanın işlevini nasıl yaptığı bilgilerini barındırabilir ve bu da atak vektörlerinin önünü açar. Bu mesajların uzaktan gösterilmemesi, art niyetli kişilerin uygulama zayıflıklarını görmelerinin önüne geçer.
+
+####Denetim 
+
+web.config dosyasını açın ve _errorMode_ un _DetailedLocalOnly_ ya da _Custom_ olduğundan emin olun
+
+
