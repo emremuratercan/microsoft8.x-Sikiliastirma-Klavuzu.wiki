@@ -1353,3 +1353,22 @@ IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigüras
 
 `%systemroot%\system32\inetsrv\appcmd set config /commit:WEBROOT /section:trust /level:Medium`
 
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/cc772237(WS.10).aspx](http://technet.microsoft.com/en-us/library/cc772237(WS.10).aspx)
+
+2. [http://msdn.microsoft.com/en-us/library/ms691448%28VS.90%29.aspx](http://msdn.microsoft.com/en-us/library/ms691448%28VS.90%29.aspx)
+
+3. Professional IIS 7 by Ken Schaefer, Jeff Cochran, Scott Forsyth, Rob Baugh, Mike Everest, Dennis Glendenning
+
+4. [http://support.microsoft.com/kb/2698981](http://support.microsoft.com/kb/2698981)
+
+####1.3.10 HTTP Uzaktan Detaylı Hata Gösterimini Gizleyin
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+
