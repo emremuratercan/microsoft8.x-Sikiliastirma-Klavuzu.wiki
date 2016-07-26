@@ -1286,3 +1286,37 @@ IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigüras
 #####Referanslar
 
 1. [http://www.iis.net/learn/get-started/whats-new-in-iis-8/iis-80-aspnet-configuration-management](http://www.iis.net/learn/get-started/whats-new-in-iis-8/iis-80-aspnet-configuration-management)
+
+####1.3.9 Global .NET Güvenilirlik Seviyesini Uygulayın
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+.NET 2.0 dan sonraki versiyonlar bu özelliği desteklememektedir. 
+
+Uygulamaların güvenilirlik seviyeleri ASP.NET code access security (CAS) politikaları tarafından garanti altına alınmıştır. CAS güvenilirlik seviyelerini Tam güven ve Kısmi güven olmak üzere iki katagoriye ayırmıştır. Tam güven seviyesindeki uygulamalar serverdaki tüm kısıtlı operasyon kaynaklarına erişebilirler. Kısmı güvene sahip olanlar seviye seviye erişebilirler.
+
+TrustSection alanındaki güvenlik seviyeleri:
+
+**Tam** : ASP.NET uygulamasının tüm kısıtlı alanlara erişim yetkisi vardır. Tüm yetkilendirm işlemleri desteklenmektedir.
+
+**Yüksek** : Aşağıdaki işlemleri yapamazlar
+
+* Unmanage edilmemiş kodları çağırmak
+
+* Servis verilen bileşenleri çağırmak
+
+* Olay kaydı oluşturmak
+
+* Microsoft Windows Message Queuing mesajlarına erişmek
+
+* ODBC, OLD DB, or Oracle veri kaynaklarına erişme
+
+**Orta **: Yükeseğe ek olarak aşağıdakileri de yapamaz
+
+* 
