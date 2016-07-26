@@ -1506,6 +1506,25 @@ Bu işlemin düzgün bir şekilde yapılması sistemin erişilebilirliğini artt
 
 Eğer URL boyutundan dolayı istek kötü istek olarak algılanırsa IIS 404.14 HTTP status döner.
 
+Manuel olarak bu filtre aşağıdaki gibi uygulanır.
+
+<configuration> 
+
+<system.webServer> 
+
+<security>
+
+<requestFiltering>
+
+<requestLimits maxURL="4096" /> 
+
+</requestFiltering> 
+
+</security> 
+
+</system.webServer>
+
+<configuration>
 
 
 
