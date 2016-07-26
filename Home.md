@@ -1317,7 +1317,7 @@ TrustSection alanındaki güvenlik seviyeleri:
 
 * ODBC, OLD DB, or Oracle veri kaynaklarına erişme
 
-**Orta **: Yükeseğe ek olarak aşağıdakileri de yapamaz
+**Orta** : Yükeseğe ek olarak aşağıdakileri de yapamaz
 
 * Uygulama dizini haricindeki dosyalara erişmek
 
@@ -1332,3 +1332,24 @@ TrustSection alanındaki güvenlik seviyeleri:
 **Minimal** : En düşük güvenilirlik seviyesidir Uygulamanın sadece execute izni vardır.
 
 Güvenilirlik seviyesinin orta ya da daha altı olarak ayarlanması tavsiye edilir
+
+#####Nedeni
+
+Güvenilirlik seviyesini minimalde tutmak uygulamanın kötücül kullanımı olabilmesi durumunda sisteme vereceği zararı minimuma indirir.
+
+####Denetim 
+
+Güvenilirlik ayarlarını IIS Manager ile ayarlamak için 
+
+1. IIS Managerı açın ve seviyesini belirleyeceğiniz şeyi seçin (Bu örnekte server)
+
+2. Özellikler görünümünde .NET Trust Levels e tıklayın
+
+3..NET Trust Levels sayfasında, Güvenilirlik seviyesi alanında _Medium (web_mediumtrust.config)_ olduğunu görün
+
+#####Geliştirme
+
+IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigürasyon dosyalarının düzenlenmesi ile ya da WMI script yazarak yapılabilir. Güvenilirlik seviyesini orta olarak ayarlamak için AppCmd.exe komutu:
+
+%systemroot%\system32\inetsrv\appcmd set config /commit:WEBROOT /section:trust /level:Medium
+
