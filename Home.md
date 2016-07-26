@@ -1420,5 +1420,30 @@ Bir web sitesi için IIS Manager kullanarak şu şekilde değiştirilir.
 
 2. [http://www.iis.net/configreference/system.webserver/httperrors](http://www.iis.net/configreference/system.webserver/httperrors)
 
-###1.4 Sorgu Filtreleme Ve Diğer Kısıtlar
+###1.4 İstek Filtreleme Ve Diğer Kısıtlar
+
+Sorgu filtreleme sayesinde kurallar ile serverlar, web siteleri ya da uygulamalar gelen istekleri kabul edebiliyor ya da red edebiliyorlar.
+
+####1.4.1 maxAllowedContentLength Filtrsini Etkinleştirin
+
+####Etkileri
+
+* Level 2 - IIS 8.0
+
+* Level 2 - IIS 8.5
+
+####Tanımı
+
+maxAllowedContentLength filtresi kullanıcının servera yapacağı http isteğinde bytelarla çlçülen bir boyut kısıtı koymayı sağlar. Server, web sitesi, uygulama için uygun olan maksimum değerin kısıtlanması tavsiye edilir.
+
+#####Nedeni
+
+Bu şekilde bir kısıta gitmek web servisinin ya da uygulamanın erişilebilirliğinin devam etmesine yardımcı olur. Ayrıca Buffer doldurma saldırılarına karşı da bir tedbir sağlar.
+
+####Denetim 
+
+Eğer belirtilen değer aşılırsa IIS 404.13 statü kodunu döndürür.
+
+Değeri değiştirmek için nerede uygulamak istiyorsanız o uygulamanın/serverın/ web siteweb.config dosyasını açın 
+
 
