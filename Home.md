@@ -1384,3 +1384,14 @@ Hata mesajlarının içinde uygulamanın işlevini nasıl yaptığı bilgilerini
 web.config dosyasını açın ve _errorMode_ un _DetailedLocalOnly_ ya da _Custom_ olduğundan emin olun
 
 
+`<system.web>
+
+ <system.webServer>
+
+ <httpErrors errorMode="DetailedLocalOnly">
+
+</httpErrors>
+
+ </system.webServer>
+
+ </system.web>`
