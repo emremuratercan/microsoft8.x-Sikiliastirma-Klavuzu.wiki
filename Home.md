@@ -1486,13 +1486,26 @@ MaxAllowedContentLength istek filtresi IIS Manager GUI ile, komut satırında Ap
 
 2. [http://learn.iis.net/page.aspx/143/use-request-filtering/](http://learn.iis.net/page.aspx/143/use-request-filtering/)
 
-###1.4.2 maxURL İsteki Filtresini Ayarlayın
+###1.4.2 maxURL İstek Filtresini Ayarlayın
 
 ####Etkileri
 
 * Level 2 - IIS 8.0
 
 * Level 2 - IIS 8.5
+
+####Tanımı
+
+maxURL attributeu IIS in kabul edeceği URl içindeki maksimum lengthi belirler (Byte biçiminde). Yöneticilerin hangi boyutu kabul edeceğini belirlemelerini sağlar. URL lengthine limit konulması tavsiye edilir.
+
+#####Nedeni
+
+Bu işlemin düzgün bir şekilde yapılması sistemin erişilebilirliğini arttırır.
+
+####Denetim 
+
+Eğer URL boyutundan dolayı istek kötü istek olarak algılanırsa IIS 404.14 HTTP status döner.
+
 
 
 
