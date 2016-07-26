@@ -1319,4 +1319,16 @@ TrustSection alanındaki güvenlik seviyeleri:
 
 **Orta **: Yükeseğe ek olarak aşağıdakileri de yapamaz
 
-* 
+* Uygulama dizini haricindeki dosyalara erişmek
+
+* Registrye erişmek
+
+**Düşük **: Ortaya ek olarak aşağıdakileri de yapamaz
+
+* Dosya sistemine yazma
+
+* Kaynakların izinlerini genişletmek için System.Security.CodeAccessPermission.Assert metodunu çağıramaz
+
+**Minimal **: En düşük güvenilirlik seviyesidir Uygulamanın sadece execute izni vardır.
+
+Güvenilirlik seviyesinin orta ya da daha altı olarak ayarlanması tavsiye edilir
