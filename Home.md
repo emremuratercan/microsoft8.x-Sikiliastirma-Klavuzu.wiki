@@ -1351,5 +1351,5 @@ Güvenilirlik ayarlarını IIS Manager ile ayarlamak için
 
 IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigürasyon dosyalarının düzenlenmesi ile ya da WMI script yazarak yapılabilir. Güvenilirlik seviyesini orta olarak ayarlamak için AppCmd.exe komutu:
 
-%systemroot%\system32\inetsrv\appcmd set config /commit:WEBROOT /section:trust /level:Medium
+`%systemroot%\system32\inetsrv\appcmd set config /commit:WEBROOT /section:trust /level:Medium`
 
