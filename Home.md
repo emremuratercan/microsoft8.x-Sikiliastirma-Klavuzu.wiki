@@ -1554,6 +1554,37 @@ MaxURL istek filtresi IIS Manager GUI ile, komut satırında AppCmd.exe ile, dir
 
 * Level 2 - IIS 8.5
 
+####Tanımı
+
+MaxQueryString isteği web siteleri ve uygulamalar için gelecek querylerin büyüklüğünü sınırlandırır. Kuyruk dizisinde kabul edilebilinir büyüklükte olacak şekilde ayarlanması tavsiye edilir.
+
+#####Nedeni
+
+Bu ayarın düzgün yapılması ile uygulama havuzu hataları gibi istenmeyen uygulama hatalrının azaltılması sağlanır.
+
+####Denetim 
+
+Eğer URL boyutundan dolayı istek kötü istek olarak algılanırsa IIS 404.14 HTTP status döner.
+
+Manuel olarak bu filtre aşağıdaki gibi uygulanır.
+
+`<configuration> `
+
+`<system.webServer> `
+
+`<security>`
+
+`<requestFiltering>`
+
+`<requestLimits maxQueryString="2048" /> `
+
+</requestFiltering> 
+
+</security>
+
+</system.webServer>
+
+</configuration>
 
 
 
