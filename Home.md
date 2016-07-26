@@ -1371,4 +1371,6 @@ IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigüras
 
 * Level 1 - IIS 8.5
 
+####Tanımı
 
+Web sitelerindeki hata sayfaları site geliştirilmesi ya da test edilmesi sırasında yakalayıp düzeltmek için ayarlanır. Yetkisiz kullanıcıların bu özel bilgileri görmemesi için bu sayfaların uzaktan erişim yapan kullanıcılardan gizlenmesi lazım. Bu ayarlar web siteleri için _errorMode_ attributeunun altında değiştirilebilir. _errorMode _attribute u varsayılan olarak _Web.config_ dosyasının içinde ayarlanmıştır. _<system.webServer>_
