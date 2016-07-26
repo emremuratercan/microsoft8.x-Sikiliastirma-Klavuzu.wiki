@@ -1508,23 +1508,53 @@ Eğer URL boyutundan dolayı istek kötü istek olarak algılanırsa IIS 404.14 
 
 Manuel olarak bu filtre aşağıdaki gibi uygulanır.
 
-<configuration> 
+`<configuration> `
 
-<system.webServer> 
+`<system.webServer> `
 
-<security>
+`<security>`
 
-<requestFiltering>
+`<requestFiltering>`
 
-<requestLimits maxURL="4096" /> 
+`<requestLimits maxURL="4096" /> `
 
-</requestFiltering> 
+`</requestFiltering> `
 
-</security> 
+`</security> `
 
-</system.webServer>
+`</system.webServer>`
 
-<configuration>
+`<configuration>`
+
+#####Geliştirme
+
+MaxURL istek filtresi IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigürasyon dosyalarının düzenlenmesi ile ya da WMI script yazarak yapılabilir. IIS Manager GUI ile:
+
+1. IIS Managerı açın
+
+2. Bağlantılar panalinde ayarı yapmak istediğiniz server/uygulama/ web sitesini seçin.
+
+3. Ana sayfa panalinde Request Filtering kısmına gelin
+
+4. Actions panalinden özellikleri düzenleyi seçin
+
+5. Request Limits sectionda, maximum URL uzunluğu olan yerde byte ı belirtin
+
+#####Referanslar
+
+1. [http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/requestLimits](http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/requestLimits)
+
+2. [http://learn.iis.net/page.aspx/143/use-request-filtering/](http://learn.iis.net/page.aspx/143/use-request-filtering/)
+
+###1.4.3 MaxQueryString İstek Filtresini Ayarlayın
+
+####Etkileri
+
+* Level 2 - IIS 8.0
+
+* Level 2 - IIS 8.5
+
+
 
 
 
