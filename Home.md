@@ -1444,6 +1444,25 @@ Bu şekilde bir kısıta gitmek web servisinin ya da uygulamanın erişilebilirl
 
 Eğer belirtilen değer aşılırsa IIS 404.13 statü kodunu döndürür.
 
-Değeri değiştirmek için nerede uygulamak istiyorsanız o uygulamanın/serverın/ web siteweb.config dosyasını açın 
+Değeri değiştirmek için nerede uygulamak istiyorsanız o uygulamanın/serverın/ web sitesinin web.config dosyasını açın. _maxAllowedContentLength_ için değer atandığından emin olun. Bu örnekte maksimum olarak 28.6MB atanmıştır.
 
+<configuration>
+
+ <system.webServer>
+
+ <security>
+
+<requestFiltering>
+
+ <requestLimits
+
+  maxAllowedContentLength="30000000" />
+
+ </requestFiltering>
+
+</security>
+
+</system.webServer>
+
+</configuration>``
 
