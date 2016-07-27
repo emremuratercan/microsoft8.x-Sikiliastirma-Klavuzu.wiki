@@ -1663,7 +1663,18 @@ Bu işlem sitelerin uluslar arası dil desteğine negatif etkisi olabilir.
 #####Referanslar
 
 1. [http://learn.iis.net/page.aspx/143/use-request-filtering/ ](http://learn.iis.net/page.aspx/143/use-request-filtering/ )
-2. http://learn.iis.net/page.aspx/936/urlscan-1-reference/
+
+2. [http://learn.iis.net/page.aspx/936/urlscan-1-reference/](http://learn.iis.net/page.aspx/936/urlscan-1-reference/)
+
+3. Professional IIS 7 by Ken Schaefer, Jeff Cochran, Scott Forsyth, Rob Baugh, Mike Everest, Dennis Glendenning
+
+####1.4.5 Double-Encoded İsteklerin Red Edildiğinden Emin Olun
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
 
 
 
