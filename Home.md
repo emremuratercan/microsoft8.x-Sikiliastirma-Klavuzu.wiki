@@ -1918,13 +1918,13 @@ _ applicationHost.config _dosyasını açın. <isapiCgiRestriction>> elementinin
 
 <system.webServer>
 
- <security>
+<security>
 
- <isapiCgiRestriction notListedCgisAllowed="false">
+<isapiCgiRestriction notListedCgisAllowed="false">
 
- </isapiCgiRestriction>
+</isapiCgiRestriction>
 
- </security>
+</security>
 
- </system.webServer>
+</system.webServer>
 
