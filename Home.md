@@ -1916,15 +1916,18 @@ Bu şekilde yapılan bir engelleme listelenmemiş CGI uzantılarının çalışt
 
 _ applicationHost.config _dosyasını açın. <isapiCgiRestriction>> elementinin içindeki _notListedCgisAllowed_ attributeünün "false" olarak ayarlandığından emin olun.
 
-<system.webServer>
+`<system.webServer>`
 
-<security>
+`<security>`
 
-<isapiCgiRestriction notListedCgisAllowed="false">
+`<isapiCgiRestriction notListedCgisAllowed="false">`
 
-</isapiCgiRestriction>
+`</isapiCgiRestriction>`
 
-</security>
+`</security>`
 
-</system.webServer>
+`</system.webServer>`
 
+#####Geliştirme
+
+_notListedCgisAllowed_ attributeunu IIS Manager ile "false" olarak ayarlamak için:
