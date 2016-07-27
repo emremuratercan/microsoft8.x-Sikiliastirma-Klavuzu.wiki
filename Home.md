@@ -1874,3 +1874,22 @@ Bu şekilde yapılan bir engelleme muhtemel zararlı ISAPI uzantılarının çal
 
 `</system.webServer>`
 
+#####Geliştirme
+
+IIS Manager ile notListedIsapisAllowed attributeünü "false" olarak ayarlamak için:
+
+1. IIS Managerı yönetici olarak açın
+
+2. Bağlantılar panelinin sol kısmında istediğiniz serverı seçin
+
+3. Özellikler görünümünde ISAPI ve CGI kısıtlamalarını seçin, Actions panelinde özellikleri açın
+
+4. Actions panelinde özellik ayarlarını düzenleyi seçin
+
+5. ISAPI ve CGI kısıtlamaları ayarları diyalog kutusunda belirtilmemiş ISAPI modüllerine izin ver (Allow unspecified ISAPI modules) eğer check boxde işaretli ise işaretini kaldırın.
+
+6. Tamamı tıklayın
+
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/dd378846%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/dd378846%28WS.10%29.aspx)
