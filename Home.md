@@ -1733,4 +1733,46 @@ Eğer URLi içeren dosya adı "+" karakterini barındırıyor ise bu özellik tr
 
 ####1.4.6Listelenmemiş Dosya Uzantılarına İzin Verme
 
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 2 - IIS 8.5
+
+####Tanımı
+
 _FileExtensions_ filtresi ile yöneticiler istedikleri ya da istemedikleri dosya uzantılarını seçebilirler. _allowUnlisted_ un altında tüm dosya uzantıları bulunur. Genellikle _.config, .bat, .exe_ gibi uzantılar izin verilmez. Mümkün olduğu kadar sadece işinizi yüretecek kadar dosya uzantısına izin vermeniz tavsiye edilir.
+
+#####Nedeni
+
+Sadece işinizi yürütmenizi sağlayacak uzantılara izin verip geri kalanlarına izin vermemek atak yüzeyini oldukça azaltır.
+
+####Denetim 
+
+Eğer IIS uzantıdan dolayı engelleme yaparsa 404.7 kodu ile kayıt altına alır. _web.config_ dosyası ile web sitesinde ya da uygulamada bu özelliği kullanabilirsiniz. Bu dosyada <fileExtensions allowUnlisted="false"> tagini girdikten sonra sadece sonra el ile ekledikleriniz geçiş yapabilecektir. Bu örnekte uzantılarına göre sadece .asp, .aspx, ya da .html uzantılılar geçebilir.
+
+`<configuration>`
+
+ `<system.webServer>`
+
+ `<security>`
+
+ `<requestFiltering>`
+
+ `<fileExtensions allowUnlisted="false">`
+
+ `<add fileExtension=".asp" allowed="true" />`
+
+ `<add fileExtension=".aspx" allowed="true" />`
+
+ `<add fileExtension=".html" allowed="true" />`
+
+ `</fileExtensions> `
+
+`</requestFiltering>`
+
+ `</security>`
+
+ `</system.webServer>`
+
+ `</configuration>`
