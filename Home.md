@@ -2003,3 +2003,16 @@ Eğer HTTP verb den dolayı bloklama olursa IIS 8 404.6 hatasını döner. El il
 1. [http://www.kb.cert.org/vuls/id/867593](http://www.kb.cert.org/vuls/id/867593)
 
 2.[http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/verbs](http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/verbs)
+
+####1.4.11 Dinamik IP Adreslerinin Kısıtlanmasını Açın
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+IIS 8 ile birlikte Dinamik IP adreslerini kısıtlayabilme özelliği geldi, bu da DDoS saldırıları için bir karşı tedbirdir. Bu özellik IISin içinde manuel olarak yapılabilen IP kısıtlamasından farklıdır. Kullanıcıya default olarak Forbidden (yasak) cevabı döner.
+
