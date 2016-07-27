@@ -2044,3 +2044,45 @@ Default olarak bu filtre kapalı olarak gelir.
 
 Bu bölümde temel ayarlar sırasında ela alınmayan loglama önerileri vardır
 
+####1.5.1 Default IIS Web Log Yerini Değiştirin
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+IIS gelen her isteği detaylı bir şekilde kayıt altında tutar. Bu kayıtlar güvenlik sorunun geriye dönük tespiti için çok önemlidir ve saldırıya en çok açık olan alandır. Saldırganlar yapmış oldukları aktiviteleri silmek isteyebilirler. Bu nedenden ötürü bu loğların sistem sürücüsü haricinde kısıtlı erişim olan bir yere taşınması tavsiye edilir.
+
+#####Nedeni
+
+Kayıtların sistem sürücüsü haricinde kısıtlı erişim olan bir yere taşınması kötü niyetli değiştirilmesine, kaldırılmasına ya da sistem sürücüsündeki hataların yok olmasına karşı bir tedbirdir.
+
+####Denetim 
+
+Windows explorerı açın ve loğlarınızın nerede tutulduğunu bulun (pathi) Aşağıdaki iki şekilde de yapılabilir.
+
+1. .log dosyalarını içeren klasörler
+
+2. rootta belirtilen yerdeki .log dosyaları
+
+#####Geliştirme
+
+Varsayılan loglama yeri IIS Manager UI ile ve AppCmd.exe ile kolayca yapılabilir. AppCmd.exe  kullanarak D:\LogFiles ta kayıtları tutmak için;
+
+%windir%\system32\inetsrv\appcmd set config -section:sites -siteDefaults.logfile.directory:"D:\LogFiles"
+
+Sistem sürücüsünde yada uygulamanın çalıştığı/ içeriklerinin bulunduğu yerde olmaması tavsiye edilir. Ayrıca konulacağı yere sadece SYSTEM ve Administrators un erişme yetkisi olması tavsiye edilir.
+
+NOT: IIS loğları standart olarak IIS Manager ile taşınabilir ya da düzenlenebilir ancak Request Filtering ve IIS Advanced Logging gibi yönetim araçları ve/veya add-ons lar kullanmanız da tavsiye edilmektedir. Bu eklentileri intenet üzerinden Microsoftun sitesinden bulabilirsiniz.
+
+#####Referanslar
+
+1. [http://www.iis.net/learn/extensions/advanced-logging-module/advanced-logging-for-iis-custom-logging](http://www.iis.net/learn/extensions/advanced-logging-module/advanced-logging-for-iis-custom-logging)
+
+2. [http://support.microsoft.com/kb/820729#1](http://support.microsoft.com/kb/820729#1)
+
+
+
