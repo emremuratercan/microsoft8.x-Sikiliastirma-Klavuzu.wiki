@@ -1797,3 +1797,30 @@ _allowUnlisted_ filtresi serverlarda, uygulamalarda ve web sitelerinde IIS Manag
 
 2. [http://www.iis.net/learn/manage/configuring-security/configure-request-filtering-in-iis](http://www.iis.net/learn/manage/configuring-security/configure-request-filtering-in-iis)
 
+####1.4.7 Handler'a script /Yürütme Ya Da Yazma Yetkisi Verilmediğinden Emin Olun
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 2 - IIS 8.5
+
+####Tanımı
+
+Handlerlar yapacakları işe göre okuma, yazma ya da çalıştırma gibi işlemleri yapacak şekilde ayarlanmış olabilirler. Tavsiye edilen handlerlara sadece yürütme/script ya da yazma yetkisi olmasıdır, ancak iki durumu birden yapabiliyor olmamaları lazım
+
+#####Nedeni
+
+Handlera verilecek yürütme/script yetkisinin üzerine bir de yazma yetkisi verilir ise handler  hedef server üzerinde zararlı kod çalıştırabilir. Bu iki yetkiye birden sahip olmaması server üzerinde zararlı kod çalıştırabilme riskini azaltır.
+
+####Denetim 
+
+%windir%\system32\inetsrv\config deki pplicationHost.config dosyasını açın. <handlers> sektörünü bulun ve accessPolicy attributeunun "Write" hakkına sahip iken "Script" ya da "Execute" barındırmadığından emin olun. Aşağıda kabul edilebilinir bir örnek vardır.
+
+<system.webserver>
+
+ <handlers accessPolicy="Read, Script">
+
+ </handlers>
+
+ </system.webserver>
