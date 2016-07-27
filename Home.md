@@ -1987,3 +1987,19 @@ Eğer HTTP verb den dolayı bloklama olursa IIS 8 404.6 hatasını döner. El il
 `</system.webServer> `
 
 `</configuration>`
+
+#####Geliştirme
+
+1. IIS Managerı açın
+
+2. Bağlantılar panelinden ayarlanmasını istediğiniz site, uygulama ya da yolu seçin
+
+3. Request Filtering panelinde HTTP verbsü seçin ve Actions panelinde Verbleri yoksayı tıklayın
+
+4. Deny Verb diyalog kutusuna TRACE yazın ve tamamı tıklayın
+
+#####Referanslar
+
+1. [http://www.kb.cert.org/vuls/id/867593](http://www.kb.cert.org/vuls/id/867593)
+
+2.[http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/verbs](http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/verbs)
