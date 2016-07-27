@@ -1931,3 +1931,22 @@ _ applicationHost.config _dosyasını açın. <isapiCgiRestriction>> elementinin
 #####Geliştirme
 
 _notListedCgisAllowed_ attributeunu IIS Manager ile "false" olarak ayarlamak için:
+
+1. IIS Managerı yönetici olarak açın
+
+2. Bağlantılar panelinin sol kısmında istediğiniz serverı seçin
+
+3. Özellikler görünümünde ISAPI ve CGI kısıtlamalarını seçin, Actions panelinde özellikleri açın
+
+4. Actions panelinde özellik ayarlarını düzenleyi seçin
+
+5. ISAPI ve CGI kısıtlamaları ayarları diyalog kutusunda belirtilmemiş CGI modüllerine izin ver (Allow unspecified CGI modules) eğer check boxde işaretli ise işaretini kaldırın.
+
+6. Tamamı tıklayın
+
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/dd391919%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/dd391919%28WS.10%29.aspx)
+
+####1.4.10 HTTP Trace Methodu Kapatın
+
