@@ -1853,3 +1853,24 @@ Bu ayar IIS Manager ile yapılamamaktadır.
 ####Tanımı
 
 notListedIsapisAllowed attributeu server seviyesinde ApplicationHost.config dosyasının içindedir. Bu da _<system.webServer> - <security> - <isapiCgiRestriction>_ ının içindedir. Bu özellik kapatılarak art niyetli kullanıcıların ISAPI binarylerini web serverlara kopyalayıp çalıştırmalarının önüne geçer._notListedIsapisAllowed_ un "false" olarak ayarlanaması tavsiye edilir.
+
+#####Nedeni
+
+Bu şekilde yapılan bir engelleme muhtemel zararlı ISAPI uzantılarının çalıştırılamamasını sağlayacaktır.
+
+####Denetim 
+
+%windir%\system32\inetsrv\config. yolunu izleyerek applicationHost.config dosyasını açın. <isapiCgiRestriction> elementinin içindeki _notListedIsapisAllowed_ attributeünün "false" olarak ayarlandığından emin olun.
+
+`<system.webServer>`
+
+ `<security>`
+
+   `<isapiCgiRestriction notListedIsapisAllowed="false">`
+
+  `</isapiCgiRestriction> `
+
+ `</security>`
+
+`</system.webServer>`
+
