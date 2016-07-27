@@ -1776,3 +1776,24 @@ Eğer IIS uzantıdan dolayı engelleme yaparsa 404.7 kodu ile kayıt altına al�
  `</system.webServer>`
 
  `</configuration>`
+
+#####Geliştirme
+
+_allowUnlisted_ filtresi serverlarda, uygulamalarda ve web sitelerinde IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigürasyon dosyalarının düzenlenmesi ile ya da WMI script yazarak yapılabilir. IIS Manager GUI ile aşağıdaki gibi yapılabilir:
+
+1. IIS Manager GUI yi açın
+
+2. Bağlantılar panelinden hangi siteyi,serverı ya da uygulamaya yapacaksanız seçin
+
+3. Home panelinde Request Filtering kısmına çift tıklayın
+
+4. Actions panelinden Özellik ayarlarını düzenleye gelin 
+
+5. Genel kısmındalistelenmemiş dosya uzantılarına izin verin tikini kaldırın.
+
+#####Referanslar
+
+1. [http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/requestLimits](http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/requestLimits)
+
+2. [http://www.iis.net/learn/manage/configuring-security/configure-request-filtering-in-iis](http://www.iis.net/learn/manage/configuring-security/configure-request-filtering-in-iis)
+
