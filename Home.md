@@ -1841,4 +1841,6 @@ Bu ayar IIS Manager ile yapılamamaktadır.
 
 1. [http://technet.microsoft.com/en-us/library/dd391910%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/dd391910%28WS.10%29.aspx)
 
-2. http://blogs.iis.net/thomad/archive/2006/11/05/quo-vadis-accessflags.aspx
+2. [http://blogs.iis.net/thomad/archive/2006/11/05/quo-vadis-accessflags.aspx](http://blogs.iis.net/thomad/archive/2006/11/05/quo-vadis-accessflags.aspx)
+
+####1.4.8 notListedIsapisAllowed Attribute'ünün "False" Olarak Ayarlandığından Emin Olun
