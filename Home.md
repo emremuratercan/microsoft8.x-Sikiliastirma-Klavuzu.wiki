@@ -1606,4 +1606,64 @@ maxQueryString istek filtresi IIS Manager GUI ile, komut satırında AppCmd.exe 
 
 2. [http://learn.iis.net/page.aspx/143/use-request-filtering/](http://learn.iis.net/page.aspx/143/use-request-filtering/)
 
+####1.4.4 URL de ASCII Haricinde Karakter Bulunmasını ENgelleyin
+
+####Etkileri
+
+* Level 2 - IIS 8.0
+
+* Level 2 - IIS 8.5
+
+####Tanımı
+
+Bu filtre kullanılırsa URLlerde ASCII dışındaki karakterler engellenecektir. Bunun uygulanması eğer müsait ise high bit caracters diye adlandırılan ASCII karakterleri olmayan bu karakterlere izin verilmemesi tavsiye edilir.
+
+#####Nedeni
+
+Bu filtrenin uygulanması ile "canonicalization" saldırılarına karşı önlem alınmıasına katkı sağlanır ayrıca server/uygulam/ web sitesinde atak yapılabilinecek alanları da azaltmış olur.
+
+####Denetim 
+
+Bu filtreden ötürü ulaşım yapılamaz ise IIS kayıt defterine 404.12 HTTP status loglanır.web.config dosyası ile bu filtreyi uygulamak için aşağıdaki gibi false olmalıdır.
+
+`configuration>`
+
+ `<system.webServer>`
+
+ `<security>`
+
+ `<requestFiltering`
+
+`allowHighBitCharacters="false">`
+
+ `</requestFiltering> `
+
+`</security> `
+
+`</system.webServer>`
+
+ `</configuration>`
+
+#####Geliştirme
+
+AllowHighBitCharacters filtresi IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigürasyon dosyalarının düzenlenmesi ile ya da WMI script yazarak yapılabilir. IIS GUI ile aşağıdaki gibi yapılır.
+
+1. IIS Manager GUI yi açın
+
+2. Bağlantılar panelinden hangi siteyi,serverı ya da uygulamaya yapacaksanız seçin
+
+3. Home panelinde Request Filtering kısmına çift tıklayın
+
+4. Actions panelinden Özellik ayarlarını düzenleye gelin 
+
+5. Genel kısmında High bit characterse izin verin tikini kaldırın.
+
+Bu işlem sitelerin uluslar arası dil desteğine negatif etkisi olabilir.
+
+#####Referanslar
+
+1. [http://learn.iis.net/page.aspx/143/use-request-filtering/ ](http://learn.iis.net/page.aspx/143/use-request-filtering/ )
+2. http://learn.iis.net/page.aspx/936/urlscan-1-reference/
+
+
 
