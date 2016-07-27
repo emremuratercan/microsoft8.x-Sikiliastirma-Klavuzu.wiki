@@ -2038,4 +2038,9 @@ Default olarak bu filtre kapalı olarak gelir.
 
 #####Referanslar
 
-1. http://www.iis.net/learn/get-started/whats-new-in-iis-8/iis-80-dynamic-ip-address-restrictions
+1. [http://www.iis.net/learn/get-started/whats-new-in-iis-8/iis-80-dynamic-ip-address-restrictions](http://www.iis.net/learn/get-started/whats-new-in-iis-8/iis-80-dynamic-ip-address-restrictions)
+
+###1.5 IIS Loglama Tavsiyeleri
+
+Bu bölümde temel ayarlar sırasında ela alınmayan loglama önerileri vardır
+
