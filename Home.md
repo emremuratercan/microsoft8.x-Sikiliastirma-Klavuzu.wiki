@@ -1950,3 +1950,40 @@ _notListedCgisAllowed_ attributeunu IIS Manager ile "false" olarak ayarlamak iç
 
 ####1.4.10 HTTP Trace Methodu Kapatın
 
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+HTTP TRACE metodu ile Trace cevabının içinde kullanıcının HTTP istekleri de döner. Saldırgan HTTP başlığında bulunabilecek olan yetkilendirme verisi ya da çerezler gibi hassas verilere erişebilir. HTTP TRACE metoduna izin verilmemesi tavsiye edilir.
+
+#####Nedeni
+
+Saldırgan HTTP TRACE metodu sayesinde HTTP başlıklarındaki hassas verilere erişebilirler. TRACE verblere izin verilmeyerek bu risk azaltılabilir.
+
+####Denetim 
+
+Eğer HTTP verb den dolayı bloklama olursa IIS 8 404.6 hatasını döner. El ile ayarlamak için web.config dosyasını açın.
+
+`<configuration>`
+
+ `<system.webServer>`
+
+ `<security>`
+
+ `<requestFiltering>`
+
+ `<verbs> <add verb="TRACE" allowed="false" />`
+
+ `</verbs>`
+
+ `</requestFiltering>`
+
+ `</security> `
+
+`</system.webServer> `
+
+`</configuration>`
