@@ -2016,3 +2016,6 @@ Eğer HTTP verb den dolayı bloklama olursa IIS 8 404.6 hatasını döner. El il
 
 IIS 8 ile birlikte Dinamik IP adreslerini kısıtlayabilme özelliği geldi, bu da DDoS saldırıları için bir karşı tedbirdir. Bu özellik IISin içinde manuel olarak yapılabilen IP kısıtlamasından farklıdır. Kullanıcıya default olarak Forbidden (yasak) cevabı döner.
 
+#####Nedeni
+
+Dinamik IP adres filtreleme sayesinde yöneticiler eğer servera IPden belirtilen sayıdan fazla istek gelirse engelleme yetisine sahip olurlar. Engelleme işlemi yapıldıktan sonra yasak sayfasına eriştiğinden emin olun
