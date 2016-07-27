@@ -1690,7 +1690,7 @@ Eğer çift encode edilmeden dolayı isetek düşürülürse 404.11 statüsü il
 
 Web sitesi ya da uygulama için bu filtreyi uygulamak istiyorsak web.config dosyası ile _allowDoubleEscaping_ i _false_ yaparak bunu uygulayabiliriz.
 
-<configuration>
+`<configuration>`
 
 ` <system.webServer>`
 
@@ -1707,3 +1707,20 @@ Web sitesi ya da uygulama için bu filtreyi uygulamak istiyorsak web.config dosy
  `</system.webServer>`
 
  `</configuration>`
+
+#####Geliştirme
+
+_allowDoubleEscaping_ filtresi serverlarda, uygulamalarda ve web sitelerinde IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigürasyon dosyalarının düzenlenmesi ile ya da WMI script yazarak yapılabilir.IIS Manager GUI ile aşağıdaki gibi yapılabilir:
+
+
+1. IIS Manager GUI yi açın
+
+2. Bağlantılar panelinden hangi siteyi,serverı ya da uygulamaya yapacaksanız seçin
+
+3. Home panelinde Request Filtering kısmına çift tıklayın
+
+4. Actions panelinden Özellik ayarlarını düzenleye gelin 
+
+5. Genel kısmında double escapinge izin verin tikini kaldırın.
+
+
