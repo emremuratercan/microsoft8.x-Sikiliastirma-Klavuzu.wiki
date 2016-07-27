@@ -1903,3 +1903,28 @@ IIS Manager ile notListedIsapisAllowed attributeünü "false" olarak ayarlamak i
 * Level 1 - IIS 8.0
 
 * Level 1 - IIS 8.5
+
+####Tanımı
+
+notListedCgisAllowed attributeu server seviyesinde ApplicationHost.config dosyasının içindedir. Bu da _<system.webServer> - <security> - <isapiCgiRestriction>_ ının içindedir. Bu özellik kapatılarak art niyetli kullanıcıların CGI binarylerini web serverlara kopyalayıp çalıştırmalarının önüne geçer._notListedCgisAllowed_ un "false" olarak ayarlanaması tavsiye edilir.
+
+#####Nedeni
+
+Bu şekilde yapılan bir engelleme listelenmemiş CGI uzantılarının çalıştırılamamasını sağlayacaktır. Bu da zararlı CGI yazılımlarının da olduğu bir grubu kapsamaktadır.
+
+####Denetim 
+
+_ applicationHost.config _dosyasını açın. <isapiCgiRestriction>> elementinin içindeki _notListedCgisAllowed_ attributeünün "false" olarak ayarlandığından emin olun.
+
+<system.webServer>
+
+ <security>
+
+ <isapiCgiRestriction notListedCgisAllowed="false">
+
+ </isapiCgiRestriction>
+
+ </security>
+
+ </system.webServer>
+
