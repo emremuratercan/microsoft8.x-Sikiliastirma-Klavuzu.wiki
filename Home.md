@@ -1817,10 +1817,28 @@ Handlera verilecek yürütme/script yetkisinin üzerine bir de yazma yetkisi ver
 
 %windir%\system32\inetsrv\config deki pplicationHost.config dosyasını açın. <handlers> sektörünü bulun ve accessPolicy attributeunun "Write" hakkına sahip iken "Script" ya da "Execute" barındırmadığından emin olun. Aşağıda kabul edilebilinir bir örnek vardır.
 
-<system.webserver>
+`<system.webserver>`
 
- <handlers accessPolicy="Read, Script">
+ `<handlers accessPolicy="Read, Script">`
 
- </handlers>
+ `</handlers>`
 
- </system.webserver>
+ `</system.webserver>`
+
+#####Geliştirme
+
+Server için işlem yapılıyorsa ApplicationHost.config Web sitesi için işlem yapılıyorsa web.config dosyalarında _accessPolicy_ içindeki <handlers> sektörü içinde eğer "Write" görünüyor ise  "Script" ya da "Execute" görünmemesi gerekmektedir. Örnek olarak ApplicationHost.config dosyasını el ile Notepadden düzenleyecek olursak:
+
+1. Notepadi yönetici olarak açın
+
+2. %windir%\system32\inetsrv\config da bulunan ApplicationHost.config dosyasını açın
+
+3. <handlers> sektörü accessPolicy attributeunu Script ya da Execute görünürken Write olmayacak şekilde düzenleyin.
+
+Bu ayar IIS Manager ile yapılamamaktadır.
+
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/dd391910%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/dd391910%28WS.10%29.aspx)
+
+2. http://blogs.iis.net/thomad/archive/2006/11/05/quo-vadis-accessflags.aspx
