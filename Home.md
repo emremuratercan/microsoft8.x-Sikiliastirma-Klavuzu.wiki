@@ -1676,5 +1676,16 @@ Bu işlem sitelerin uluslar arası dil desteğine negatif etkisi olabilir.
 
 * Level 1 - IIS 8.5
 
+####Tanımı
 
+Bu filtre sayesinde eğer saldırgan çift encoded edilmiş istek yollarsa IIS tarafından iki iterasyonla normalize etmeye çalışır. Eğer ilk normalizasyonun sonucusu ikinciden farklı çıkarsa isetek düşürülür ve 404.11 statüsü ile loglanır. Çift encode edilmiş isteklerin düşürlmesi tavsiye edilir.
 
+#####Nedeni
+
+Bu filtre sayesinde saldırganlar tarafından iki kez encode edilmiş istekle yollanarak saldırıların önüne geçilmiş olur.
+
+####Denetim 
+
+Eğer çift encode edilmeden dolayı isetek düşürülürse 404.11 statüsü ile IIS kayıt defterinde loglanır.
+
+Web sitesi ya da uygulama için bu filtreyi uygulamak istiyorsak web.config dosyası ile _allowDoubleEscaping_ i _false _yaparak bunu uygulayabiliriz
