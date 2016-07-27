@@ -2019,3 +2019,23 @@ IIS 8 ile birlikte Dinamik IP adreslerini kısıtlayabilme özelliği geldi, bu 
 #####Nedeni
 
 Dinamik IP adres filtreleme sayesinde yöneticiler eğer servera IPden belirtilen sayıdan fazla istek gelirse engelleme yetisine sahip olurlar. Engelleme işlemi yapıldıktan sonra yasak sayfasına eriştiğinden emin olun
+
+####Denetim 
+
+Yapılan ayara göre servera yeterli sayıda erişildiğinde bu filtre tetiklenmeli.
+
+#####Geliştirme
+
+1 IIS Managerı açın
+
+2. IP Address and Domain Restrictionsı açın
+
+3. Dinamik kısıtlama ayarlarını düzenleyi tıklayın
+
+4. İstediğiniz sayıyı koşullara göre girin ve/veya değiştirin
+
+Default olarak bu filtre kapalı olarak gelir.
+
+#####Referanslar
+
+1. http://www.iis.net/learn/get-started/whats-new-in-iis-8/iis-80-dynamic-ip-address-restrictions
