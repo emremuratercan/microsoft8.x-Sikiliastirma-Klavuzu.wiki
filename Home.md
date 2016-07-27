@@ -1844,3 +1844,12 @@ Bu ayar IIS Manager ile yapılamamaktadır.
 2. [http://blogs.iis.net/thomad/archive/2006/11/05/quo-vadis-accessflags.aspx](http://blogs.iis.net/thomad/archive/2006/11/05/quo-vadis-accessflags.aspx)
 
 ####1.4.8 notListedIsapisAllowed Attribute'ünün "False" Olarak Ayarlandığından Emin Olun
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+notListedIsapisAllowed attributeu server seviyesinde ApplicationHost.config dosyasının içindedir. Bu da _<system.webServer> - <security> - <isapiCgiRestriction>_ ının içindedir. Bu özellik kapatılarak art niyetli kullanıcıların ISAPI binarylerini web serverlara kopyalayıp çalıştırmalarının önüne geçer._notListedIsapisAllowed_ un "false" olarak ayarlanaması tavsiye edilir.
