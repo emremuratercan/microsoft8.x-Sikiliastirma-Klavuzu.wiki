@@ -1733,4 +1733,4 @@ Eğer URLi içeren dosya adı "+" karakterini barındırıyor ise bu özellik tr
 
 ####1.4.6Listelenmemiş Dosya Uzantılarına İzin Verme
 
-_FileExtensions_ filtresi ile yöneticiler istedikleri ya da istemedikleri dosya uzantılarını seçebilirler
+_FileExtensions_ filtresi ile yöneticiler istedikleri ya da istemedikleri dosya uzantılarını seçebilirler. _allowUnlisted_ un altında tüm dosya uzantıları bulunur. Genellikle _.config, .bat, .exe_ gibi uzantılar izin verilmez. Mümkün olduğu kadar sadece işinizi yüretecek kadar dosya uzantısına izin vermeniz tavsiye edilir.
