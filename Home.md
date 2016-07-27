@@ -1893,3 +1893,13 @@ IIS Manager ile notListedIsapisAllowed attributeünü "false" olarak ayarlamak i
 #####Referanslar
 
 1. [http://technet.microsoft.com/en-us/library/dd378846%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/dd378846%28WS.10%29.aspx)
+
+2. [http://www.iis.net/ConfigReference/system.webServer/security/isapiCgiRestriction](http://www.iis.net/ConfigReference/system.webServer/security/isapiCgiRestriction)
+
+####1.4.9 notListedCgisAllowed Attributeunun "False" Olarak Ayarlandığından Emin Olun
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
