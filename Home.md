@@ -1688,4 +1688,22 @@ Bu filtre sayesinde saldırganlar tarafından iki kez encode edilmiş istekle yo
 
 Eğer çift encode edilmeden dolayı isetek düşürülürse 404.11 statüsü ile IIS kayıt defterinde loglanır.
 
-Web sitesi ya da uygulama için bu filtreyi uygulamak istiyorsak web.config dosyası ile _allowDoubleEscaping_ i _false _yaparak bunu uygulayabiliriz
+Web sitesi ya da uygulama için bu filtreyi uygulamak istiyorsak web.config dosyası ile _allowDoubleEscaping_ i _false_ yaparak bunu uygulayabiliriz.
+
+<configuration>
+
+` <system.webServer>`
+
+ `<security>`
+
+ `<requestFiltering`
+
+   `allowDoubleEscaping="false">`
+
+ `</requestFiltering>`
+
+ `</security>`
+
+ `</system.webServer>`
+
+ `</configuration>`
