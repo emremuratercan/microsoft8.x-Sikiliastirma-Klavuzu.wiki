@@ -1723,4 +1723,14 @@ _allowDoubleEscaping_ filtresi serverlarda, uygulamalarda ve web sitelerinde IIS
 
 5. Genel kısmında double escapinge izin verin tikini kaldırın.
 
+Eğer URLi içeren dosya adı "+" karakterini barındırıyor ise bu özellik true olarak kalmalıdır.
 
+#####Referanslar
+
+1. [http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/requestLimits](http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/requestLimits)
+
+2. [http://learn.iis.net/page.aspx/143/use-request-filtering/](http://learn.iis.net/page.aspx/143/use-request-filtering/)
+
+####1.4.6Listelenmemiş Dosya Uzantılarına İzin Verme
+
+_FileExtensions_ filtresi ile yöneticiler istedikleri ya da istemedikleri dosya uzantılarını seçebilirler
