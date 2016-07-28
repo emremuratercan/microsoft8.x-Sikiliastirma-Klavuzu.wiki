@@ -2593,3 +2593,17 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC2 56/
 3. [http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx](http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx)
 
 4. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
+
+####1.7.8 RC4 Mekanizmasını Devre Dışı Bırakın
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.0
+
+####Tanımı
+
+RC4 bazı ataklara karşı açıklığı bilinen bir stream cipherdır. Devre dışı bırakılması tavsiye edilir. RC4 128/1288 varsayılan olarak sadece Server 2012 ve 2012 R2 de aktif haldedir
+
+#####Nedeni
