@@ -2209,3 +2209,12 @@ Kullanılan FTP sitesini FTP-S haline getirmek için öncelikle sertifika sistem
 
 ####1.6.2 FTP oturum Açma Girişimi Kısıtlamalarını Etkinleştirin
 
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+IIS 8.0 ile FTP ye karşı olan kaba kuvvet saldırılarına karşı otomatik engel getirildi. Bunun sayesinde saldırgan saldırıya başladığında
