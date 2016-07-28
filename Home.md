@@ -2548,8 +2548,48 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\DES 56/
 
 4. [http://technet.microsoft.com/en-us/library/dn786419.aspx](http://technet.microsoft.com/en-us/library/dn786419.aspx)
 
-####1.7.7 RC2 Cipher Suitesi Pasif Hale Getirin
+####1.7.7 RC2 Cipher Mekanizmasını Devre Dışı Bırakın
 
+####Etkileri
 
+* Level 1 - IIS 8.0
 
+* Level 1 - IIS 8.0
 
+#####Nedeni
+
+RC2 zayıf bir blok şifreleme mekanizmasıdır. Pasif hale getirilmesi tavsiye edilir
+
+#####Nedeni
+
+RC2 nin pasif duruma getirilmesi ile veri gizliliği ve bütünlüğü korunması konusunda adım atılır
+
+####Denetim 
+
+RC2 40/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC2 40/128\Enabled
+
+RC2 56/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC2 56/128\Enabled
+
+#####Geliştirme
+
+RC2 40/128 in pasifliği için aşağıdaki anahtarın olmadığından emin olun. Var ise değerini 0 olarak atayın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC2 40/128\Enabled
+
+RC2 56/128 in için aşağıdaki anahtarın olmadığından emin olun. Var ise değerini 0 olarak atayın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC2 56/128\Enabled
+
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/dn786419.aspx](http://technet.microsoft.com/en-us/library/dn786419.aspx)
+
+2. [http://technet.microsoft.com/en-us/library/dn786433.aspx](http://technet.microsoft.com/en-us/library/dn786433.aspx)
+
+3. [http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx](http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx)
+
+4. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
