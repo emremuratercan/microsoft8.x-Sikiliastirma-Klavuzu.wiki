@@ -2522,3 +2522,30 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\NULL\En
 
 DES zayıf bir simetrik anahtar şifreleme yöntemidir. Pasif hale getirilmesi tavsiye edilir.
 
+#####Nedeni
+
+DESin pasif duruma getirilmesi ile veri gizliliği ve bütünlüğü korunması konusunda adım atılır.
+
+####Denetim 
+
+DES 56/56 nın pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz.
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\DES 56/56
+
+#####Geliştirme
+
+Aşağıdaki anahtarın olmadığından emin olun ya da varsa dahi değerini 0 yapın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\DES 56/56\Enabled
+
+#####Referanslar
+
+1. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
+
+2. [http://technet.microsoft.com/en-us/library/dn786433.aspx](http://technet.microsoft.com/en-us/library/dn786433.aspx)
+
+3. [http://technet.microsoft.com/en-us/library/dn786419.aspx](http://technet.microsoft.com/en-us/library/dn786419.aspx)
+
+
+
+
