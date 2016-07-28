@@ -2247,3 +2247,32 @@ Default olarak FTP yüklendiğinde aktif değildir!
 ###1.7 Transport Encryption
 
 Bu alanda IIS protokollerinin ve şifreleme protokolleri ile ilgili tavsiyeler vardır.
+
+###1.7.1 PCT 1.0 ı Pasif Hale Getirin
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+Bu protokol kriptografik olarak güvenli kabul edilmemektedir. Pasif hale getirmeniz tavsiye edilir.
+
+#####Nedeni
+
+Zayıf protokolleri kullanım dışı bırakmak transit verilerin gizliliğini ve bütünlüğünü korumak için önemlidir.
+
+####Denetim 
+
+PCT 1.0 ı etkisiz kılmak için aşağıdakileri yapın.
+
+1. Aşağıdaki keyin olmadığından emin olun, eğer varsa 0 olarak ayarlayın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\PCT 1.0\Server\Enabled
+
+2. Aşağıdaki keyin olmadığından emin olun, eğer varsa 1 olarak ayarlayın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\PCT 1.0\Server\DisabledByDefault
+
