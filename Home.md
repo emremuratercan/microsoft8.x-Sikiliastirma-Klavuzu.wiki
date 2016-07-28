@@ -2472,3 +2472,38 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1
 
 4. [http://technet.microsoft.com/en-us/library/dn786433.aspx](http://technet.microsoft.com/en-us/library/dn786433.aspx)
 
+####1.7.5 NULL Cipher Suiteleri Pasif Hale Getirin
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.0
+
+####Tanımı
+
+NULL şifreleme metodu veri gizliliğini ve bütünlüğünü sağlamamaktadır. Bu nedenden ötürü pasif hale getirilmesi tavsiye edilir.
+
+#####Nedeni
+
+NULL şifreleme metodunu pasif hale getirerek gizlilik ve bütünlüğü sağlama konusunda bir adım atılmış olur.
+
+####Denetim 
+
+NULL cipherın pasif olduğundan emin olmak için aşağıdaki anahtarın olmadığından ya da varsa bile 0 olarak set edildiğinden emin olun
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\NULL\Enabled
+
+#####Geliştirme
+
+NULL cipherın pasif olduğundan emin olmak için aşağıdaki anahtarın olmadığından ya da varsa bile 0 olarak ayarlayın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\NULL\Enabled
+
+#####Referanslar
+
+1. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
+
+2. [http://technet.microsoft.com/en-us/library/dn786419.aspx](http://technet.microsoft.com/en-us/library/dn786419.aspx)
+
+3. [http://technet.microsoft.com/en-us/library/dn786433.aspx](http://technet.microsoft.com/en-us/library/dn786433.aspx)
