@@ -2414,4 +2414,18 @@ Varsayılan olarak Aktiftir!
 
 5. [http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx](http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx)
 
-####1.7.4 TLS1.0 ı Ayarlayın
+####1.7.4 TLS1.2 yi Aktif Hale Getirin
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+TLS 1.2 HTTP trafiğinde gizlilik ve bütünlüğü sağlayan en güncel ve olgun protokoldür. TLS 1.2 yi aktif hale getirmek tavsiye edilir. Kayıt defteri anahtarı görünmüyorsa varsayılan olarak aktiftir. Bu anahtarda herhangi bir değişiklik yapıldığında işleme geçmesi için reboot edilmesi gerekmektedir.
+
+#####Nedeni
+
+Bu protokolü aktif hale getirerek transit verilerin gizliliğini ve bütünlüğünü korumak için önemli bir adım atılmış olur.
