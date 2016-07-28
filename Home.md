@@ -2429,3 +2429,22 @@ TLS 1.2 HTTP trafiğinde gizlilik ve bütünlüğü sağlayan en güncel ve olgu
 #####Nedeni
 
 Bu protokolü aktif hale getirerek transit verilerin gizliliğini ve bütünlüğünü korumak için önemli bir adım atılmış olur.
+
+####Denetim 
+
+TLS 1.2 nin aktifliğini denetlemek için aşağıdaki adımları izleyin
+
+1. Aşağıdaki anahtarın görünmediğinden emin olun eğer görünüyorsa 2. ve 3. adıma bakın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.2\
+
+2. Aşağıdaki anahtarın _0xFFFFFFFF_ olarak ayarlandığından emin olun
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.2\Server\Enabled
+
+3. Aşağıdaki anahtarın _0_ olarak ayarlandığından emin olun
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.2\Server\DisabledByDefault
+
+#####Geliştirme
+
