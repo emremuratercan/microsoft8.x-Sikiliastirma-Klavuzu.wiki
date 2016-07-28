@@ -2340,11 +2340,11 @@ SSL 2.0 ı pasif hale getirmek için aşağıdaki işlemleri yapın
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0
 
-2. Aşağıdaki anahtarın 1 olması gerekmektedir.
+2. Aşağıdaki anahtarı 1 yapın
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0\Server\DisabledByDefault
 
-3. Aşağıdaki anahtarın 0 olması gerekmektedir.
+3. Aşağıdaki anahtarı 0 yapın.
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0\Server\Enabled
 
@@ -2360,5 +2360,55 @@ Varsayılan olarak Aktiftir!
 
 4. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
 
+####1.7.3 SSLv3 ü Pasif Hale Getirin
 
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+Bu protokol kriptografik olarak güvenli kabul edilmemektedir. Pasif hale getirmeniz tavsiye edilir.
+
+#####Nedeni
+
+Zayıf protokolleri kullanım dışı bırakmak transit verilerin gizliliğini ve bütünlüğünü korumak için önemlidir.
+
+####Denetim 
+
+SSL 3.0 ı pasif hale getirmek için aşağıdaki işlemleri yapın
+
+1. Aşağıdaki anahtarın 1 olduğundan emin olun
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 3.0\Server\DisabledByDefault
+
+2. Aşağıdaki anahtarın 0 olduğundan emin olun
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 3.0\Server\Enabled
+
+#####Geliştirme
+
+SSL 3.0 ı pasif hale getirmek için aşağıdaki işlemleri yapın
+
+1. Aşağıdaki anahtarı 1 yapın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 3.0\Server\DisabledByDefault
+
+2. Aşağıdaki anahtarı 0 yapın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 3.0\Server\Enabled
+
+Varsayılan olarak Aktiftir!
+
+#####Referanslar
+
+1. [https://www.openssl.org/~bodo/ssl-poodle.pdf](https://www.openssl.org/~bodo/ssl-poodle.pdf)
+
+2. [http://technet.microsoft.com/en-us/library/dn786419.aspx](http://technet.microsoft.com/en-us/library/dn786419.aspx)
+
+3. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
+
+4. http://technet.microsoft.com/en-us/library/dn786433.aspx
 
