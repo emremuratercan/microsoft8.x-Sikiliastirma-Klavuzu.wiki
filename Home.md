@@ -2304,3 +2304,61 @@ Varsayılan olarak pasif haldedir!
 
 ####Etkileri
 
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+Bu protokol kriptografik olarak güvenli kabul edilmemektedir. Pasif hale getirmeniz tavsiye edilir.Eğer kayıt defteri anahtarı görünmüyorsa pasif haldedir. Yapılan işlemlerin aktifleşmesi için reboot gereklidir.
+
+#####Nedeni
+
+Zayıf protokolleri kullanım dışı bırakmak transit verilerin gizliliğini ve bütünlüğünü korumak için önemlidir.
+
+####Denetim 
+
+SSL 2.0 ı pasif hale getirmek için aşağıdaki işlemleri yapın
+
+1. Eğer kayıt defteri anahtarı görünmüyorsa pasif haldedir
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0
+
+2. Aşağıdaki anahtarın 1 olması gerekmektedir.
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0\Server\DisabledByDefault
+
+3. Aşağıdaki anahtarın 0 olması gerekmektedir.
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0\Server\Enabled
+
+#####Geliştirme
+
+SSL 2.0 ı pasif hale getirmek için aşağıdaki işlemleri yapın
+
+1. Eğer kayıt defteri anahtarı görünmüyorsa pasif haldedir
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0
+
+2. Aşağıdaki anahtarın 1 olması gerekmektedir.
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0\Server\DisabledByDefault
+
+3. Aşağıdaki anahtarın 0 olması gerekmektedir.
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0\Server\Enabled
+
+Varsayılan olarak Aktiftir!
+
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/dn786419.aspx](http://technet.microsoft.com/en-us/library/dn786419.aspx)
+
+2. [http://technet.microsoft.com/en-us/library/dn786433.aspx](http://technet.microsoft.com/en-us/library/dn786433.aspx)
+
+3. [http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx](http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx)
+
+4. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
+
+
+
