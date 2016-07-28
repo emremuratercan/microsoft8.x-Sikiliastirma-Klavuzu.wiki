@@ -2120,3 +2120,9 @@ Kayıt alanları Kayıt Alanlarını Düzenle (Edit Logging Fields) alanından i
 
 NOT: Yapılan ayarların içeriğine göre performans zayıflıkları oluşabilir.
 
+#####Referanslar
+
+1. [http://learn.iis.net/page.aspx/579/advanced-logging-for-iis-70---custom-logging#open](http://learn.iis.net/page.aspx/579/advanced-logging-for-iis-70---custom-logging#open)
+
+2. [http://technet.microsoft.com/en-us/library/cc732826%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc732826%28WS.10%29.aspx)
+
