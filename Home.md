@@ -2084,5 +2084,39 @@ NOT: IIS loğları standart olarak IIS Manager ile taşınabilir ya da düzenlen
 
 2. [http://support.microsoft.com/kb/820729#1](http://support.microsoft.com/kb/820729#1)
 
+####1.5.2 İleri IIS Loggingi Aktifleştirin
 
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+IIS Gelişmiş loglama logging requestte ve kullanıcı verisinde esneklik sağlar. Hangi alanların önemli olduğunu belirtebilir, yeni alanlar ekleyebilir, log dosyalarına ilişkin politikalar belirleyebilirsiniz. IIS yönetim konsalında yapacağınız küçük ayarlamalar ile HTTP istek/cevap başlıkları, server değişkenleri ve kullanıcı tarafındaki alanları kayıt altına alabilirsiniz. Advence Loggingin açılması ve iş gerekliliklerine göre loğların tanımlanması tavsiye edilmektedir.
+
+#####Nedeni
+
+İleri loglama uzantısı ile bir çok kayıt alanı gelir (boyuttan değil özellikten bahsedilmektedir) ancak gerçek zamanlı veriler elde edilemez. Geliştiriciler ve Güvenlik uzmanları bu ekstra sağlanan bilgileri kullanarak uygulama açıklıklarını/ saldırı modellerini tespit edebilir ve/veya düzeltebilirler.
+
+####Denetim 
+
+Yazılacağı yeri tanımlayın ve onaylayın. .log dosyaları oluşmaya başlayacaktır.Bu loğlar belirli zaman aralıklarında değil derhal yazılır.
+
+#####Geliştirme
+
+IIS Advanced Logging  serverlar, Web siteleri, and dizinler için kullanılabilirin IIS Manager.Advanced Loggingi kullanıcı arayüzü ile aktif hale getirmek için:
+
+1. IIS(Internet Information Services) Managerı açın
+
+2. Bağlantılar panelinden severa tıklayın
+
+3. Ana sayfadan Advanced Logging ikonuna çift tıklayın
+
+4. Actions panelinde Advanced Logging i aktifleştiri tıklayın
+
+Kayıt alanları Kayıt Alanlarını Düzenle (Edit Logging Fields) alanından isteğe göre değiştirilmelidir. Ayrıca standart kayıt dosyalarında yaptığımız gibi bu dosyalarında yeri değiştirilmelidir.
+
+NOT: Yapılan ayarların içeriğine göre performans zayıflıkları oluşabilir.
 
