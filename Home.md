@@ -2217,4 +2217,33 @@ Kullanılan FTP sitesini FTP-S haline getirmek için öncelikle sertifika sistem
 
 ####Tanımı
 
-IIS 8.0 ile FTP ye karşı olan kaba kuvvet saldırılarına karşı otomatik engel getirildi. Bunun sayesinde saldırgan saldırıya başladığında
+IIS 8.0 ile FTP ye karşı olan kaba kuvvet saldırılarına karşı otomatik engel getirildi. Bu özellik örnek olarak kullanıcı tarafından yerel yönetici hesabına yapılan bir kaba kuvvet saldırısının başarılı olma riskini azaltıyor
+
+#####Nedeni
+
+FTP ye yapılan kaba kuvvet saldırısı başarılı olursa yetkisiz kişiler verilerde olmaması gereken değişiklikleri yapabilirler. Yapabileceklerini düşünecek olursak web sitesine zararlı bir yazılım ekleme, hatta sitenin fonksiyonunu değiştirip bir online ödeme sitesine dahi çevirebilir.
+
+####Denetim
+
+FTP serverınıza yönetici hesabınızla ulaşmaya çalışın ancak bunu yanlış parola ile yapın. Maximum giriş denemesi sayısına ulaştığınızada 'Connection closed by remote host' mesajı ile karşılaşacaksınız.
+
+#####Geliştirme
+
+1. IIS Managerı açın
+
+2. Server seviyesinde FTP Giriş Denemesi Kısıtını açın
+
+3. Hangi sürede ne kadar başarısız girme denemesi yapabilir bunu belirleyin ve IP adres tabanlı reddetmeyi aktif hala getirin
+
+4. Onaylayı tıklayn
+
+Default olarak FTP yüklendiğinde aktif değildir!
+
+#####Referanslar
+
+1. [http://www.iis.net/learn/get-started/whats-new-in-iis-8/iis-80-ftp-logon-attempt-restrictions](http://www.iis.net/learn/get-started/whats-new-in-iis-8/iis-80-ftp-logon-attempt-restrictions)
+
+
+###1.7 Transport Encryption
+
+Bu alanda IIS protokollerinin ve şifreleme protokolleri ile ilgili tavsiyeler vardır.
