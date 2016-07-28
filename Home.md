@@ -2194,3 +2194,18 @@ FTP-S i desteklemeyen ya da kullanmayan bir kullanıcıya dosya alışverişi de
 Kullanılan FTP sitesini FTP-S haline getirmek için öncelikle sertifika sisteme yüklenmelidir. Ürün sistemleri herzaman VeriSign gibi third party güvenilir bir root sertifikası kullanırlar. Sertifika 1 kereye mahsus yüklendikten sonra aşağıdaki işlemler yapılmalıdır.
 
 1. IIS Managerı açın,FTP serverı seçin ve özellikler görünümünden FTP SSL ayarlarını seçin
+
+2. SSL sertifikası dropdownunda kullanmak istediğiniz ssl sertifikasını seçin
+
+3. SSL policy sectionında radio buttonu "Require SSL connections" a doğru getirin
+
+4. Actions panelinden onaylayı tıklayın
+
+#####Referanslar
+
+1. [http://www.windowsnetworking.com/articles_tutorials/IIS-FTP-Publishing-Service-Part3.html](http://www.windowsnetworking.com/articles_tutorials/IIS-FTP-Publishing-Service-Part3.html)
+
+2. [http://learn.iis.net/page.aspx/304/using-ftp-over-ssl/#03](http://learn.iis.net/page.aspx/304/using-ftp-over-ssl/#03)
+
+####1.6.2 FTP oturum Açma Girişimi Kısıtlamalarını Etkinleştirin
+
