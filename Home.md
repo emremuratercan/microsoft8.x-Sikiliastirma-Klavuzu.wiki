@@ -8,7 +8,7 @@
 
 * Güvenlik konusunda net bir fayda sağlayacaktır
 
-* Uygulamaya geçirilmesi zor mevcut teknolojiler dahilinde zor değil
+* Uygulamaya geçirilmesi mevcut teknolojiler dahilinde zor değil
 
 ####Seviye2
 
@@ -2299,3 +2299,8 @@ Varsayılan olarak pasif haldedir!
 3. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
 
 4. [http://technet.microsoft.com/en-us/library/dn786419.aspx](http://technet.microsoft.com/en-us/library/dn786419.aspx)
+
+####1.7.2 SSLv2 yi Pasif Hale Getirin
+
+####Etkileri
+
