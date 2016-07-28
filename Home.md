@@ -2448,3 +2448,27 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1
 
 #####Geliştirme
 
+TLS 1.2 nin aktifleştirmek için aşağıdaki adımları izleyin
+
+1. Aşağıdaki anahtarın görünmediğinden emin olun eğer görünüyorsa 2. ve 3. adıma bakın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.2\
+
+2. Aşağıdaki anahtarın _0xFFFFFFFF_ olarak ayarlayın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.2\Server\Enabled
+
+3. Aşağıdaki anahtarın _0_ olarak ayarlayın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.2\Server\DisabledByDefault
+
+#####Referanslar
+
+1. http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx[http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx](http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx)
+
+2. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
+
+3. [http://technet.microsoft.com/en-us/library/dn786419.aspx](http://technet.microsoft.com/en-us/library/dn786419.aspx)
+
+4. [http://technet.microsoft.com/en-us/library/dn786433.aspx](http://technet.microsoft.com/en-us/library/dn786433.aspx)
+
