@@ -2512,3 +2512,12 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\NULL\En
 
 ####1.7.6 DES i Pasif Hale Getirin
 
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.0
+
+####Tanımı
+
+DES zayıf bir simetrik anahtar şifreleme yöntemidir. Pasif hale getirilmesi tavsiye edilir
