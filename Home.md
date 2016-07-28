@@ -2189,4 +2189,8 @@ FTP-S kullanarak bir dosyanın diğer uca geçerken güvenli bir şekilde iletil
 
 FTP-S i desteklemeyen ya da kullanmayan bir kullanıcıya dosya alışverişi deneyin. Eğer setup başarılı olursa istek başarısız olacaktır. Serverdan komut istemini açın ve _ftp localhost_ yazın kimlik bilgilerini girdikten sonra serverdan "Access is Denied" mesajını görmeniz beklenmektedir.
 
+#####Geliştirme
 
+Kullanılan FTP sitesini FTP-S haline getirmek için öncelikle sertifika sisteme yüklenmelidir. Ürün sistemleri herzaman VeriSign gibi third party güvenilir bir root sertifikası kullanırlar. Sertifika 1 kereye mahsus yüklendikten sonra aşağıdaki işlemler yapılmalıdır.
+
+1. IIS Managerı açın,FTP serverı seçin ve özellikler görünümünden FTP SSL ayarlarını seçin
