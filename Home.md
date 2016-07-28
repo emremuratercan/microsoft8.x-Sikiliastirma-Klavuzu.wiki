@@ -2163,3 +2163,30 @@ Message Analyzer kullanarak query i Microsoft-Windows-IIS-Logging için ayarlay�
 1. [http://www.iis.net/learn/get-started/whats-new-in-iis-85/logging-to-etw-in-iis-85](http://www.iis.net/learn/get-started/whats-new-in-iis-85/logging-to-etw-in-iis-85)
 
 2. [http://blogs.technet.com/b/erezs_iis_blog/archive/2013/07/15/hook-me-up.aspx](http://blogs.technet.com/b/erezs_iis_blog/archive/2013/07/15/hook-me-up.aspx)
+
+###1.6 FTP İstekleri
+
+Bu bölümde kritik File Transfer Protocol (FTP) ayarları vardır.
+
+
+####1.6.1 FTP İsteklerinin Şifrelenmesi
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+FTP siteleri için SSL sertifikası ekleme geldi. FTPlerde SSL sertifikası kullanarak bilinen adı ile FTP-S ya da diğer bir deyişle SSL üzerinde çalışan FTP oldu. FTP-S RFC 4217 standartına göre dosya transferlerini güvenli (secure) şekilde yapmayı sağlar.
+
+#####Nedeni
+
+FTP-S kullanarak bir dosyanın diğer uca geçerken güvenli bir şekilde iletilmesini sağlar ve karşıya geçişine engel olunmasına karşı bir koruma sağlar.
+
+####Denetim 
+
+FTP-S i desteklemeyen ya da kullanmayan bir kullanıcıya dosya alışverişi deneyin. Eğer setup başarılı olursa istek başarısız olacaktır. Serverdan komut istemini açın ve _ftp localhost_ yazın kimlik bilgilerini girdikten sonra serverdan "Access is Denied" mesajını görmeniz beklenmektedir.
+
+
