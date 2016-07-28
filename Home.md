@@ -2149,3 +2149,17 @@ Message Analyzer kullanarak query i Microsoft-Windows-IIS-Logging için ayarlay�
 1. IIS Managerı açın
 
 2. Uygulamak istediğiniz site ya da serverı seçin
+
+3. Loggingi seçin
+
+4. Kayıt formatının W3C olduğundan emin olun
+
+5. Hem log dosyasını hem de ETW eventi seçin
+
+6. Ayarları kaydedin
+
+#####Referanslar
+
+1. [http://www.iis.net/learn/get-started/whats-new-in-iis-85/logging-to-etw-in-iis-85](http://www.iis.net/learn/get-started/whats-new-in-iis-85/logging-to-etw-in-iis-85)
+
+2. [http://blogs.technet.com/b/erezs_iis_blog/archive/2013/07/15/hook-me-up.aspx](http://blogs.technet.com/b/erezs_iis_blog/archive/2013/07/15/hook-me-up.aspx)
