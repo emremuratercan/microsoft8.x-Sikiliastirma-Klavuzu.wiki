@@ -2410,5 +2410,8 @@ Varsayılan olarak Aktiftir!
 
 3. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
 
-4. http://technet.microsoft.com/en-us/library/dn786433.aspx
+4. [http://technet.microsoft.com/en-us/library/dn786433.aspx](http://technet.microsoft.com/en-us/library/dn786433.aspx)
 
+5. [http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx](http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx)
+
+####1.7.4 TLS1.0 ı Ayarlayın
