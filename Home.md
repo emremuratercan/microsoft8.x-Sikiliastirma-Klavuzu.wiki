@@ -2520,4 +2520,5 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\NULL\En
 
 ####Tanımı
 
-DES zayıf bir simetrik anahtar şifreleme yöntemidir. Pasif hale getirilmesi tavsiye edilir
+DES zayıf bir simetrik anahtar şifreleme yöntemidir. Pasif hale getirilmesi tavsiye edilir.
+
