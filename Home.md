@@ -2126,3 +2126,26 @@ NOT: Yapılan ayarların içeriğine göre performans zayıflıkları oluşabili
 
 2. [http://technet.microsoft.com/en-us/library/cc732826%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc732826%28WS.10%29.aspx)
 
+####1.5.3 ETW Logging
+
+####Etkileri
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+IIS 8.5 in yeni olarak getirdiği bu kayıt metodu ile yöneticiler loglama bilgilerini Event Tracing for Windowsa (ETW : Windows için Olay İzleme) gönderebilirler.
+
+#####Nedeni
+
+IIS kayıt bilgileri ile diski çok hızlı bir şekilde doldurur. Bundan ötürü yöneticilerin IIS 8.5 öncesinde gerçek zamanlı kayıt erişimi yoktu. Text-based log dosyaları bazen çok karışık olabiliyor ve ayrıca çok zaman harcayıcı. ETW yi etkinleştirerek yöneticiler standart query araçları ile kayıt bilgilerine gerçek zamanlı olarak erişebiliyorlar.
+
+####Denetim 
+
+Message Analyzer kullanarak query i Microsoft-Windows-IIS-Logging için ayarlayın. Gerçek zamanlı olarak erişdiğinizi göreceksiniz.
+
+#####Geliştirme
+
+1. IIS Managerı açın
+
+2. Uygulamak istediğiniz site ya da serverı seçin
