@@ -85,9 +85,9 @@ Sunucu başlıkları aynı IP adresi ve port üzerinde birden fazla web siteleri
 
 Tüm siteler için bir sunucu başlığını zorunlu kılmak aşağıdaki durumların oluşabilme olasılığını azaltabilir
 
-*DNS rebinding saldırılarının başarıyla site verilerini yada işlevlerini tehlikeye atması
+* DNS rebinding saldırılarının başarıyla site verilerini yada işlevlerini tehlikeye atması
 
-*IP tabanlı taramaların başarılı bir şekilde IIS in üstündeki hedef uygulamanın bulunması ya da etkileşime geçilmesi
+* IP tabanlı taramaların başarılı bir şekilde IIS in üstündeki hedef uygulamanın bulunması ya da etkileşime geçilmesi
 
 ####Denetim
 
