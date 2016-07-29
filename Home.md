@@ -2720,6 +2720,64 @@ Cipher Suiteler isimlerini ağ bağlantılarındaki TLS protokolünde şifreleme
 
 #####Nedeni
 
-Serverla client arasındaki iletişimin en güvenli şekilde olması için 
+Serverla client arasındaki iletişimin en güvenli şekilde olması için en güçlüden güçsüze doğru sıralanarak seçilmesi gerekmektedir.
 
+####Denetim 
 
+En güçlüden güçsüze doğru sıralandığını denetlemek için aşağıdaki anahtarın şu şekilde olduğundan emin olun.
+
+TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384_P384
+
+TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256_P256
+
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384_P256
+
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256_P256
+
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA_P256
+
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA_P256
+
+TLS_RSA_WITH_AES_256_GCM_SHA384
+
+TLS_RSA_WITH_AES_128_GCM_SHA256
+
+TLS_RSA_WITH_AES_256_CBC_SHA256
+
+TLS_RSA_WITH_AES_128_CBC_SHA256
+
+TLS_RSA_WITH_AES_256_CBC_SHA
+
+TLS_RSA_WITH_AES_128_CBC_SHA
+
+TLS_RSA_WITH_3DES_EDE_CBC_SHA
+
+#####Geliştirme
+
+En güçlüden güçsüze doğru sıralandığından emin olmak için aşağıdaki anahtarın şu şekilde olmalıdır.
+
+TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384_P384
+
+TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256_P256
+
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384_P256
+
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256_P256
+
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA_P256
+
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA_P256
+
+TLS_RSA_WITH_AES_256_GCM_SHA384
+
+TLS_RSA_WITH_AES_128_GCM_SHA256
+
+TLS_RSA_WITH_AES_256_CBC_SHA256
+
+TLS_RSA_WITH_AES_128_CBC_SHA256
+
+TLS_RSA_WITH_AES_256_CBC_SHA
+
+TLS_RSA_WITH_AES_128_CBC_SHA
+
+TLS_RSA_WITH_3DES_EDE_CBC_SHA
