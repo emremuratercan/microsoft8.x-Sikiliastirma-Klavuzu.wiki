@@ -2704,7 +2704,7 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\AES 256
 
 3. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
 
-4. http://technet.microsoft.com/en-us/library/dn786433.aspx
+4. [http://technet.microsoft.com/en-us/library/dn786433.aspx](http://technet.microsoft.com/en-us/library/dn786433.aspx)
 
 
 
