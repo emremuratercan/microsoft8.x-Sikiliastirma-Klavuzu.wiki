@@ -298,7 +298,7 @@ Yukarıdaki komutun çalıştırılıp tüm siteler için özel application pool
 
 3. [http://learn.iis.net/page.aspx/624/application-pool-identities/](http://learn.iis.net/page.aspx/624/application-pool-identities/)
 
-####1.1.6Anonim Kullanıcı Tanımları İçin Uygulama Havuzu Tanımlarını Kullanın
+####1.1.6 Anonim Kullanıcı Tanımları İçin Uygulama Havuzu Tanımlarını Kullanın
 
 ####Etkileri
 
@@ -316,7 +316,7 @@ Bu tanımlamayı yapmak sitenin izolasyonun yapılmasına yardımcı olur. Minim
 
 ####Denetim 
 
-_applicationHost.config_ dosyasını açın _userName_ attributeunda boş stringde _anonymousAuthentication _olduğundan emin olun. Uygulama/ web siteleri/ sanal dizinleri için yine aynı konfigürasyon dosyasının alt kısmında etrafında _<location path="path/to/resource">_ tagleri ile çevrilenmiş 
+_applicationHost.config_ dosyasını açın _userName_ attributeunda boş stringde _anonymousAuthentication_ olduğundan emin olun. Uygulama/ web siteleri/ sanal dizinleri için yine aynı konfigürasyon dosyasının alt kısmında etrafında _<location path="path/to/resource">_ tagleri ile çevrilenmiş 
 
 <system.webServer> 
 
