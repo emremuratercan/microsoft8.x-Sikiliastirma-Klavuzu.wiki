@@ -2656,4 +2656,30 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 128
 
 4. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
 
+####1.7.9 AES 256/256 yı Aktif Hale Getirin
 
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+AES 256/256 HTTP trafiğinde gizlilik ve bütünlüğü sağlayan en güncel ve olgun protokoldür. AES 256/256 yı aktif hale getirmek tavsiye edilir. Kayıt defteri anahtarı görünmüyorsa varsayılan olarak aktiftir. Server 2012 ve 2012 R2 de varsayılan olarak aktiftir.
+
+#####Nedeni
+
+AES 256/256 yı aktif hale getirmek akış halindeki verinin gizliliğini ve bütünlüğünü korumak adına önemli bir adımdır.
+
+####Denetim 
+
+AES 256/256 yı aktif hale getirmek için
+
+1. Aşağıdaki anahtarın olmadığından emin olun. Eğer varsa silin ya da ikinci adıma geçin
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\AES 256/256\
+
+2. Eğer aşağıdaki anahtar var ise _0xFFFFFFFF_ olarak ayarlandığından emin olun
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\AES 256/256\Enabled
