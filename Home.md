@@ -2706,5 +2706,20 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\AES 256
 
 4. [http://technet.microsoft.com/en-us/library/dn786433.aspx](http://technet.microsoft.com/en-us/library/dn786433.aspx)
 
+####1.7.10 TLS Cipher Suite Sıralanması
+
+####Etkileri
+
+* Level 1 - IIS 8.0
+
+* Level 1 - IIS 8.5
+
+####Tanımı
+
+Cipher Suiteler isimlerini ağ bağlantılarındaki TLS protokolünde şifreleme, message authentication kodu ve anahtar değişim algoritmalarının kombinasyonundan alırlar. Kullanıcılar kendi cipher listesini ve bunun haricinde desteklediği şifreleri de serverın seçebilmesi için gönderir ve server bu listeden seçimi yapar.
+
+#####Nedeni
+
+Serverla client arasındaki iletişimin en güvenli şekilde olması için 
 
 
