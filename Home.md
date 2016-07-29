@@ -52,7 +52,7 @@ Sistem bölümüne herhangi bir sanal dizinin map etmediğinden emin olmak için
 
 #####Geliştirme
 * _C:\inetpub\wwwroot\_ ın içine göz atın
-* Web içeriğini `D:\webroot`\ gibi kısıtlanmış ve sistem sürücüsü içermeyen bir alana kesin ya da kopyalayın.
+* Web içeriğini D:\webroot\ gibi kısıtlanmış ve sistem sürücüsü içermeyen bir alana kesin ya da kopyalayın.
 * Tüm uygulamalar ve sanal dizinlerin yeni alana map etmesini sağlayaın.
 
 Varsayılan web sitesinin içinde bulunan app1 isimli uygulamanın "mapping" ayarlarını yapmak için aşağıdaki işlemler yapılmalıdır, IIS meneger ı açın
@@ -2781,3 +2781,4 @@ TLS_RSA_WITH_AES_256_CBC_SHA
 TLS_RSA_WITH_AES_128_CBC_SHA
 
 TLS_RSA_WITH_3DES_EDE_CBC_SHA
+
