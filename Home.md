@@ -298,7 +298,7 @@ Yukarıdaki komutun çalıştırılıp tüm siteler için özel application pool
 
 3. [http://learn.iis.net/page.aspx/624/application-pool-identities/](http://learn.iis.net/page.aspx/624/application-pool-identities/)
 
-####Anonim Kullanıcı Tanımları İçin Uygulama Havuzu Tanımlarını Kullanın
+####1.1.6Anonim Kullanıcı Tanımları İçin Uygulama Havuzu Tanımlarını Kullanın
 
 ####Etkileri
 
