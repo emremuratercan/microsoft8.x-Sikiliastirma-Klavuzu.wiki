@@ -2562,25 +2562,25 @@ RC2 zayıf bir blok şifreleme mekanizmasıdır. Pasif hale getirilmesi tavsiye 
 
 #####Nedeni
 
-RC2 nin pasif duruma getirilmesi ile veri gizliliği ve bütünlüğü korunması konusunda adım atılır
+* RC2 nin pasif duruma getirilmesi ile veri gizliliği ve bütünlüğü korunması konusunda adım atılır
 
 ####Denetim 
 
-RC2 40/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
+* RC2 40/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC2 40/128\Enabled
 
-RC2 56/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
+* RC2 56/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC2 56/128\Enabled
 
 #####Geliştirme
 
-RC2 40/128 in pasifliği için aşağıdaki anahtarın olmadığından emin olun. Var ise değerini 0 olarak atayın
+* RC2 40/128 in pasifliği için aşağıdaki anahtarın olmadığından emin olun. Var ise değerini 0 olarak atayın
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC2 40/128\Enabled
 
-RC2 56/128 in için aşağıdaki anahtarın olmadığından emin olun. Var ise değerini 0 olarak atayın
+* RC2 56/128 in için aşağıdaki anahtarın olmadığından emin olun. Var ise değerini 0 olarak atayın
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC2 56/128\Enabled
 
@@ -2612,36 +2612,48 @@ RC4 kullanımı art niyetli kişilerin SSL/TLS ile gmnderilen hassas verileri ok
 
 ####Denetim 
 
-RC4 40/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
+* RC4 40/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 40/128\Enabled
 
-RC2 56/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
+* RC4 56/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 56/128\Enabled
 
-RC2 64/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
+* RC4 64/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 64/128\Enabled
 
-RC2 128/128 in pasifliğini aşağıdaki anahtarın değerinin 0 olmasından anlayabiliriz
+* RC4 128/128 in pasifliğini aşağıdaki anahtarın değerinin 0 olmasından anlayabiliriz
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 128/128\Enabled
 
 #####Geliştirme
 
-RC4 40/128 in pasifliği için aşağıdaki anahtarın olmadığından emin olun. Var ise değerini 0 olarak atayın
+* RC4 40/128 in pasifliği için aşağıdaki anahtarın olmadığından emin olun. Var ise değerini 0 olarak atayın
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 40/128\Enabled
 
-RC4 56/128 in için aşağıdaki anahtarın  boş olduğundan emin olun. Var ise değerini 0 olarak atayın
+* RC4 56/128 in için aşağıdaki anahtarın  boş olduğundan emin olun. Var ise değerini 0 olarak atayın
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 56/128\Enabled
 
-RC4 64/128 in için aşağıdaki anahtarın  boş olduğundan emin olun. Var ise değerini 0 olarak atayın
+* RC4 64/128 in için aşağıdaki anahtarın  boş olduğundan emin olun. Var ise değerini 0 olarak atayın
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 64/128\Enabled
 
-RC4 128/128 için aşağıdaki anahtarın değerini 0 olarak atayın
+* RC4 128/128 için aşağıdaki anahtarın değerini 0 olarak atayın
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 128/128\Enabled
+
+#####Referanslar
+
+1. [http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx](http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx)
+
+2. [http://technet.microsoft.com/en-us/library/dn786433.aspx](http://technet.microsoft.com/en-us/library/dn786433.aspx)
+
+3. [http://technet.microsoft.com/en-us/library/dn786419.aspx](http://technet.microsoft.com/en-us/library/dn786419.aspx)
+
+4. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
+
+
