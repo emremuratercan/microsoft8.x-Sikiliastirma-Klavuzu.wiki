@@ -2676,10 +2676,35 @@ AES 256/256 yı aktif hale getirmek akış halindeki verinin gizliliğini ve bü
 
 AES 256/256 yı aktif hale getirmek için
 
-1. Aşağıdaki anahtarın olmadığından emin olun. Eğer varsa silin ya da ikinci adıma geçin
+1. Aşağıdaki anahtarın olmadığından emin olun. Eğer varsa silebilirsiniz ya da ikinci adımı uygulayabilirsiniz
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\AES 256/256\
 
 2. Eğer aşağıdaki anahtar var ise _0xFFFFFFFF_ olarak ayarlandığından emin olun
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\AES 256/256\Enabled
+
+#####Geliştirme
+
+AES 256/256 yı aktif hale getirmek için
+
+1. Aşağıdaki anahtarın olmadığından emin olun. Eğer varsa silebilirsiniz ya da ikinci adıma geçin
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\AES 256/256\
+
+2. Eğer aşağıdaki anahtar var ise _0xFFFFFFFF_ olarak ayarlandığından emin olun
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\AES 256/256\Enabled
+
+#####Referanslar
+
+1. [http://technet.microsoft.com/en-us/library/dn786419.aspx](http://technet.microsoft.com/en-us/library/dn786419.aspx)
+
+2. [http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx](http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx)
+
+3. [https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29](https://www.owasp.org/index.php/Testing_for_SSL-TLS_%28OWASP-CM-001%29)
+
+4. http://technet.microsoft.com/en-us/library/dn786433.aspx
+
+
+
