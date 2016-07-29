@@ -2607,3 +2607,41 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC2 56/
 RC4 bazı ataklara karşı açıklığı bilinen bir stream cipherdır. Devre dışı bırakılması tavsiye edilir. RC4 128/1288 varsayılan olarak sadece Server 2012 ve 2012 R2 de aktif haldedir
 
 #####Nedeni
+
+RC4 kullanımı art niyetli kişilerin SSL/TLS ile gmnderilen hassas verileri okuyabilme ihtimalini arttırır, bu nedenden ötürü kapatılmalıdır.
+
+####Denetim 
+
+RC4 40/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 40/128\Enabled
+
+RC2 56/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 56/128\Enabled
+
+RC2 64/128 in pasifliğini aşağıdaki anahtarın olmamasından ya da varsa dahi değerinin 0 olmasından anlayabiliriz
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 64/128\Enabled
+
+RC2 128/128 in pasifliğini aşağıdaki anahtarın değerinin 0 olmasından anlayabiliriz
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 128/128\Enabled
+
+#####Geliştirme
+
+RC4 40/128 in pasifliği için aşağıdaki anahtarın olmadığından emin olun. Var ise değerini 0 olarak atayın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 40/128\Enabled
+
+RC4 56/128 in için aşağıdaki anahtarın  boş olduğundan emin olun. Var ise değerini 0 olarak atayın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 56/128\Enabled
+
+RC4 64/128 in için aşağıdaki anahtarın  boş olduğundan emin olun. Var ise değerini 0 olarak atayın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 64/128\Enabled
+
+RC4 128/128 için aşağıdaki anahtarın değerini 0 olarak atayın
+
+HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\RC4 128/128\Enabled
