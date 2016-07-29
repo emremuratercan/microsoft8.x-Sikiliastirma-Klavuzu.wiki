@@ -358,7 +358,7 @@ _anonymousAuthentication_ ı ayarlamak için _AppCmd.exe _ de kullanılacak komu
 
 Bu bölümde IIS ile farklı katmanlardaki yetkilendirme ayarları bulunmaktadır.
 
-####1.2.1 Global Yetkilendirme Kısıtı Koyun
+####1.2.1 Global Yetkilendirme Kısıtı Koyun (Not Scored))
 
 ####Etkileri
 
@@ -428,7 +428,7 @@ Server seviyesinde IIS Manger ile URL yetkilendirmesi yapılması için aşağı
 2. [http://learn.iis.net/page.aspx/110/changes-between-iis6-and-iis7-security/](http://learn.iis.net/page.aspx/110/changes-between-iis6-and-iis7-security/)
 
 
-####1.2.2 Hassas Site İçeriklerine Sadece Yetkilendirme Prensiplerine Göre Erişim Yapılabilsin
+####1.2.2 Hassas Site İçeriklerine Sadece Yetkilendirme Prensiplerine Göre Erişim Yapılabilsin (Not Scored)
 
 ####Etkileri
 
@@ -692,7 +692,7 @@ Eğer 64 bitlik işlemci ise aşağıdakini de çalıştırın
 
 2. [http://support.microsoft.com/kb/977754](http://support.microsoft.com/kb/977754)
 
-####1.2.7 Temel Yetkilendirme İçin S in Ayarlanması
+####1.2.7 Temel Yetkilendirme İçin S in Ayarlanması (Not Scored)
 
 ####Etkileri
 
@@ -1287,7 +1287,7 @@ IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigüras
 
 1. [http://www.iis.net/learn/get-started/whats-new-in-iis-8/iis-80-aspnet-configuration-management](http://www.iis.net/learn/get-started/whats-new-in-iis-8/iis-80-aspnet-configuration-management)
 
-####1.3.9 Global .NET Güvenilirlik Seviyesini Uygulayın
+####1.3.9 Global .NET Güvenilirlik Seviyesini Uygulayın (Not Scored)
 
 ####Etkileri
 
@@ -1424,7 +1424,7 @@ Bir web sitesi için IIS Manager kullanarak şu şekilde değiştirilir.
 
 Sorgu filtreleme sayesinde kurallar ile serverlar, web siteleri ya da uygulamalar gelen istekleri kabul edebiliyor ya da red edebiliyorlar.
 
-####1.4.1 maxAllowedContentLength Filtrsini Etkinleştirin
+####1.4.1 maxAllowedContentLength Filtrsini Etkinleştirin (Not Scored)
 
 ####Etkileri
 
@@ -1896,7 +1896,7 @@ IIS Manager ile notListedIsapisAllowed attributeünü "false" olarak ayarlamak i
 
 2. [http://www.iis.net/ConfigReference/system.webServer/security/isapiCgiRestriction](http://www.iis.net/ConfigReference/system.webServer/security/isapiCgiRestriction)
 
-####1.4.9 notListedCgisAllowed Attributeunun "False" Olarak Ayarlandığından Emin Olun
+####1.4.9 notListedCgisAllowed Attributeunun "False" Olarak Ayarlandığından Emin Olun (Not Scored)
 
 ####Etkileri
 
@@ -2004,7 +2004,7 @@ Eğer HTTP verb den dolayı bloklama olursa IIS 8 404.6 hatasını döner. El il
 
 2.[http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/verbs](http://www.iis.net/ConfigReference/system.webServer/security/requestFiltering/verbs)
 
-####1.4.11 Dinamik IP Adreslerinin Kısıtlanmasını Açın
+####1.4.11 Dinamik IP Adreslerinin Kısıtlanmasını Açın (Not Scored)
 
 ####Etkileri
 
@@ -2126,7 +2126,7 @@ NOT: Yapılan ayarların içeriğine göre performans zayıflıkları oluşabili
 
 2. [http://technet.microsoft.com/en-us/library/cc732826%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc732826%28WS.10%29.aspx)
 
-####1.5.3 ETW Logging
+####1.5.3 ETW Logging (Not Scored)
 
 ####Etkileri
 
@@ -2169,7 +2169,7 @@ Message Analyzer kullanarak query i Microsoft-Windows-IIS-Logging için ayarlay�
 Bu bölümde kritik File Transfer Protocol (FTP) ayarları vardır.
 
 
-####1.6.1 FTP İsteklerinin Şifrelenmesi
+####1.6.1 FTP İsteklerinin Şifrelenmesi (Not Scored)
 
 ####Etkileri
 
@@ -2207,7 +2207,7 @@ Kullanılan FTP sitesini FTP-S haline getirmek için öncelikle sertifika sistem
 
 2. [http://learn.iis.net/page.aspx/304/using-ftp-over-ssl/#03](http://learn.iis.net/page.aspx/304/using-ftp-over-ssl/#03)
 
-####1.6.2 FTP oturum Açma Girişimi Kısıtlamalarını Etkinleştirin
+#### 1.6.2 FTP oturum Açma Girişimi Kısıtlamalarını Etkinleştirin (Not Scored)
 
 ####Etkileri
 
@@ -2414,7 +2414,7 @@ Varsayılan olarak Aktiftir!
 
 5. [http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx](http://msdn.microsoft.com/en-us/library/aa374757%28v=vs.85%29.aspx)
 
-####1.7.4 TLS1.2 yi Aktif Hale Getirin
+####1.7.4 TLS1.2 yi Aktif Hale Getirin (Not Scored)
 
 ####Etkileri
 
@@ -2472,7 +2472,7 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1
 
 4. [http://technet.microsoft.com/en-us/library/dn786433.aspx](http://technet.microsoft.com/en-us/library/dn786433.aspx)
 
-####1.7.5 NULL Cipher Suiteleri Pasif Hale Getirin
+####1.7.5 NULL Cipher Suiteleri Pasif Hale Getirin 
 
 ####Etkileri
 
