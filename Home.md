@@ -442,19 +442,19 @@ IIS 8 hem challenge tabanlı hem de login redirection tabanlı yetkilendirmeleri
 
 Public serverlar/ siteler tipik olarak anonim yetkilendirmeye elverişli şekilde ayarlanmışlardır. Bu metod public kullanımlı içerikler için genel hatlarıyla işlevseldir. Ancak public olmayan siteler, uygulamalar ya da izerikler işin içine girdiği zaman daha düzgün bir yetkilendirme mekanizması gerekmektedir. Yetkilendirme kimin siteye, uygulamaya, içeriğe erişme yetkilerinin bulunduğunu doğrulamayı sağlar. IIS 7 varsayılan olarak aşağıdaki yetkilendirme modülleri ile gelir.
 
-* Anonim yetkilendirme- Anonim kullanıcıların sitelere/ uygulamalara/ içeriklere girmesine izin verir
+* **Anonim yetkilendirme**: Anonim kullanıcıların sitelere/ uygulamalara/ içeriklere girmesine izin verir
 
-* Integrated Windows Yetkilendirmesi- Kullanıcıları NTLM ya da Kerberos kullanarak yetkilendirir.Aktif dizine bağlanmak için Kerberos v5 i zorunlu kılar.
+* **Integrated Windows Yetkilendirmesi**: Kullanıcıları NTLM ya da Kerberos kullanarak yetkilendirir.Aktif dizine bağlanmak için Kerberos v5 i zorunlu kılar.
 
-* ASP.NET Impersonation - ASP.NET uygulamalarının default güvenlik ayarlarından farklı güvenlik contextinde çalıştırılmasını sağlar.
+* **ASP.NET Impersonation**: ASP.NET uygulamalarının default güvenlik ayarlarından farklı güvenlik contextinde çalıştırılmasını sağlar.
 
-* Form Yetkilendirilmesi - Kullanıcnın kullanıcı adı şifre girerek daha büyük veritabanları için yetkilendirilmesini sağlar
+* **Form Yetkilendirilmesi**: Kullanıcnın kullanıcı adı şifre girerek daha büyük veritabanları için yetkilendirilmesini sağlar
 
-* Temel Yetkilendirme - Sadece kullanıcı adı şifre ikilisi ile yetikilendirmeyi sağlar
+* **Temel Yetkilendirme**: Sadece kullanıcı adı şifre ikilisi ile yetikilendirmeyi sağlar
 
-* Kullanıcı Sertifikası İle Yetkilendirme - SSL kullanarak kullanıcı sertifikası ile yetkilendirme yapar
+* **Kullanıcı Sertifikası İle Yetkilendirme**: SSL kullanarak kullanıcı sertifikası ile yetkilendirme yapar
 
-* Digest Authantication - Erişim isteğinde bulunan kişi için Windows domain controllerı kullanır
+* **Digest Authantication**: Erişim isteğinde bulunan kişi için Windows domain controllerı kullanır
 
 Hassas bilgi, gizli veri içerein siteler ya da açık olmayan(non public) web servisleri için kimlik doğrulama tabanlı yetkilendirme sistemlerinin kullanılması tavsiye edilir.
 
