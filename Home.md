@@ -110,9 +110,9 @@ Host Headerların ayarlarını yapmak için aşağıdaki işlemler yapılmalıd�
 
 2. Bağlantılar (connections) sekmesinde Expand Sites Node u ve Varsayılan Web Sitesini seçin.
 
-3. Actions sekmesinde Bağlayıcılar ı tıklayın
+3. Actions sekmesinde Bağlayıcılar (Bindings) ı tıklayın
 
-4. Site bağlayıcıları diyalog kutusunda hangi host header larının ayarlanacağını seçin
+4. Site bağlayıcıları (Bindings) diyalog kutusunda hangi host header larının ayarlanacağını seçin
 
 5. Düzenle yi tıklayın
 
