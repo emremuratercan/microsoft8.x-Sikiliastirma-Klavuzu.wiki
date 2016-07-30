@@ -91,7 +91,7 @@ Tüm siteler için bir sunucu başlığını zorunlu kılmak aşağıdaki duruml
 
 ####Denetim
 
-Aşşağıdaki komutun çalıştırılması ile host başlıklarının zorunlu kılınmadığı siteler belirlenebilir
+Aşağıdaki komutun çalıştırılması ile host başlıklarının zorunlu kılınmadığı siteler belirlenebilir
 
 %systemroot%\system32\inetsrv\appcmd list sites``
 
@@ -264,7 +264,7 @@ Bu tanımlamaların yapılması sayesinde yoğun kaynaklı uygulamalar kendi app
 
 ####Denetim
 
-Aşşağıdaki appcmd.exe komutu ile konfigüre edilmiş tüm uygulamaların listeleri çıkar. Bunun içinde hangi sitelerin içlerinde olduğu hangi poolun onlara servis verdiğini ve hengi uygulama havuz tanımının altında çalıştıpı vardır.
+Aşağıdaki appcmd.exe komutu ile konfigüre edilmiş tüm uygulamaların listeleri çıkar. Bunun içinde hangi sitelerin içlerinde olduğu hangi poolun onlara servis verdiğini ve hengi uygulama havuz tanımının altında çalıştıpı vardır.
 
 `%systemroot%\system32\inetsrv\appcmd list app`
 
@@ -1190,7 +1190,7 @@ NOT: İnternet Explorerın sadece güncel sürümleri bu bayrağı tanımlayabil
 
 machineKey elementi ASP.NET in kullandığı algoritmaları ve şifreleri belirtir.Uygulamayı kullanabilenler için Üyelik, roller, gruplar Form tabanlı yekilendirme ve anonim kimliklendirmeler için değişik hash ve şifreleme algoritmaları kullanır.
 
-Aşşağıdaki modlar kullanılabilir:
+Aşağıdaki modlar kullanılabilir:
 
 * **Advanced Encryption Standard (AES)** : Implement etmesi kolaydır, düşük hafıza alanı isterler.128, 192 ve 256 bitlik anahtar uzunlukları vardır.
 
@@ -1240,7 +1240,7 @@ IIS Manager GUI ile, komut satırında AppCmd.exe ile, direkt olarak konfigüras
 
 machineKey elementi ASP.NET in kullandığı algoritmaları ve şifreleri belirtir.Uygulamayı kullanabilenler için Üyelik, roller, gruplar Form yetkilendirme ve anonim kimliklendirmeler için değişik hash ve şifreleme algoritmaları kullanır.
 
-Aşşağıdaki modlar kullanılabilir:
+Aşağıdaki modlar kullanılabilir:
 
 * **Advanced Encryption Standard (AES)** : Implement etmesi kolaydır, düşük hafıza alanı isterler.128, 192 ve 256 bitlik anahtar uzunlukları vardır.
 
@@ -1412,7 +1412,7 @@ Bir web sitesi için IIS Manager kullanarak şu şekilde değiştirilir.
 
 2. [http://www.iis.net/configreference/system.webserver/httperrors](http://www.iis.net/configreference/system.webserver/httperrors)
 
-###1.4 İstek Filtreleme Ve Diğer Kısıtlar
+###1.4 İstek Filtreleme Ve Diğer Ayarlamalar
 
 Sorgu filtreleme sayesinde kurallar ile serverlar, web siteleri ya da uygulamalar gelen istekleri kabul edebiliyor ya da red edebiliyorlar.
 
