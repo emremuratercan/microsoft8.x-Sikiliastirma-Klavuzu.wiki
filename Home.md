@@ -318,17 +318,17 @@ Bu tanımlamayı yapmak sitenin izolasyonun yapılmasına yardımcı olur. Minim
 
 _applicationHost.config_ dosyasını açın _userName_ attributeunda boş stringde _anonymousAuthentication_ olduğundan emin olun. Uygulama/ web siteleri/ sanal dizinleri için yine aynı konfigürasyon dosyasının alt kısmında etrafında _<location path="path/to/resource">_ tagleri ile çevrilenmiş 
 
-<system.webServer> 
+`<system.webServer> `
 
-<security> 
+`<security> `
 
-<authentication>
+`<authentication>`
 
- <anonymousAuthentication userName="" /> 
+`<anonymousAuthentication userName="" /> `
 
-</authentication> </security>
+`</authentication> </security>`
 
- </system.webServer>
+`</system.webServer>`
 
 komutları olmalıdır.
 
@@ -346,7 +346,7 @@ Anonymous User Identity IIS Manager GUI ile komut satırında AppCmd.exe ile, di
 
 _anonymousAuthentication_ ı ayarlamak için _AppCmd.exe _ de kullanılacak komut aşağıdaki gibidir.
 
-%windir%\system32\inetsrv\appcmd set config -section:anonymousAuthentication /username:"" --password``
+`%windir%\system32\inetsrv\appcmd set config -section:anonymousAuthentication /username:"" --password`
 
 #####Referanslar
 
@@ -692,7 +692,7 @@ Eğer 64 bitlik işlemci ise aşağıdakini de çalıştırın
 
 2. [http://support.microsoft.com/kb/977754](http://support.microsoft.com/kb/977754)
 
-####1.2.7 Temel Yetkilendirme İçin S in Ayarlanması (Not Scored)
+####1.2.7 Temel Yetkilendirme İçin SSL in Ayarlanması (Not Scored)
 
 ####Etkileri
 
