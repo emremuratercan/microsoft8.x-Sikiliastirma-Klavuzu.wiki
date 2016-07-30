@@ -108,7 +108,7 @@ Host Headerların ayarlarını yapmak için aşağıdaki işlemler yapılmalıd�
 
 1. IIS Menegerı açın
 
-2. Bağlantılar sekmesinde Expand Sites Node u ve Varsayılan Web Sitesini seçin.
+2. Bağlantılar (connections) sekmesinde Expand Sites Node u ve Varsayılan Web Sitesini seçin.
 
 3. Actions sekmesinde Bağlayıcılar ı tıklayın
 
@@ -220,7 +220,7 @@ Varsayılan uygulama havuzu tanımlayıcıları varsayılan olarak AppCmd.exe ta
 
 1. IIS Manger GUI yi açın
 
-2. Bağlantılar sekmesinde server nodu expand edin ve Application pools'u tıklayın
+2. Bağlantılar (Connections) sekmesinde server nodu expand edin ve Application pools'u tıklayın
 
 3. Application Pools sayfasında DefaultAppPool u seçin ve Actions bölümünden gelişmiş ayarları seçin.
 
@@ -466,15 +466,15 @@ Yetkilendirme işlemleri sayesinde yetkisiz kişilerin verilere ya da servislere
 
 Yetkilendirme işleminden emin olmak için _web.config_ dosyasını açın.Yetkilendirme yapılmasını garantilemek istedğiniz yerin çevresini _<authentication>_ tagları ile çevreleyin. Örnekte bir form form yetkilendirmesi vardır, çerezler herzaman kullanılacaktır ve SSL zorunludurur.
 
-<system.web>
+`<system.web>`
 
-<authentication>
+`<authentication>`
 
-<forms cookieless="UseCookies" requireSSL="true" />
+`<forms cookieless="UseCookies" requireSSL="true" />`
 
-</authentication>
+`</authentication>`
 
-</system.web>``
+`</system.web>`
 
 #####Geliştirme
 
@@ -718,7 +718,7 @@ Temel yetkilendirmeyi SSL ile yapmak için
 
 1. IIS Managerı açın
 
-2. Bağlantılar kısmının sol tarafından işlem yapmak istedğiniz serverı seçin
+2. Bağlantılar (Connections) kısmının sol tarafından işlem yapmak istedğiniz serverı seçin
 
 3. Önce expand server yapın, sonra expand sites yapın ve işlem yapmak istedğiniz siteyi seçin
 
@@ -1394,7 +1394,7 @@ Bir web sitesi için IIS Manager kullanarak şu şekilde değiştirilir.
 
 1. IIS Managerı açın ve yönetimsel ayrıcalıklara gelin
 
-2. Bağlantılar panelinin sol kısmında, expand server yapın sonra expand sites folder yapın
+2. Bağlantılar (Connections) panelinin sol kısmında, expand server yapın sonra expand sites folder yapın
 
 3. Ayarlamak istediğiniz web sitesi ya da uygulamayı seçin
 
@@ -1464,7 +1464,7 @@ MaxAllowedContentLength istek filtresi IIS Manager GUI ile, komut satırında Ap
 
 1. IIS Managerı açın
 
-2. Bağlantılar panalinde ayarı yapmak istediğiniz server/uygulama/ web sitesini seçin.
+2. Bağlantılar (Connections) panalinde ayarı yapmak istediğiniz server/uygulama/ web sitesini seçin.
 
 3. Ana sayfa panalinde Request Filtering kısmına gelin
 
@@ -1524,7 +1524,7 @@ MaxURL istek filtresi IIS Manager GUI ile, komut satırında AppCmd.exe ile, dir
 
 1. IIS Managerı açın
 
-2. Bağlantılar panalinde ayarı yapmak istediğiniz server/uygulama/ web sitesini seçin.
+2. Bağlantılar (Connections) panalinde ayarı yapmak istediğiniz server/uygulama/ web sitesini seçin.
 
 3. Ana sayfa panalinde Request Filtering kısmına gelin
 
@@ -1584,7 +1584,7 @@ maxQueryString istek filtresi IIS Manager GUI ile, komut satırında AppCmd.exe 
 
 1. IIS Managerı açın
 
-2. Bağlantılar panalinde ayarı yapmak istediğiniz server/uygulama/ web sitesini seçin.
+2. Bağlantılar (Connections) panalinde ayarı yapmak istediğiniz server/uygulama/ web sitesini seçin.
 
 3. Ana sayfa panalinde Request Filtering kısmına gelin
 
@@ -1642,7 +1642,7 @@ AllowHighBitCharacters filtresi IIS Manager GUI ile, komut satırında AppCmd.ex
 
 1. IIS Manager GUI yi açın
 
-2. Bağlantılar panelinden hangi siteyi,serverı ya da uygulamaya yapacaksanız seçin
+2. Bağlantılar (Connections) panelinden hangi siteyi,serverı ya da uygulamaya yapacaksanız seçin
 
 3. Home panelinde Request Filtering kısmına çift tıklayın
 
@@ -1707,7 +1707,7 @@ _allowDoubleEscaping_ filtresi serverlarda, uygulamalarda ve web sitelerinde IIS
 
 1. IIS Manager GUI yi açın
 
-2. Bağlantılar panelinden hangi siteyi,serverı ya da uygulamaya yapacaksanız seçin
+2. Bağlantılar (Connections) panelinden hangi siteyi,serverı ya da uygulamaya yapacaksanız seçin
 
 3. Home panelinde Request Filtering kısmına çift tıklayın
 
@@ -1775,7 +1775,7 @@ _allowUnlisted_ filtresi serverlarda, uygulamalarda ve web sitelerinde IIS Manag
 
 1. IIS Manager GUI yi açın
 
-2. Bağlantılar panelinden hangi siteyi,serverı ya da uygulamaya yapacaksanız seçin
+2. Bağlantılar (Connections) panelinden hangi siteyi,serverı ya da uygulamaya yapacaksanız seçin
 
 3. Home panelinde Request Filtering kısmına çift tıklayın
 
@@ -1872,7 +1872,7 @@ IIS Manager ile notListedIsapisAllowed attributeünü "false" olarak ayarlamak i
 
 1. IIS Managerı yönetici olarak açın
 
-2. Bağlantılar panelinin sol kısmında istediğiniz serverı seçin
+2. Bağlantılar (Connections) panelinin sol kısmında istediğiniz serverı seçin
 
 3. Özellikler görünümünde ISAPI ve CGI kısıtlamalarını seçin, Actions panelinde özellikleri açın
 
@@ -1926,7 +1926,7 @@ _notListedCgisAllowed_ attributeunu IIS Manager ile "false" olarak ayarlamak iç
 
 1. IIS Managerı yönetici olarak açın
 
-2. Bağlantılar panelinin sol kısmında istediğiniz serverı seçin
+2. Bağlantılar (Connections) panelinin sol kısmında istediğiniz serverı seçin
 
 3. Özellikler görünümünde ISAPI ve CGI kısıtlamalarını seçin, Actions panelinde özellikleri açın
 
@@ -1984,7 +1984,7 @@ Eğer HTTP verb den dolayı bloklama olursa IIS 8 404.6 hatasını döner. El il
 
 1. IIS Managerı açın
 
-2. Bağlantılar panelinden ayarlanmasını istediğiniz site, uygulama ya da yolu seçin
+2. Bağlantılar (Connections) panelinden ayarlanmasını istediğiniz site, uygulama ya da yolu seçin
 
 3. Request Filtering panelinde HTTP verbsü seçin ve Actions panelinde Verbleri yoksayı tıklayın
 
@@ -2102,7 +2102,7 @@ IIS Advanced Logging  serverlar, Web siteleri, and dizinler için kullanılabili
 
 1. IIS(Internet Information Services) Managerı açın
 
-2. Bağlantılar panelinden severa tıklayın
+2. Bağlantılar (Connections) panelinden severa tıklayın
 
 3. Ana sayfadan Advanced Logging ikonuna çift tıklayın
 
