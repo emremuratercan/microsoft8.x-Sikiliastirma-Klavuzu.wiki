@@ -1845,7 +1845,7 @@ Bu ayar IIS Manager ile yapılamamaktadır.
 
 ####Tanımı
 
-notListedIsapisAllowed attributeu server seviyesinde ApplicationHost.config dosyasının içindedir. Bu da system.webServer - security - <isapiCgiRestriction ının içindedir. Bu özellik kapatılarak art niyetli kullanıcıların ISAPI binarylerini web serverlara kopyalayıp çalıştırmalarının önüne geçer._notListedIsapisAllowed_ un "false" olarak ayarlanaması tavsiye edilir.
+notListedIsapisAllowed attributeu server seviyesinde ApplicationHost.config dosyasının içindedir. Bu da system.webServer - security - isapiCgiRestriction ının içindedir. Bu özellik kapatılarak art niyetli kullanıcıların ISAPI binarylerini web serverlara kopyalayıp çalıştırmalarının önüne geçer._notListedIsapisAllowed_ un "false" olarak ayarlanaması tavsiye edilir.
 
 #####Nedeni
 
@@ -1899,7 +1899,7 @@ IIS Manager ile notListedIsapisAllowed attributeünü "false" olarak ayarlamak i
 
 ####Tanımı
 
-notListedCgisAllowed attributeu server seviyesinde ApplicationHost.config dosyasının içindedir. Bu da _<system.webServer> - <security> - <isapiCgiRestriction>_ ının içindedir. Bu özellik kapatılarak art niyetli kullanıcıların CGI binarylerini web serverlara kopyalayıp çalıştırmalarının önüne geçer._notListedCgisAllowed_ un "false" olarak ayarlanaması tavsiye edilir.
+notListedCgisAllowed attributeu server seviyesinde ApplicationHost.config dosyasının içindedir. Bu da system.webServer - security - isapiCgiRestriction ının içindedir. Bu özellik kapatılarak art niyetli kullanıcıların CGI binarylerini web serverlara kopyalayıp çalıştırmalarının önüne geçer._notListedCgisAllowed_ un "false" olarak ayarlanaması tavsiye edilir.
 
 #####Nedeni
 
