@@ -903,7 +903,7 @@ machine.config dosyasını açın ve _<deployment retail="true" />_ olduğundan 
 
 1. machine.config dosyasını açın (dosyanın yeri 32 bit %windir%\Microsoft.NET\Framework\<framework_version>\CONFIG   64 bit  %windir%\Microsoft.NET\Framework64\<framework_version>\CONFIG)
 
-2.<system.web> alanına <deployment retail="true" /> satırını ekleyin
+2.`<system.web> alanına <deployment retail="true" />` satırını ekleyin
 
 #####Referanslar
 
@@ -949,11 +949,11 @@ Kullanıcı arayüzü ile şu şekilde yapılabilir.
 
 2. Özellikler (Features) görünümünde .NET compile kısmına çift tıklayın
 
-3. Davranış bölümünde Debug kısmının false olarak ayarlandığından emin olun.
+3. Compaliation sayfası Behavior sectionunda Debug alanının "False" olarak ayarlandığından emin olun
 
 4. Actions panelinden onayala yı tıklayın
 
-<compilation debug> anahtarı IIS Manager GUI ile ayarlanmadıysa ya da web.config dosyasına daha önce el ile eklenmediyse  web.config dosyasının içinde görülemez.
+compilation debug anahtarı IIS Manager GUI ile ayarlanmadıysa ya da web.config dosyasına daha önce el ile eklenmediyse  web.config dosyasının içinde görülemez.
 
 #####Referanslar
 
