@@ -1808,7 +1808,7 @@ Handlera verilecek yürütme/script yetkisinin üzerine bir de yazma yetkisi ver
 
 ####Denetim 
 
-%windir%\system32\inetsrv\config deki pplicationHost.config dosyasını açın. <handlers> sektörünü bulun ve accessPolicy attributeunun "Write" hakkına sahip iken "Script" ya da "Execute" barındırmadığından emin olun. Aşağıda kabul edilebilinir bir örnek vardır.
+%windir%\system32\inetsrv\config deki pplicationHost.config dosyasını açın. handlers sektörünü bulun ve accessPolicy attributeunun "Write" hakkına sahip iken "Script" ya da "Execute" barındırmadığından emin olun. Aşağıda kabul edilebilinir bir örnek vardır.
 
 `<system.webserver>`
 
@@ -1826,7 +1826,7 @@ Server için işlem yapılıyorsa ApplicationHost.config Web sitesi için işlem
 
 2. %windir%\system32\inetsrv\config da bulunan ApplicationHost.config dosyasını açın
 
-3. <handlers> sektörü accessPolicy attributeunu Script ya da Execute görünürken Write olmayacak şekilde düzenleyin.
+3. handlers sektörü accessPolicy attributeunu Script ya da Execute görünürken Write olmayacak şekilde düzenleyin.
 
 Bu ayar IIS Manager ile yapılamamaktadır.
 
@@ -1845,7 +1845,7 @@ Bu ayar IIS Manager ile yapılamamaktadır.
 
 ####Tanımı
 
-notListedIsapisAllowed attributeu server seviyesinde ApplicationHost.config dosyasının içindedir. Bu da _<system.webServer> - <security> - <isapiCgiRestriction>_ ının içindedir. Bu özellik kapatılarak art niyetli kullanıcıların ISAPI binarylerini web serverlara kopyalayıp çalıştırmalarının önüne geçer._notListedIsapisAllowed_ un "false" olarak ayarlanaması tavsiye edilir.
+notListedIsapisAllowed attributeu server seviyesinde ApplicationHost.config dosyasının içindedir. Bu da _<system.webServer> - _<security>_ - <isapiCgiRestriction>_ ının içindedir. Bu özellik kapatılarak art niyetli kullanıcıların ISAPI binarylerini web serverlara kopyalayıp çalıştırmalarının önüne geçer._notListedIsapisAllowed_ un "false" olarak ayarlanaması tavsiye edilir.
 
 #####Nedeni
 
