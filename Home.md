@@ -1029,19 +1029,19 @@ Aktif web sitelerinde tracin kapalı olması gerekmektedir çünkü açık olmas
 
 web.config dosyasından şu şekilde emin olabilirsiniz.
 
-<configuration>
+ <configuration>
 
-<system.web>
+ <system.web>
+
+ ... 
+ 
+ <trace enabled="true">
 
  ... 
 
-<trace enabled="true">
+ </system.web>
 
- ... 
-
-</system.web>
-
-</configuration>
+ </configuration>
 
 Birkaç farklı yerde yapılabilir.
 
