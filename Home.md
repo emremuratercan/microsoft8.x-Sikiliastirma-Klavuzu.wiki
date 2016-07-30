@@ -384,15 +384,15 @@ Global yetkilendirme kuralı sayfalardaki hiyerarşik kalıtım ile erişim kıs
 
 Bir uygulamayı/ içeriği/ siteyi _Administrators_ grubu hariç erişime kapatmak için web.config dosyasında aşağıdaki değişiklikler yapılmalıdır.
 
-<configuration>
+`<configuration>`
 
-<system.webServer>
+`<system.webServer>`
 
-<security>
+`<security>`
 
-<authorization>
+`<authorization>`
 
-<remove users="*" roles="" verbs="" />
+`<remove users="*" roles="" verbs="" />`
 
 <add accessType="Allow" roles="administrators" />
 
