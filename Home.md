@@ -761,7 +761,7 @@ SSLi zorunlu kılmak için
 
 ####Tanımı
 
-<authentication> elementine ait <creedentials> elementi IIS Manager kullanıcı hesaplarında opsiyonel isim ve şifre tanımlanabilmesini sağlıyor. Form tabanlı yetkilendirmede bunlar aynı zamanda kişilerin tanımlanmalırında da kullanılıyor. IIS Manager kullanıcıları eğer yönetici haklarına erişebilirlerse sitelerin ve uygulamaların yönetim arayüzlerine de erişebiliyorlar._passwordFormat_ ın _Clear_ dışında birşey yapılması önerilir (örn SHA1 MD5).
+authentication elementine ait <creedentials> elementi IIS Manager kullanıcı hesaplarında opsiyonel isim ve şifre tanımlanabilmesini sağlıyor. Form tabanlı yetkilendirmede bunlar aynı zamanda kişilerin tanımlanmalırında da kullanılıyor. IIS Manager kullanıcıları eğer yönetici haklarına erişebilirlerse sitelerin ve uygulamaların yönetim arayüzlerine de erişebiliyorlar._passwordFormat_ ın _Clear_ dışında birşey yapılması önerilir (örn SHA1 MD5).
 
 #####Nedeni
 
@@ -810,7 +810,7 @@ Yetkilendirme modu; _machine.config_, root seviyesinde _web.config_ ya da  uygul
 
 1. Bilgilerin tutulduğu dosyayı açın
 
-2. <credentials> elementini bulun
+2. credentials elementini bulun
 
 3. Eğer görünüyorsa passwordFormat ın "Clear" olarak tanımlanmadığından emin olun
 
