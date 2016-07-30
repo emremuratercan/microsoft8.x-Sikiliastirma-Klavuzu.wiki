@@ -867,6 +867,7 @@ Yetkilendirme modu; _machine.config_, root seviyesinde _web.config_ ya da  uygul
 1. Kimliklerin tutulduğu dosyayı açın
 
 2. credentials elementini bulun
+3. Eğer görünüyorsa sectionı kaldırın
 
 [http://msdn.microsoft.com/en-us/library/bb422401%28VS.90%29.aspx](http://msdn.microsoft.com/en-us/library/bb422401%28VS.90%29.aspx)
 
