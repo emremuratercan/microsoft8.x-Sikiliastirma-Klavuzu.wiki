@@ -61,7 +61,7 @@ Varsayılan web sitesinin içinde bulunan app1 isimli uygulamanın "mapping" aya
 2. Expand Sites
 3. Expand Default Web Site
 4. app1 uygulamasına tıklayın
-5. Actions panelinde temel ayarlar bölümüne tıklayın
+5. Actions panelinde temel (Basic) ayarlar bölümüne tıklayın
 6. Fiziksel yol kısmında, yeni yol olarak örnekteki gibi _D:\wwwroot\app1_ olarak tanımlayın
 
 #####Referanslar
@@ -282,7 +282,7 @@ Yukarıdaki komutun çalıştırılıp tüm siteler için özel application pool
 
 3. Değiştirilecek siteyi seçin
 
-4. Actions bölmesinde Temel ayarları seçin
+4. Actions bölmesinde Temel (Basic) ayarları seçin
 
 5. Seç i tıklayın (Application pool metin kutusunun yanında)
 
@@ -538,7 +538,7 @@ Sitede, hassas içerik olan yerde uygulamada SSl'i zorunlu kılmak için _web.co
 
 4. Actions panelinde düzenleyi tıklayın
 
-5. Çerez ayarları bölümünde Requires SSL checkbox a tıklayın, tamama basın
+5. Çerez (cookie) ayarları bölümünde Requires SSL checkbox a tıklayın, tamama basın
 
 #####Referanslar
 
@@ -644,7 +644,7 @@ Hangi uygulamada yapacaksanız o uygulamanın _web.config_ dosyasını açın. _
 
 4. Actions panelinde düzenleyi tıklayın
 
-5. Çerez ayarları bölümünden aşağı doğru bakarak güvenlik modunun şifreleme ve doğrulama olarak ayarlandığından emin olun
+5. Çerez (cookie) ayarları bölümünden aşağı doğru bakarak güvenlik modunun şifreleme ve doğrulama olarak ayarlandığından emin olun
 
 #####Referanslar
 
@@ -1113,7 +1113,7 @@ SessionState i UseCookies olarak; IIS Manager GUI ile, komut satırında AppCmd.
 
 2. Özellikler (Features)görünümünde oturum bilgisi ikonunu tıklayın
 
-3. Çerez ayarları kısmında, çerezleri kullanı tıklayın
+3. Çerez (cookie) ayarları kısmında, çerezleri kullanı tıklayın
 
 4. Actions panelinde onaylayı tıklayın
 
