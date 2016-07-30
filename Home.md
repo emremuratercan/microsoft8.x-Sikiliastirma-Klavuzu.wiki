@@ -93,7 +93,7 @@ Tüm siteler için bir sunucu başlığını zorunlu kılmak aşağıdaki duruml
 
 Aşağıdaki komutun çalıştırılması ile host başlıklarının zorunlu kılınmadığı siteler belirlenebilir
 
-%systemroot%\system32\inetsrv\appcmd list sites``
+`%systemroot%\system32\inetsrv\appcmd list sites`
 
 Tüm siteler aşağıdakiler gibi sıralanacaktır.
 _SITE "Default Web Site" (id:1,bindings:http/*:80:test.com,state:Started) SITE "badsite" (id:3,bindings:http/*:80:,state:Started)_
