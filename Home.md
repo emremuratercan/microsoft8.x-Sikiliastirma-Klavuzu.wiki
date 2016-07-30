@@ -971,11 +971,11 @@ compilation debug anahtarı IIS Manager GUI ile ayarlanmadıysa ya da web.config
 
 ASP.NET uygulamasında bir hata olduğunda ve HTTP/1.x 500 Internal Server hatası verdiğinde ya da ayarlamalar yüzünden sayfa kullanıcıya gösterilmediğinde hata mesajı oluşturulur. Yöneticiler hata mesajlarının gösterilip gösterilmeyeceğini, sadece localhosttakiler görebilir ya da daha detaylı mesaj görebilir gibi olasılıkları seçebilirler. web.config dosyasının içindeki _<customErrors>_ üç farklı modda olabilir.
 
-1. On: Custom hataların açık olduğunu gösterir. defaultRedirect özelleştirilmemiş ise kullanıcı genel hatayı görür. Custom hatalar hem uzaktaki kullanıcıya hem de localhost a gösterilir.
+1. **On**: Custom hataların açık olduğunu gösterir. defaultRedirect özelleştirilmemiş ise kullanıcı genel hatayı görür. Custom hatalar hem uzaktaki kullanıcıya hem de localhost a gösterilir.
 
-2. Off: Custom hataların kapalı olduğunu gösterir. Detaylı ASP.NET hataları hem uzaktaki kullanıcıya hem de localhost a gösterilir.
+2. **Off**: Custom hataların kapalı olduğunu gösterir. Detaylı ASP.NET hataları hem uzaktaki kullanıcıya hem de localhost a gösterilir.
 
-3. RemoteOnly: Custom hataların sadece uzaktaki kullanıcıya gösterildiğini belirtir. Detaylı ASP.NET hataları localhost a gösterilir varsayılan olarak bu durum vardır. 
+3. **RemoteOnly**: Custom hataların sadece uzaktaki kullanıcıya gösterildiğini belirtir. Detaylı ASP.NET hataları localhost a gösterilir varsayılan olarak bu durum vardır. 
 
 Bu derinlemesine defans anlayışından yola çıkılan bir tavsiyedir. Aslında machine.config in altındaki <deployment retail="true" /> işlemi yapıldığı zaman customErrors un Off olmasını ezer. Tavsiye edilen customErrors un On ya da RemoteOnly olmasıdır.
 
@@ -1054,11 +1054,11 @@ Birkaç farklı yerde yapılabilir.
 
 machine.config. altında <deployment retail=true /> olduğundan emin olun 
 
-Tüm sayfalarda teker teker kaldırmak için
+**Tüm sayfalarda teker teker kaldırmak için**
 
-* Trace=true
+` Trace=true`
 
-Tüm uygulamalarda
+**Tüm uygulamalarda**
 
 `<configuration>`
 
