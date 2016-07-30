@@ -883,7 +883,7 @@ Yetkilendirme modu; _machine.config_, root seviyesinde _web.config_ ya da  uygul
 
 ####Tanımı
 
-<deployment retail> anahtarları IIS sunucuları tarafından kullanılmak üzere tasarlanmışlardır. Bu anahtarla uygulamalar olabilecek en iyi performans ile çalışır, güvenlik konusunda soru işaretleri oluşturabilecek bilgi kaçaklarını en aza indirir, son kullanıcılara ayrıntılı hata mesajlarını görüntülemeyi devre dışı bırakır. Genellikle anahtarlar ve seçenekler geliştirici odaklıdır; başarısız istek izleme ve hata ayıklama işlemleri aktif olarak geliştirildiği sırada yapılır. Tüm ürün serverlarının retail olarak ayarlanması tavsiye edilir.
+deployment retail anahtarları IIS sunucuları tarafından kullanılmak üzere tasarlanmışlardır. Bu anahtarla uygulamalar olabilecek en iyi performans ile çalışır, güvenlik konusunda soru işaretleri oluşturabilecek bilgi kaçaklarını en aza indirir, son kullanıcılara ayrıntılı hata mesajlarını görüntülemeyi devre dışı bırakır. Genellikle anahtarlar ve seçenekler geliştirici odaklıdır; başarısız istek izleme ve hata ayıklama işlemleri aktif olarak geliştirildiği sırada yapılır. Tüm ürün serverlarının retail olarak ayarlanması tavsiye edilir.
 
 #####Nedeni
 
@@ -893,11 +893,11 @@ IIS sunucularından ortaya çıkabilecek hayati sistem kaçaklarının önüne g
 
 machine.config dosyasını açın ve _<deployment retail="true" />_ olduğundan emin olun ve buna IIS yeniden başlatıldıktan sonra birdaha bakın.
 
-<system.web>
+`<system.web>`
 
-<deployment retail="true" />
+`<deployment retail="true" />`
 
-</system.web>
+`</system.web>`
 
 #####Geliştirme
 
