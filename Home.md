@@ -112,11 +112,11 @@ Host Headerların ayarlarını yapmak için aşağıdaki işlemler yapılmalıd�
 
 3. Actions sekmesinde Bağlayıcılar ı tıklayın
 
-4.Site bağlayıcıları diyalog kutusunda hangi host header larının ayarlanacağını seçin
+4. Site bağlayıcıları diyalog kutusunda hangi host header larının ayarlanacağını seçin
 
 5. Düzenle yi tıklayın
 
-6. Host name altında, sitelerin FQDN lerini girin. örn:<www.examplesite.com>
+6. Host name altında, sitelerin FQDN lerini girin. `örn:<www.examplesite.com>`
 
 7. Tamam'ı tıklayın ve kapatın
 
@@ -438,7 +438,7 @@ Server seviyesinde IIS Manger ile URL yetkilendirmesi yapılması için aşağı
 
 ####Tanımı
 
-IIS 8 hem challenge tabanlı hem de login redirection tabanlı yetkilendirmeleri destekler. Challenge tabanlı yetkilendirmelerde (örn: Entegre edilmiş Windows yetkilendirmesi) serverın başlattığı challenge'ı kullanıcının doğru şekilde yanıtlaması gerekmektedir. Login redirection tabanlı yetkilendirmeler (örn: Form yetkilendirmesi) kimlik yetkilendirmesi prensibi ile hareket eder. Bu iki metoddan herhangi biri diğeri ile bağlanamaz.
+IIS 8 hem challenge tabanlı hem de login redirection tabanlı yetkilendirmeleri destekler. Challenge tabanlı yetkilendirmelerde (örn: Entegre edilmiş Windows yetkilendirmesi) serverın başlattığı challenge'ı kullanıcının doğru şekilde yanıtlaması gerekmektedir. Login redirection tabanlı yetkilendirmeler (örn: Form tabanlı yetkilendirme) kimlik yetkilendirmesi prensibi ile hareket eder. Bu iki metoddan herhangi biri diğeri ile bağlanamaz.
 
 Public serverlar/ siteler tipik olarak anonim yetkilendirmeye elverişli şekilde ayarlanmışlardır. Bu metod public kullanımlı içerikler için genel hatlarıyla işlevseldir. Ancak public olmayan siteler, uygulamalar ya da izerikler işin içine girdiği zaman daha düzgün bir yetkilendirme mekanizması gerekmektedir. Yetkilendirme kimin siteye, uygulamaya, içeriğe erişme yetkilerinin bulunduğunu doğrulamayı sağlar. IIS 7 varsayılan olarak aşağıdaki yetkilendirme modülleri ile gelir.
 
@@ -448,7 +448,7 @@ Public serverlar/ siteler tipik olarak anonim yetkilendirmeye elverişli şekild
 
 * **ASP.NET Impersonation**: ASP.NET uygulamalarının default güvenlik ayarlarından farklı güvenlik contextinde çalıştırılmasını sağlar.
 
-* **Form Yetkilendirilmesi**: Kullanıcnın kullanıcı adı şifre girerek daha büyük veritabanları için yetkilendirilmesini sağlar
+* **Form Tabanlı Yetkilendirm**: Kullanıcnın kullanıcı adı şifre girerek daha büyük veritabanları için yetkilendirilmesini sağlar
 
 * **Temel Yetkilendirme**: Sadece kullanıcı adı şifre ikilisi ile yetikilendirmeyi sağlar
 
@@ -464,7 +464,7 @@ Yetkilendirme işlemleri sayesinde yetkisiz kişilerin verilere ya da servislere
 
 ####Denetim 
 
-Yetkilendirme işleminden emin olmak için _web.config_ dosyasını açın.Yetkilendirme yapılmasını garantilemek istedğiniz yerin çevresini _<authentication>_ tagları ile çevreleyin. Örnekte bir form form yetkilendirmesi vardır, çerezler herzaman kullanılacaktır ve SSL zorunludurur.
+Yetkilendirme işleminden emin olmak için _web.config_ dosyasını açın.Yetkilendirme yapılmasını garantilemek istedğiniz yerin çevresini _<authentication>_ tagları ile çevreleyin. Örnekte bir form  tabanlı yetkilendirme vardır, çerezler herzaman kullanılacaktır ve SSL zorunludurur.
 
 `<system.web>`
 
@@ -498,7 +498,7 @@ Yetkilendirme işlemi kullanıcı arayüzü ile, AppCmd.exe dosyası ile, konfig
 
 4. [http://msdn.microsoft.com/en-us/library/aa480476.aspx](http://msdn.microsoft.com/en-us/library/aa480476.aspx)
 
-####1.2.3 Form Yetkilendirmesinde SSL Zourunlu Kılın
+####1.2.3 Form Tabanlı Yetkilendirmede SSL Zourunlu Kılın
 
 ####Etkileri
 
@@ -544,7 +544,7 @@ Sitede, hassas içerik olan yerde uygulamada SSl'i zorunlu kılmak için _web.co
 
 1. [http://technet.microsoft.com/en-us/library/cc771077(WS.10).aspx](http://technet.microsoft.com/en-us/library/cc771077(WS.10).aspx)
 
-####1.2.4 Form Yetkilendirmesi İçin Çerez Kullanımını Ayarlayın
+####1.2.4 Form Tabanlı Yetkilendirme İçin Çerez Kullanımını Ayarlayın
 
 ####Etkileri
 
@@ -554,7 +554,7 @@ Sitede, hassas içerik olan yerde uygulamada SSl'i zorunlu kılmak için _web.co
 
 ####Tanımı
 
-Form yetkilendirmesi çerezlerle ya da URL kullanarak ziyaretçinin oturumunu tanımlamayı sağlayabilir. Çerezlerin kullanılması tavsiye edilir.
+Form tabankı yetkilendirmede çerezlerle ya da URL kullanarak ziyaretçinin oturumunu tanımlamayı sağlayabilir. Çerezlerin kullanılması tavsiye edilir.
 
 #####Nedeni
 
@@ -577,7 +577,7 @@ Ayarlanacak uygulama için olan _web.config _dosyasını açın. _<forms cookiel
 
 #####Geliştirme
 
-1. IIS Managerı açın ve Form yetkilendirmesinin olduğu yere gelin
+1. IIS Managerı açın ve Form tabanlı yetkilendirmenin olduğu yere gelin
 
 2.  Features görünümünde yetkilendirmeyi çift tıklayın
 
@@ -591,7 +591,7 @@ Ayarlanacak uygulama için olan _web.config _dosyasını açın. _<forms cookiel
 
 1. [http://technet.microsoft.com/en-us/library/cc732830%28WS.10%29.aspx](http://technet.microsoft.com/en-us/library/cc732830%28WS.10%29.aspx)
 
-####1.2.5 Form Yetkilendirmesi İçin Çerez Koruma Modunu Açın
+####1.2.5 Form Tabanlı Yetkilendirme İçin Çerez Koruma Modunu Açın
 
 ####Etkileri
 
@@ -636,7 +636,7 @@ Hangi uygulamada yapacaksanız o uygulamanın _web.config_ dosyasını açın. _
 
 Çerez koruma modu kullanıcı arayüzü ile, AppCmd.exe dosyası ile, konfigürasyon dosyasını manuel olarak değiştirerek, ya da WMI scriptleri yazılarak yapılabilir. IIS Managerı kullanarak:
 
-1. IIS Managerı açın ve Form yetkilendirmesinin olduğu yere gelin
+1. IIS Managerı açın ve Form tabalı yetkilendirmenin olduğu yere gelin
 
 2.  Features görünümünde yetkilendirmeyi çift tıklayın
 
@@ -946,7 +946,7 @@ Kullanıcı arayüzü ile şu şekilde yapılabilir.
 
 1. IIS managerı açın ve ayarlayacağınız uygulama,server, siteyi bulun
 
-2. Özellikler görünümünde .NET compile kısmına çift tıklayın
+2. Özellikler (Features) görünümünde .NET compile kısmına çift tıklayın
 
 3. Davranış bölümünde Debug kısmının false olarak ayarlandığından emin olun.
 
@@ -992,9 +992,9 @@ customErrors server, site ya da uygulamaya ayarlanabilir. Bu ayarlamalar IIS Man
 
 1. IIS Manager GUI yi açın ve işlem yapacağınız siteyi bulun
 
-2. Özellikler görünümünde .NET hata sayfaları ikonunu bulun ve çift tıklayın
+2. Özellikler (Features)görünümünde .NET hata sayfaları ikonunu bulun ve çift tıklayın
 
-3. Actions panalinde özellikler ayarına gelin düzenleye tıklayın
+3. Actions panalinde özellikler (Features)ayarına gelin düzenleye tıklayın
 
 4. Mod ayarları kısmında On ya da Remote Only seçeneğini seçin
 
@@ -1111,7 +1111,7 @@ SessionState i UseCookies olarak; IIS Manager GUI ile, komut satırında AppCmd.
 
 1. IIS Manager GUI yi açın düzenlemek istediğiniz server, site ya da uygulamayı bulun.
 
-2. Özellikler görünümünde oturum bilgisi ikonunu tıklayın
+2. Özellikler (Features)görünümünde oturum bilgisi ikonunu tıklayın
 
 3. Çerez ayarları kısmında, çerezleri kullanı tıklayın
 
@@ -1188,7 +1188,7 @@ NOT: İnternet Explorerın sadece güncel sürümleri bu bayrağı tanımlayabil
 
 ####Tanımı
 
-machineKey elementi ASP.NET in kullandığı algoritmaları ve şifreleri belirtir.Uygulamayı kullanabilenler için Üyelik, roller, gruplar Form yetkilendirme ve anonim kimliklendirmeler için değişik hash ve şifreleme algoritmaları kullanır.
+machineKey elementi ASP.NET in kullandığı algoritmaları ve şifreleri belirtir.Uygulamayı kullanabilenler için Üyelik, roller, gruplar Form tabanlı yekilendirme ve anonim kimliklendirmeler için değişik hash ve şifreleme algoritmaları kullanır.
 
 Aşşağıdaki modlar kullanılabilir:
 
@@ -1212,7 +1212,7 @@ Machine Key encryption metodunu IIS Manager kullanarak doğrulamak için:
 
 1. IIS Managerı açın ve yapmak istedğiniz yere gelin (WEBROOT ya da bu örnekteki gibi server...)
 
-2. Özellikler görünümünden Machine Keyi çift tıklayın
+2. Özellikler (Features) görünümünden Machine Keyi çift tıklayın
 
 3. Machine Key sayfasında Şifreleme metodu kısmında SHA1 i seçin
 
@@ -1264,7 +1264,7 @@ Machine Key encryption metodunu IIS Manager kullanarak doğrulamak için:
 
 1. IIS Managerı açın ve yapmak istedğiniz yere gelin (WEBROOT ya da bu örnekteki gibi server...)
 
-2. Özellikler görünümünden Machine Keyi çift tıklayın
+2. Özellikler (Features) görünümünden Machine Keyi çift tıklayın
 
 3. Machine Key sayfasında Şifreleme metodu kısmında MACSHA256 yı seçin
 
@@ -1335,7 +1335,7 @@ Güvenilirlik ayarlarını IIS Manager ile ayarlamak için
 
 1. IIS Managerı açın ve seviyesini belirleyeceğiniz şeyi seçin (Bu örnekte server)
 
-2. Özellikler görünümünde .NET Trust Levels e tıklayın
+2. Özellikler (Features) görünümünde .NET Trust Levels e tıklayın
 
 3..NET Trust Levels sayfasında, Güvenilirlik seviyesi alanında _Medium (web_mediumtrust.config)_ olduğunu görün
 
@@ -1398,7 +1398,7 @@ Bir web sitesi için IIS Manager kullanarak şu şekilde değiştirilir.
 
 3. Ayarlamak istediğiniz web sitesi ya da uygulamayı seçin
 
-4. Özellikler görünümünde hata sayfalarını seçin
+4. Özellikler (Features) görünümünde hata sayfalarını seçin
 
 5. Actions panelinden özellikleri seçin
 
@@ -1874,7 +1874,7 @@ IIS Manager ile notListedIsapisAllowed attributeünü "false" olarak ayarlamak i
 
 2. Bağlantılar (Connections) panelinin sol kısmında istediğiniz serverı seçin
 
-3. Özellikler görünümünde ISAPI ve CGI kısıtlamalarını seçin, Actions panelinde özellikleri açın
+3. Özellikler (Features) görünümünde ISAPI ve CGI kısıtlamalarını seçin, Actions panelinde özellikleri açın
 
 4. Actions panelinde özellik ayarlarını düzenleyi seçin
 
