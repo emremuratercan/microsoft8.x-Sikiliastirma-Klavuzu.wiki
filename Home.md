@@ -1215,7 +1215,7 @@ Machine Key encryption metodunu IIS Manager kullanarak doğrulamak için:
 
 2. Özellikler (Features) görünümünden Machine Keyi çift tıklayın
 
-3. Machine Key sayfasında Şifreleme metodu kısmında SHA1 i seçin
+3. Machine Key sayfasında Şifreleme metodu (Encryption method) kısmında SHA1 i seçin
 
 #####Geliştirme
 
@@ -1589,7 +1589,7 @@ maxQueryString istek filtresi IIS Manager GUI ile, komut satırında AppCmd.exe 
 
 3. Ana sayfa panalinde Request Filtering kısmına gelin
 
-4. Actions panalinden özellikleri düzenleyi seçin
+4. Actions panalinden özellikleri (Feature Settings) düzenleyi seçin
 
 5. Request Limits sectionda, güvenli üst rakamı  Maximum query string olan yerde byte olarak belirtin
 
@@ -1599,7 +1599,7 @@ maxQueryString istek filtresi IIS Manager GUI ile, komut satırında AppCmd.exe 
 
 2. [http://learn.iis.net/page.aspx/143/use-request-filtering/](http://learn.iis.net/page.aspx/143/use-request-filtering/)
 
-####1.4.4 URL de ASCII Haricinde Karakter Bulunmasını ENgelleyin
+####1.4.4 URL de ASCII Haricinde Karakter Bulunmasını Engelleyin
 
 ####Etkileri
 
