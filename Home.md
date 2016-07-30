@@ -1649,7 +1649,7 @@ AllowHighBitCharacters filtresi IIS Manager GUI ile, komut satırında AppCmd.ex
 
 4. Actions panelinden Özellik ayarlarını düzenleye gelin 
 
-5. Genel kısmında High bit characterse izin verin tikini kaldırın.
+5. Genel (General) kısmında High bit characterse izin verin tikini kaldırın.
 
 Bu işlem sitelerin uluslar arası dil desteğine negatif etkisi olabilir.
 
@@ -1712,9 +1712,9 @@ _allowDoubleEscaping_ filtresi serverlarda, uygulamalarda ve web sitelerinde IIS
 
 3. Home panelinde Request Filtering kısmına çift tıklayın
 
-4. Actions panelinden Özellik ayarlarını düzenleye gelin 
+4. Actions panelinden Özellik ayarlarını (Feature Settings) düzenleye gelin 
 
-5. Genel kısmında double escapinge izin verin tikini kaldırın.
+5. Genel (General) kısmında double escapinge izin verin tikini kaldırın.
 
 Eğer URLi içeren dosya adı "+" karakterini barındırıyor ise bu özellik true olarak kalmalıdır.
 
@@ -1724,7 +1724,7 @@ Eğer URLi içeren dosya adı "+" karakterini barındırıyor ise bu özellik tr
 
 2. [http://learn.iis.net/page.aspx/143/use-request-filtering/](http://learn.iis.net/page.aspx/143/use-request-filtering/)
 
-####1.4.6Listelenmemiş Dosya Uzantılarına İzin Verme
+####1.4.6 Listelenmemiş Dosya Uzantılarına İzin Verme
 
 ####Etkileri
 
@@ -1776,13 +1776,13 @@ _allowUnlisted_ filtresi serverlarda, uygulamalarda ve web sitelerinde IIS Manag
 
 1. IIS Manager GUI yi açın
 
-2. Bağlantılar (Connections) panelinden hangi siteyi,serverı ya da uygulamaya yapacaksanız seçin
+2. Bağlantılar (Connections) panelinden hangi siteyi, serverı ya da uygulamaya yapacaksanız seçin
 
 3. Home panelinde Request Filtering kısmına çift tıklayın
 
 4. Actions panelinden Özellik ayarlarını düzenleye gelin 
 
-5. Genel kısmındalistelenmemiş dosya uzantılarına izin verin tikini kaldırın.
+5. Genel (General) kısmında listelenmemiş dosya uzantılarına izin verin tikini kaldırın.
 
 #####Referanslar
 
