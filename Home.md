@@ -61,7 +61,7 @@ Varsayılan web sitesinin içinde bulunan app1 isimli uygulamanın "mapping" aya
 2. Expand Sites
 3. Expand Default Web Site
 4. app1 uygulamasına tıklayın
-5. Aksiyonlar sekmesinde temel ayarlar bölümüne tıklayın
+5. Actions panelinde temel ayarlar bölümüne tıklayın
 6. Fiziksel yol kısmında, yeni yol olarak örnekteki gibi _D:\wwwroot\app1_ olarak tanımlayın
 
 #####Referanslar
@@ -110,7 +110,7 @@ Host Headerların ayarlarını yapmak için aşağıdaki işlemler yapılmalıd�
 
 2. Bağlantılar sekmesinde Expand Sites Node u ve Varsayılan Web Sitesini seçin.
 
-3. Aksiyonlar sekmesinde Bağlayıcılar ı tıklayın
+3. Actions sekmesinde Bağlayıcılar ı tıklayın
 
 4.Site bağlayıcıları diyalog kutusunda hangi host header larının ayarlanacağını seçin
 
@@ -222,7 +222,7 @@ Varsayılan uygulama havuzu tanımlayıcıları varsayılan olarak AppCmd.exe ta
 
 2. Bağlantılar sekmesinde server nodu expand edin ve Application pools'u tıklayın
 
-3. Application Pools sayfasında DefaultAppPool u seçin ve aksiyonlar bölümünden gelişmiş ayarları seçin.
+3. Application Pools sayfasında DefaultAppPool u seçin ve Actions bölümünden gelişmiş ayarları seçin.
 
 4. Düzgün bir şekilde tanımlayabilmek için '...' bölümüne tıklayın ve ve Application Pool Identity dialog boxı açın
 
@@ -1029,15 +1029,15 @@ Aktif web sitelerinde tracin kapalı olması gerekmektedir çünkü açık olmas
 
 web.config dosyasından şu şekilde emin olabilirsiniz.
 
- <configuration>
+`<configuration>`
 
- <system.web>
+`<system.web>`
  
- <trace enabled="true">
+`<trace enabled=true>`
 
- </system.web>
+`</system.web>`
 
- </configuration>
+`</configuration>`
 
 Birkaç farklı yerde yapılabilir.
 
@@ -1051,27 +1051,23 @@ Birkaç farklı yerde yapılabilir.
 
 #####Geliştirme
 
-machine.config. altında <deployment retail="true" /> olduğundan emin olun 
+machine.config. altında <deployment retail=true /> olduğundan emin olun 
 
 Tüm sayfalarda teker teker kaldırmak için
 
-* Trace="true"
+* Trace=true
 
 Tüm uygulamalarda
 
-<configuration>
+`<configuration>`
 
-<system.web>
+`<system.web>`
 
- ...
+`<trace enabled=true>`
 
-<trace enabled="true">
+`</system.web>`
 
- ...
-
-</system.web>
-
-</configuration>
+`</configuration>`
 
 Varsayılan olarak traceing kapalıdır
 
@@ -1404,7 +1400,7 @@ Bir web sitesi için IIS Manager kullanarak şu şekilde değiştirilir.
 
 4. Özellikler görünümünde hata sayfalarını seçin
 
-5. Aksiyonlar panelinden özellikleri seçin
+5. Actions panelinden özellikleri seçin
 
 6. Hata sayfalarını düzenle de hata cevapları kısmında Custom error pages ya da Detailed errors for local requests and custom error pages for remote requests i seçin
 
@@ -2777,4 +2773,3 @@ TLS_RSA_WITH_AES_256_CBC_SHA
 TLS_RSA_WITH_AES_128_CBC_SHA
 
 TLS_RSA_WITH_3DES_EDE_CBC_SHA
-
