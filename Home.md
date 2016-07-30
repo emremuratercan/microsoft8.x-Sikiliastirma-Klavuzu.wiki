@@ -130,7 +130,7 @@ Host Headerların ayarlarını yapmak için aşağıdaki işlemler yapılmalıd�
 
 4. [http://blogs.iis.net/thomad/archive/2008/01/25/ssl-certificates-on-sites-with-host-headers.aspx](http://blogs.iis.net/thomad/archive/2008/01/25/ssl-certificates-on-sites-with-host-headers.aspx)
 
-####Dizin Taramayı Devre Dışı Bırak
+#### 1.1.3 Dizin Taramayı Devre Dışı Bırak
 
 ####Etkileri
 
