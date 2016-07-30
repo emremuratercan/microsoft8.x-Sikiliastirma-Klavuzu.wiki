@@ -1032,12 +1032,8 @@ web.config dosyasından şu şekilde emin olabilirsiniz.
  <configuration>
 
  <system.web>
-
- ... 
  
  <trace enabled="true">
-
- ... 
 
  </system.web>
 
