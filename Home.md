@@ -834,7 +834,7 @@ Yetkilendirme modu; _machine.config_, root seviyesinde _web.config_ ya da  uygul
 
 ####Tanımı
 
- <authentication> elementine ait <creedentials> elementi IIS Manager kullanıcı hesaplarında opsiyonel isim ve şifre tanımlanabilmesini sağlıyor. Form tabanlı yetkilendirmede bunlar aynı zamanda kişilerin tanımlanmalırında da kullanılıyor. IIS Manager kullanıcıları eğer yönetici haklarına erişebilirlerse sitelerin ve uygulamaların yönetim arayüzlerine de erişebiliyorlar._passwordFormat_ ın _Clear_ dışında birşey yapılması önerilir (örn SHA1 MD5).
+authentication elementine ait <creedentials> elementi IIS Manager kullanıcı hesaplarında opsiyonel isim ve şifre tanımlanabilmesini sağlıyor. Form tabanlı yetkilendirmede bunlar aynı zamanda kişilerin tanımlanmalırında da kullanılıyor. IIS Manager kullanıcıları eğer yönetici haklarına erişebilirlerse sitelerin ve uygulamaların yönetim arayüzlerine de erişebiliyorlar._passwordFormat_ ın _Clear_ dışında birşey yapılması önerilir (örn SHA1 MD5).
 
 #####Nedeni
 
@@ -866,7 +866,7 @@ Yetkilendirme modu; _machine.config_, root seviyesinde _web.config_ ya da  uygul
 
 1. Kimliklerin tutulduğu dosyayı açın
 
-2. <credentials> elementini bulun
+2. credentials elementini bulun
 
 [http://msdn.microsoft.com/en-us/library/bb422401%28VS.90%29.aspx](http://msdn.microsoft.com/en-us/library/bb422401%28VS.90%29.aspx)
 
