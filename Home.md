@@ -155,7 +155,7 @@ IIS üzerinden dizin taramanın devre dışı bırakılması ile IIS üzerinden 
 
 Server seviyesinde dizin taramaya izin verilmediğini aşağıdaki komut ile doğrulayın.
 
-%systemroot%\system32\inetsrv\appcmd list config /section:directoryBrowse``
+`%systemroot%\system32\inetsrv\appcmd list config /section:directoryBrowse`
 
 Eğer tavsiye edilen duruma uygun ise aşağıdaki mesaj oluşacaktır
 
@@ -338,7 +338,7 @@ Anonymous User Identity IIS Manager GUI ile komut satırında AppCmd.exe ile, di
 
 1. IIS Manger GUI yi açıp istediğimiz serverı ya da uygulamayı bulun
 
-2. Özellikler görünümünde yetkilendirme kısmını bulup çift tıklayın
+2. Özellikler (Features) görünümünde yetkilendirme (Authentication) kısmını bulup çift tıklayın
 
 3. Anonim Yetkilendirme seçeneğini seçip eylemler kısmından Düzenleyi seçin
 
@@ -482,7 +482,7 @@ Yetkilendirme işlemi kullanıcı arayüzü ile, AppCmd.exe dosyası ile, konfig
 
 1. IIS Mangerı açın ve hassas verilerin neler olduğunu belirleyin
 
-2. Features görünümünde yetkilendirmeyi çift tıklayın
+2. Features görünümünde yetkilendirmeyi (Authentication) çift tıklayın
 
 3. Yetkilendirme sayfasında authantication modüle ün açık olduğundan emin olun ayrıca anonim  yetkilendirme de açık olmalıdır.
 
