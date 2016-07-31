@@ -2262,11 +2262,9 @@ Zayıf protokolleri kullanım dışı bırakmak transit verilerin gizliliğini v
 PCT 1.0 ı etkisiz kılmak için aşağıdakileri yapın.
 
 1. Aşağıdaki keyin olmadığından emin olun, eğer varsa 0 olarak ayarlayın
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\PCT 1.0\Server\Enabled
 
 2. Aşağıdaki keyin olmadığından emin olun, eğer varsa 1 olarak ayarlayın
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\PCT 1.0\Server\DisabledByDefault
 
 #####Geliştirme
