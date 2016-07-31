@@ -1907,7 +1907,7 @@ Bu şekilde yapılan bir engelleme listelenmemiş CGI uzantılarının çalışt
 
 ####Denetim 
 
-_ applicationHost.config _dosyasını açın. <isapiCgiRestriction>> elementinin içindeki _notListedCgisAllowed_ attributeünün "false" olarak ayarlandığından emin olun.
+applicationHost.config _dosyasını açın. <isapiCgiRestriction>> elementinin içindeki _notListedCgisAllowed_ attributeünün "false" olarak ayarlandığından emin olun.
 
 `<system.webServer>`
 
