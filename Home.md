@@ -2312,15 +2312,12 @@ Zayıf protokolleri kullanım dışı bırakmak transit verilerin gizliliğini v
 SSL 2.0 ı pasif hale getirmek için aşağıdaki işlemleri yapın
 
 1. Eğer kayıt defteri anahtarı görünmüyorsa pasif haldedir
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0
 
 2. Aşağıdaki anahtarın 1 olması gerekmektedir.
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0\Server\DisabledByDefault
 
 3. Aşağıdaki anahtarın 0 olması gerekmektedir.
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0\Server\Enabled
 
 #####Geliştirme
@@ -2328,13 +2325,10 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2
 SSL 2.0 ı pasif hale getirmek için aşağıdaki işlemleri yapın
 
 1. Eğer kayıt defteri anahtarı görünmüyorsa pasif haldedir
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0
 
 2. Aşağıdaki anahtarı 1 yapın
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0\Server\DisabledByDefault
-
 3. Aşağıdaki anahtarı 0 yapın.
 
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 2.0\Server\Enabled
@@ -2372,11 +2366,9 @@ Zayıf protokolleri kullanım dışı bırakmak transit verilerin gizliliğini v
 SSL 3.0 ı pasif hale getirmek için aşağıdaki işlemleri yapın
 
 1. Aşağıdaki anahtarın 1 olduğundan emin olun
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 3.0\Server\DisabledByDefault
 
 2. Aşağıdaki anahtarın 0 olduğundan emin olun
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 3.0\Server\Enabled
 
 #####Geliştirme
@@ -2384,11 +2376,9 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 3
 SSL 3.0 ı pasif hale getirmek için aşağıdaki işlemleri yapın
 
 1. Aşağıdaki anahtarı 1 yapın
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 3.0\Server\DisabledByDefault
 
 2. Aşağıdaki anahtarı 0 yapın
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\SSL 3.0\Server\Enabled
 
 Varsayılan olarak Aktiftir!
@@ -2426,11 +2416,8 @@ Bu protokolü aktif hale getirerek transit verilerin gizliliğini ve bütünlü�
 TLS 1.2 nin aktifliğini denetlemek için aşağıdaki adımları izleyin
 
 1. Aşağıdaki anahtarın görünmediğinden emin olun eğer görünüyorsa 2. ve 3. adıma bakın
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.2\
-
 2. Aşağıdaki anahtarın _0xFFFFFFFF_ olarak ayarlandığından emin olun
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.2\Server\Enabled
 
 3. Aşağıdaki anahtarın _0_ olarak ayarlandığından emin olun
@@ -2442,15 +2429,12 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1
 TLS 1.2 nin aktifleştirmek için aşağıdaki adımları izleyin
 
 1. Aşağıdaki anahtarın görünmediğinden emin olun eğer görünüyorsa 2. ve 3. adıma bakın
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.2\
 
 2. Aşağıdaki anahtarın _0xFFFFFFFF_ olarak ayarlayın
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.2\Server\Enabled
 
 3. Aşağıdaki anahtarın _0_ olarak ayarlayın
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\TLS 1.2\Server\DisabledByDefault
 
 #####Referanslar
