@@ -2272,11 +2272,9 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\PCT 1
 PCT 1.0 ı etkisiz kılmak için aşağıdakileri yapın.
 
 1. Aşağıdaki keyin olmadığından emin olun, eğer varsa 0 olarak ayarlayın
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\PCT 1.0\Server\Enabled
 
 2. Aşağıdaki keyin olmadığından emin olun, eğer varsa 1 olarak ayarlayın
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Protocols\PCT 1.0\Server\DisabledByDefault
 
 Varsayılan olarak pasif haldedir!
@@ -2652,11 +2650,9 @@ AES 256/256 yı aktif hale getirmek akış halindeki verinin gizliliğini ve bü
 AES 256/256 yı aktif hale getirmek için
 
 1. Aşağıdaki anahtarın olmadığından emin olun. Eğer varsa silebilirsiniz ya da ikinci adımı uygulayabilirsiniz
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\AES 256/256\
 
 2. Eğer aşağıdaki anahtar var ise _0xFFFFFFFF_ olarak ayarlandığından emin olun
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\AES 256/256\Enabled
 
 #####Geliştirme
@@ -2664,11 +2660,9 @@ HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\AES 256
 AES 256/256 yı aktif hale getirmek için
 
 1. Aşağıdaki anahtarın olmadığından emin olun. Eğer varsa silebilirsiniz ya da ikinci adıma geçin
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\AES 256/256\
 
 2. Eğer aşağıdaki anahtar var ise _0xFFFFFFFF_ olarak ayarlandığından emin olun
-
 HKLM\System\CurrentControlSet\Control\SecurityProviders\SCHANNEL\Ciphers\AES 256/256\Enabled
 
 #####Referanslar
